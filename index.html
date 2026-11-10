@@ -1,0 +1,1485 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Paletas de Colores para Web & HTML | Fondos Claros y Oscuros</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Phosphor Icons CDN -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    * {
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.2s ease;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: rgba(148, 163, 184, 0.35);
+      border-radius: 9999px;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: rgba(148, 163, 184, 0.6);
+    }
+  </style>
+</head>
+
+<body
+  class="bg-slate-950 text-slate-100 min-h-screen font-sans antialiased flex flex-col selection:bg-amber-400 selection:text-slate-900">
+
+  <!-- Toast Notification -->
+  <div id="toast"
+    class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 flex items-center gap-3 px-5 py-3.5 rounded-xl bg-slate-900 border border-slate-700 text-white shadow-2xl">
+    <i id="toast-icon" class="ph ph-check-circle text-emerald-400 text-xl"></i>
+    <span id="toast-message" class="text-sm font-medium">Notificación</span>
+  </div>
+
+  <!-- Header Superior -->
+  <header class="border-b border-slate-800 bg-slate-900/90 backdrop-blur sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div
+          class="w-10 h-10 rounded-xl bg-gradient-to-tr from-amber-500 via-amber-400 to-sky-400 flex items-center justify-center text-slate-950 font-black shadow-lg shadow-amber-500/20">
+          <i class="ph-bold ph-palette text-2xl"></i>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="font-bold text-lg text-white tracking-tight">ColorStudio Pro</h1>
+            <span
+              class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+              HTML & Web Ready
+            </span>
+          </div>
+          <p class="text-xs text-slate-400">15 Paletas completas • <strong class="text-amber-300 font-semibold">8 Fondos
+              Claros</strong> + <strong class="text-sky-300 font-semibold">7 Fondos Oscuros</strong></p>
+        </div>
+      </div>
+
+      <!-- Quick actions -->
+      <div class="flex items-center gap-2.5">
+        <button onclick="downloadAllPalettesZip()"
+          class="flex items-center gap-2 px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-slate-200 transition">
+          <i class="ph-bold ph-download-simple"></i>
+          <span>Descargar Todas (15 JSON)</span>
+        </button>
+        <button onclick="scrollToExplorer()"
+          class="flex items-center gap-2 px-3.5 py-2 rounded-lg bg-gradient-to-r from-amber-500 to-yellow-400 hover:from-amber-400 hover:to-yellow-300 text-slate-950 text-xs font-bold transition shadow-md shadow-amber-500/20">
+          <i class="ph-bold ph-cards"></i>
+          <span>Ver Variantes</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-10">
+
+    <!-- SECCIÓN 1: SELECTOR DE VARIANTES CON FILTROS POR CATEGORÍA Y MODO -->
+    <section id="variants-selector" class="space-y-4">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-2 border-b border-slate-800">
+        <div>
+          <h2 class="text-xl font-bold text-white flex items-center gap-2">
+            <i class="ph-duotone ph-swatches text-amber-400"></i>
+            Explorador de Paletas (Claras y Oscuras)
+          </h2>
+          <p class="text-xs text-slate-400 mt-0.5">Selecciona cualquier tarjeta para probarla en vivo en el simulador
+            interactivo con su fondo configurado.</p>
+        </div>
+
+        <!-- Filtros -->
+        <div
+          class="flex flex-wrap items-center gap-1.5 p-1 rounded-xl bg-slate-900 border border-slate-800 text-xs font-medium">
+          <button onclick="filterCategory('all')" id="filter-btn-all"
+            class="px-3 py-1.5 rounded-lg bg-amber-400 text-slate-950 font-bold transition">
+            Todas (15)
+          </button>
+          <button onclick="filterCategory('claras')" id="filter-btn-claras"
+            class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition">
+            ☀️ Fondos Claros (8)
+          </button>
+          <button onclick="filterCategory('oscuras')" id="filter-btn-oscuras"
+            class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition">
+            🌙 Fondos Oscuros (7)
+          </button>
+          <button onclick="filterCategory('finanzas')" id="filter-btn-finanzas"
+            class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition">
+            🪙 Finanzas (7)
+          </button>
+          <button onclick="filterCategory('azules')" id="filter-btn-azules"
+            class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition">
+            🔷 Azules (8)
+          </button>
+          🔷 Azules (7)
+          </button>
+        </div>
+      </div>
+
+      <!-- Contenedor de Tarjetas de Variantes (Grid interactivo) -->
+      <div id="palette-cards-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5">
+        <!-- Renderizado dinámicamente -->
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: PANEL DE LA VARIANTE ACTIVA & CONTROLES DE DESCARGA -->
+    <section id="active-theme-panel" class="space-y-6">
+
+      <!-- Ficha de la Variante Seleccionada -->
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/90 p-5 sm:p-6 shadow-xl space-y-5">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 border-b border-slate-800">
+          <div>
+            <div class="flex items-center gap-2.5 flex-wrap">
+              <span id="active-category-badge"
+                class="px-2.5 py-0.5 text-xs font-semibold rounded-full bg-amber-400/10 text-amber-300 border border-amber-400/20">
+                Finanzas Clásica
+              </span>
+              <span id="active-mode-badge"
+                class="px-2.5 py-0.5 text-xs font-semibold rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                ☀️ Fondo Claro
+              </span>
+              <span class="text-xs text-slate-400 font-mono" id="active-id-badge">ID: finanza-industrial</span>
+              <span
+                class="text-xs font-mono px-2 py-0.5 rounded border border-slate-700 bg-slate-800 text-slate-300 flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full border border-white/20 inline-block" id="active-bg-dot"
+                  style="background-color: #F2F4F8;"></span>
+                <span>Fondo: <strong id="active-bg-text" class="text-amber-300">#F2F4F8</strong></span>
+              </span>
+            </div>
+            <h3 id="active-theme-name" class="text-2xl font-extrabold text-white mt-2">Pantone Industrial Palette</h3>
+            <p id="active-theme-desc" class="text-sm text-slate-400 mt-1 max-w-2xl">
+              Paleta base inspirada en finanzas industriales. Fondo claro suave con tarjetas blancas y cabecera en
+              carbón oscuro con acentos dorados.
+            </p>
+          </div>
+
+          <!-- Acciones Principales para HTML -->
+          <div class="flex flex-wrap items-center gap-2.5">
+            <button onclick="copyCSSVariables()"
+              class="flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-emerald-300 transition"
+              title="Copiar bloque de variables CSS :root">
+              <i class="ph-bold ph-brackets-curly"></i>
+              <span>Copiar CSS (:root)</span>
+            </button>
+            <button onclick="copyPaletteJSON()"
+              class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-slate-200 transition">
+              <i class="ph-bold ph-copy"></i>
+              <span>Copiar JSON</span>
+            </button>
+            <button onclick="downloadActivePaletteJSON()"
+              class="flex items-center gap-2.5 px-5 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-yellow-400 hover:from-amber-400 hover:to-yellow-300 text-slate-950 text-xs font-extrabold tracking-wide uppercase shadow-lg shadow-amber-500/20 hover:scale-[1.02] active:scale-[0.98] transition">
+              <i class="ph-bold ph-download-simple text-base"></i>
+              <span>Descargar .json</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Muestra de Colores & Swatches -->
+        <div class="space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-xs text-slate-400">
+            <span class="font-medium text-slate-300">Gama Cromática para HTML (Haz clic en un swatch para copiar su
+              código HEX):</span>
+            <div class="flex items-center gap-2">
+              <span class="text-slate-400 font-mono text-[11px] flex items-center gap-1.5">
+                <i class="ph-bold ph-paint-bucket"></i> Fondo:
+                <strong id="active-bg-chip" class="px-2 py-0.5 rounded font-mono text-slate-950 text-xs font-bold"
+                  style="background-color: #F2F4F8;">#F2F4F8</strong>
+              </span>
+            </div>
+          </div>
+
+          <div id="swatches-container" class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-12 gap-2.5">
+            <!-- Renderizado dinámicamente -->
+          </div>
+        </div>
+      </div>
+
+      <!-- SECCIÓN 3: SIMULADOR INTERACTIVO (DASHBOARD EN VIVO) -->
+      <div id="dashboard-mockup" class="rounded-2xl border p-5 sm:p-7 shadow-2xl transition-all duration-300"
+        style="background-color: #F2F4F8; color: #2E2A2F; border-color: rgba(203, 213, 225, 0.6);">
+
+        <!-- Header Banner del Dashboard (Estilo Banner Corporativo con Barra de Acento) -->
+        <div class="rounded-xl p-5 sm:p-6 mb-6 border shadow-lg relative overflow-hidden transition"
+          id="mockup-header-banner"
+          style="background: linear-gradient(135deg, #2E2A2F 0%, #252C37 100%); border-color: rgba(255, 255, 255, 0.1);">
+          <!-- Barra de acento superior -->
+          <div class="absolute top-0 left-0 w-full h-1" id="mockup-accent-bar"
+            style="background: linear-gradient(90deg, #F4D03F 0%, #BAA063 100%);"></div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider mb-1" id="mockup-crumb"
+                style="color: #F4D03F;">
+                <span class="w-2 h-2 rounded-full inline-block" id="crumb-dot"
+                  style="background-color: #F4D03F;"></span>
+                <i class="ph-bold ph-chart-line-up text-base"></i>
+                <span>Financial & Performance Intelligence</span>
+              </div>
+              <!-- TÍTULO PRINCIPAL -->
+              <h4 class="text-2xl sm:text-3xl font-extrabold tracking-tight mt-1 flex items-center flex-wrap gap-2.5"
+                id="mockup-title" style="color: #FFFFFF;">
+                <span>Tablero de Control Financiero 2026</span>
+                <span id="title-color-badge"
+                  class="text-[11px] font-mono font-bold px-2.5 py-0.5 rounded-full border shadow-sm transition"
+                  style="color: #F4D03F; border-color: rgba(244, 208, 63, 0.4); background-color: rgba(244, 208, 63, 0.1);">
+                  Modo: Fondo Claro
+                </span>
+              </h4>
+            </div>
+
+            <div class="flex items-center gap-2 text-xs flex-wrap">
+              <span class="px-3 py-1.5 rounded-lg font-semibold flex items-center gap-1.5 border shadow-sm transition"
+                id="mockup-status-badge"
+                style="background-color: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.12); color: #FFFFFF;">
+                <span class="w-2 h-2 rounded-full animate-ping bg-emerald-400" id="mockup-status-dot"></span>
+                Modelo en Vivo
+              </span>
+              <div class="px-3 py-1.5 rounded-lg border font-mono font-medium flex items-center gap-1.5 transition"
+                id="mockup-date-badge" style="border-color: rgba(255,255,255,0.15); color: #CBD5E1;">
+                <i class="ph ph-calendar"></i>
+                <span>Ejercicio Activo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 1. Tarjetas KPI Financieras (Cards) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+
+          <!-- Card 1 -->
+          <div class="p-4 rounded-xl border transition shadow-sm hover:shadow-md" id="kpi-card-1"
+            style="background-color: #FFFFFF; border-color: #E2E8F0;">
+            <div class="flex items-center justify-between text-xs font-semibold opacity-80">
+              <span class="kpi-title font-bold">Ingresos Netos (YTD)</span>
+              <div class="w-7 h-7 rounded-lg flex items-center justify-center font-bold text-sm shadow-sm"
+                id="kpi-icon-1" style="background-color: #F4D03F; color: #18181B;">
+                <i class="ph-bold ph-currency-dollar"></i>
+              </div>
+            </div>
+            <div class="mt-2 text-2xl font-black font-mono tracking-tight" id="kpi-val-1" style="color: #2E2A2F;">
+              $24,850,000</div>
+            <div class="mt-2 flex items-center gap-1.5 text-xs font-semibold">
+              <span class="flex items-center text-emerald-600 bg-emerald-500/15 px-1.5 py-0.5 rounded font-mono">
+                <i class="ph-bold ph-arrow-up-right mr-0.5"></i> +18.4%
+              </span>
+              <span class="opacity-70 text-[11px]">vs año anterior</span>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="p-4 rounded-xl border transition shadow-sm hover:shadow-md" id="kpi-card-2"
+            style="background-color: #FFFFFF; border-color: #E2E8F0;">
+            <div class="flex items-center justify-between text-xs font-semibold opacity-80">
+              <span class="kpi-title font-bold">EBITDA Operativo</span>
+              <div class="w-7 h-7 rounded-lg flex items-center justify-center font-bold text-sm shadow-sm"
+                id="kpi-icon-2" style="background-color: #BAA063; color: #FFFFFF;">
+                <i class="ph-bold ph-chart-line-up"></i>
+              </div>
+            </div>
+            <div class="mt-2 text-2xl font-black font-mono tracking-tight" id="kpi-val-2" style="color: #2E2A2F;">
+              $7,320,400</div>
+            <div class="mt-2 flex items-center gap-1.5 text-xs font-semibold">
+              <span class="flex items-center text-emerald-600 bg-emerald-500/15 px-1.5 py-0.5 rounded font-mono">
+                <i class="ph-bold ph-arrow-up-right mr-0.5"></i> +9.2%
+              </span>
+              <span class="opacity-70 text-[11px]">Margen: 29.4%</span>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="p-4 rounded-xl border transition shadow-sm hover:shadow-md" id="kpi-card-3"
+            style="background-color: #FFFFFF; border-color: #E2E8F0;">
+            <div class="flex items-center justify-between text-xs font-semibold opacity-80">
+              <span class="kpi-title font-bold">Flujo de Caja Libre</span>
+              <div class="w-7 h-7 rounded-lg flex items-center justify-center font-bold text-sm shadow-sm"
+                id="kpi-icon-3" style="background-color: #F8CC5A; color: #18181B;">
+                <i class="ph-bold ph-wallet"></i>
+              </div>
+            </div>
+            <div class="mt-2 text-2xl font-black font-mono tracking-tight" id="kpi-val-3" style="color: #2E2A2F;">
+              $4,180,900</div>
+            <div class="mt-2 flex items-center gap-1.5 text-xs font-semibold">
+              <span class="flex items-center text-emerald-600 bg-emerald-500/15 px-1.5 py-0.5 rounded font-mono">
+                <i class="ph-bold ph-arrow-up-right mr-0.5"></i> +5.7%
+              </span>
+              <span class="opacity-70 text-[11px]">Liquidez: 2.4x</span>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="p-4 rounded-xl border transition shadow-sm hover:shadow-md" id="kpi-card-4"
+            style="background-color: #FFFFFF; border-color: #E2E8F0;">
+            <div class="flex items-center justify-between text-xs font-semibold opacity-80">
+              <span class="kpi-title font-bold">Retorno Inversión (ROIC)</span>
+              <div class="w-7 h-7 rounded-lg flex items-center justify-center font-bold text-sm shadow-sm"
+                id="kpi-icon-4" style="background-color: #CDCAC0; color: #18181B;">
+                <i class="ph-bold ph-scales"></i>
+              </div>
+            </div>
+            <div class="mt-2 text-2xl font-black font-mono tracking-tight" id="kpi-val-4" style="color: #2E2A2F;">22.8%
+            </div>
+            <div class="mt-2 flex items-center gap-1.5 text-xs font-semibold">
+              <span class="flex items-center text-amber-500 bg-amber-500/15 px-1.5 py-0.5 rounded font-mono">
+                <i class="ph-bold ph-trend-up mr-0.5"></i> +2.3 pts
+              </span>
+              <span class="opacity-70 text-[11px]">Target: 20.0%</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- 2. Gráficos: Líneas (Trend) & Dona (Portfolio) -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-6">
+
+          <!-- Gráfico de Tendencia -->
+          <div class="lg:col-span-2 p-5 rounded-xl border shadow-sm transition" id="chart-panel-1"
+            style="background-color: #FFFFFF; border-color: #E2E8F0;">
+            <div class="flex items-center justify-between mb-4">
+              <div>
+                <h5 class="text-sm font-bold tracking-tight" id="chart-title-1">Evolución Histórica y Proyección de
+                  Ingresos vs Costos</h5>
+                <p class="text-xs opacity-70">Valores en millones USD por trimestre</p>
+              </div>
+              <div class="flex items-center gap-2 text-xs font-medium">
+                <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full" id="legend-dot-1"
+                    style="background-color: #F4D03F;"></span> Ingresos</span>
+                <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full" id="legend-dot-2"
+                    style="background-color: #BAA063;"></span> Costos</span>
+              </div>
+            </div>
+            <div class="h-64 relative">
+              <canvas id="trendChart"></canvas>
+            </div>
+          </div>
+
+          <!-- Gráfico de Dona -->
+          <div class="p-5 rounded-xl border shadow-sm flex flex-col justify-between transition" id="chart-panel-2"
+            style="background-color: #FFFFFF; border-color: #E2E8F0;">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <h5 class="text-sm font-bold tracking-tight" id="chart-title-2">Distribución de Activos / Clases</h5>
+                <i class="ph-bold ph-chart-pie text-base opacity-60"></i>
+              </div>
+              <p class="text-xs opacity-70 mb-3">Asignación porcentual del capital</p>
+            </div>
+            <div class="h-52 relative flex items-center justify-center">
+              <canvas id="portfolioChart"></canvas>
+            </div>
+            <div class="grid grid-cols-2 gap-2 mt-3 pt-3 border-t text-[11px]" id="portfolio-legend-grid">
+              <!-- Leyenda dinámica -->
+            </div>
+          </div>
+
+        </div>
+
+        <!-- 3. Matriz Financiera -->
+        <div class="rounded-xl border shadow-sm overflow-hidden transition" id="matrix-container"
+          style="background-color: #FFFFFF; border-color: #E2E8F0;">
+          <div class="p-4 border-b flex flex-col sm:flex-row sm:items-center justify-between gap-2"
+            id="matrix-header-bar" style="border-color: #E2E8F0;">
+            <div>
+              <h5 class="text-sm font-bold tracking-tight" id="matrix-title">Matriz de Rendimiento Trimestral por Centro
+                de Negocio</h5>
+              <p class="text-xs opacity-75">Resumen de margen neto, volatilidad y aportación al EBIT</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-[11px] font-mono px-2 py-0.5 rounded border" id="matrix-accent-badge"
+                style="background-color: rgba(244, 208, 63, 0.15); border-color: rgba(244, 208, 63, 0.4); color: #8D7400;">
+                Acento: <span id="table-accent-code">#F4D03F</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="overflow-x-auto custom-scrollbar">
+            <table class="w-full text-left text-xs border-collapse">
+              <thead>
+                <tr id="matrix-thead-row" class="border-b font-semibold"
+                  style="border-color: #E2E8F0; background-color: rgba(0,0,0,0.03);">
+                  <th class="py-3 px-4">División / Unidad</th>
+                  <th class="py-3 px-4">Q1 Real</th>
+                  <th class="py-3 px-4">Q2 Real</th>
+                  <th class="py-3 px-4">Q3 Proy.</th>
+                  <th class="py-3 px-4">Q4 Proy.</th>
+                  <th class="py-3 px-4">Margen %</th>
+                  <th class="py-3 px-4">Volatilidad</th>
+                  <th class="py-3 px-4 text-right">EBIT Total</th>
+                </tr>
+              </thead>
+              <tbody id="matrix-tbody" class="divide-y font-mono" style="border-color: #E2E8F0;">
+                <!-- Se llena dinámicamente -->
+              </tbody>
+              <tfoot id="matrix-tfoot" class="font-bold font-mono border-t"
+                style="border-color: #E2E8F0; background-color: rgba(0,0,0,0.04);">
+                <tr>
+                  <td class="py-3 px-4 font-sans font-bold">Consolidado Total</td>
+                  <td class="py-3 px-4">$5,420M</td>
+                  <td class="py-3 px-4">$6,110M</td>
+                  <td class="py-3 px-4">$6,780M</td>
+                  <td class="py-3 px-4">$6,540M</td>
+                  <td class="py-3 px-4 font-bold" id="matrix-foot-margin">29.4%</td>
+                  <td class="py-3 px-4"><span
+                      class="px-1.5 py-0.5 rounded text-[11px] font-sans font-semibold text-emerald-600 bg-emerald-500/15"
+                      id="table-vol-tag">Baja (4.2%)</span></td>
+                  <td class="py-3 px-4 text-right font-black text-sm" id="matrix-total-accent">$24,850,000</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: VISOR DE CÓDIGO JSON & VARIABLES CSS -->
+    <section class="rounded-2xl border border-slate-800 bg-slate-900/90 p-6 shadow-xl space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h3 class="text-lg font-bold text-white flex items-center gap-2">
+            <i class="ph-bold ph-code text-amber-400"></i>
+            Exportación para Desarrollo Web & HTML
+          </h3>
+          <p class="text-xs text-slate-400">Código JSON y variables CSS listos para copiar o descargar directamente.</p>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <button onclick="setCodeView('json')" id="tab-btn-json"
+            class="px-3 py-1.5 rounded-lg bg-amber-400 text-slate-950 text-xs font-bold transition">
+            JSON para HTML
+          </button>
+          <button onclick="setCodeView('css')" id="tab-btn-css"
+            class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-slate-200 transition">
+            Variables CSS (:root)
+          </button>
+          <button onclick="copyCurrentCodeView()"
+            class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-amber-300 flex items-center gap-1.5 transition">
+            <i class="ph-bold ph-copy"></i>
+            <span>Copiar</span>
+          </button>
+        </div>
+      </div>
+
+      <div
+        class="relative rounded-xl border border-slate-800 bg-slate-950 p-4 font-mono text-xs overflow-x-auto max-h-96 custom-scrollbar text-slate-300">
+        <pre id="json-preview">// Cargando...</pre>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800 bg-slate-900/50 py-6 text-center text-xs text-slate-500">
+    <p>Catálogo de 14 Paletas (7 Fondos Claros + 7 Fondos Oscuros) para Aplicaciones Web HTML • Generado para desarrollo
+      frontend</p>
+  </footer>
+
+  <!-- LÓGICA JAVASCRIPT CON PALETAS DE FONDO CLARO Y OSCURO -->
+  <script>
+    const PALETTES = [
+      // ==========================================
+      // --- 7 PALETAS CON FONDO CLARO (LIGHT) ---
+      // ==========================================
+      {
+        id: "finanza-industrial",
+        family: "finanzas",
+        themeMode: "light",
+        filename: "PaletaFinanza_Industrial.json",
+        name: "Pantone Industrial Palette",
+        category: "Finanzas Clásica",
+        tagline: "Oro Industrial, Carbón y Grises Técnicos",
+        description: "Paleta oficial de PaletaFinanzas.json. Fondo claro equilibrado con tarjetas blancas y cabecera en carbón oscuro.",
+        isOriginal: true,
+        headingColor: "#2E2A2F",
+        textColor: "#2E2A2F",
+        textMuted: "#605C5E",
+        dataColors: ["#F4D03F", "#BAA063", "#2E2A2F", "#605C5E", "#878994", "#CDCAC0", "#252C37", "#F8CC5A"],
+        background: "#F2F4F8",
+        cardBg: "#FFFFFF",
+        cardBorder: "#E2E8F0",
+        headerGradient: "linear-gradient(135deg, #2E2A2F 0%, #252C37 100%)",
+        tableAccent: "#F4D03F",
+        isDark: false
+      },
+      {
+        id: "crm-pipeline-blue",
+        family: "azules",
+        themeMode: "light",
+        filename: "PaletaAzules_CRMPipeline.json",
+        name: "CRM Pipeline Blue Theme",
+        category: "CRM & Ventas B2B",
+        tagline: "Azul Acero, Zafiro y Azul Cielo Suave",
+        description: "Paleta oficial de PaletaAzules.json. Fondo claro azul acero con tarjetas blancas y cabecera en azul medianoche.",
+        isOriginal: true,
+        headingColor: "#0F2238",
+        textColor: "#1E293B",
+        textMuted: "#64748B",
+        dataColors: ["#37638B", "#1D4A74", "#6E91B3", "#A2BFDB", "#50789E", "#264F7C", "#87A8C8", "#B9D2E8"],
+        background: "#E9EFF6",
+        cardBg: "#FFFFFF",
+        cardBorder: "#D2E0EE",
+        headerGradient: "linear-gradient(135deg, #0F2238 0%, #1D4A74 100%)",
+        tableAccent: "#1D4A74",
+        isDark: false
+      },
+      {
+        id: "fintech-emerald",
+        family: "finanzas",
+        themeMode: "light",
+        filename: "PaletaFinanza_FintechEmerald.json",
+        name: "Fintech Emerald Growth",
+        category: "Crecimiento & ESG",
+        tagline: "Esmeralda, Menta y Verde Inversión",
+        description: "Enfocada en finanzas sostenibles y fintechs. Fondo claro verde suave con tarjetas blancas y cabecera verde bosque.",
+        isOriginal: false,
+        headingColor: "#064E3B",
+        textColor: "#064E3B",
+        textMuted: "#047857",
+        dataColors: ["#10B981", "#059669", "#34D399", "#047857", "#6EE7B7", "#0F766E", "#14B8A6", "#064E3B"],
+        background: "#F0FDF4",
+        cardBg: "#FFFFFF",
+        cardBorder: "#DCFCE7",
+        headerGradient: "linear-gradient(135deg, #064E3B 0%, #047857 100%)",
+        tableAccent: "#10B981",
+        isDark: false
+      },
+      {
+        id: "wallstreet-navy",
+        family: "finanzas",
+        themeMode: "light",
+        filename: "PaletaFinanza_WallStreetNavy.json",
+        name: "Wall Street Classic Navy",
+        category: "Banca Corporativa",
+        tagline: "Azul Zafiro, Cobalto y Platino",
+        description: "Inspirada en bancas de inversión. Fondo claro platino con tarjetas blancas y cabecera en azul marino institucional.",
+        isOriginal: false,
+        headingColor: "#1E3A8A",
+        textColor: "#1E3A8A",
+        textMuted: "#475569",
+        dataColors: ["#1D4ED8", "#2563EB", "#3B82F6", "#1E3A8A", "#60A5FA", "#93C5FD", "#0F172A", "#475569"],
+        background: "#F8FAFC",
+        cardBg: "#FFFFFF",
+        cardBorder: "#E2E8F0",
+        headerGradient: "linear-gradient(135deg, #1E3A8A 0%, #0F172A 100%)",
+        tableAccent: "#1D4ED8",
+        isDark: false
+      },
+      {
+        id: "risk-amber",
+        family: "finanzas",
+        themeMode: "light",
+        filename: "PaletaFinanza_RiskYieldAmber.json",
+        name: "Risk & Yield Amber Copper",
+        category: "Renta Fija & Commodities",
+        tagline: "Ámbar Cálido, Cobre y Terracota",
+        description: "Diseñada para análisis de rendimientos y riesgo. Fondo claro ámbar sutil con cabecera en bronce tostado.",
+        isOriginal: false,
+        headingColor: "#78350F",
+        textColor: "#78350F",
+        textMuted: "#92400E",
+        dataColors: ["#D97706", "#F59E0B", "#B45309", "#78350F", "#FBBF24", "#EA580C", "#92400E", "#FDE68A"],
+        background: "#FFFBEB",
+        cardBg: "#FFFFFF",
+        cardBorder: "#FEF3C7",
+        headerGradient: "linear-gradient(135deg, #78350F 0%, #451A03 100%)",
+        tableAccent: "#D97706",
+        isDark: false
+      },
+      {
+        id: "nordic-glacier",
+        family: "azules",
+        themeMode: "light",
+        filename: "PaletaAzules_NordicGlacier.json",
+        name: "Nordic Glacier & Frost",
+        category: "Tecnología & SaaS",
+        tagline: "Azul Glaciar, Ártico y Cian Frío",
+        description: "Esquema nórdico fresco de tonos helados. Fondo claro ártico con tarjetas blancas y cabecera en azul noche.",
+        isOriginal: false,
+        headingColor: "#0F2744",
+        textColor: "#1A202C",
+        textMuted: "#64748B",
+        dataColors: ["#2B6CB0", "#3182CE", "#4299E1", "#1A365D", "#63B3ED", "#2C5282", "#90CDF4", "#BEE3F8"],
+        background: "#F4F8FC",
+        cardBg: "#FFFFFF",
+        cardBorder: "#E2E8F0",
+        headerGradient: "linear-gradient(135deg, #0F2744 0%, #1A365D 100%)",
+        tableAccent: "#2B6CB0",
+        isDark: false
+      },
+      {
+        id: "petrol-teal",
+        family: "azules",
+        themeMode: "light",
+        filename: "PaletaAzules_PetrolTeal.json",
+        name: "Petrol Blue & Oceanic Teal",
+        category: "Supply Chain & Operaciones",
+        tagline: "Azul Petróleo, Cerceta y Aguamarina",
+        description: "Gama sofisticada con tinte petróleo. Fondo claro aguamarina con tarjetas blancas y cabecera petróleo profundo.",
+        isOriginal: false,
+        headingColor: "#082F3B",
+        textColor: "#134E4A",
+        textMuted: "#0F766E",
+        dataColors: ["#0E7490", "#0891B2", "#06B6D4", "#155E75", "#22D3EE", "#164E63", "#67E8F9", "#CFFAFE"],
+        background: "#F0FDFA",
+        cardBg: "#FFFFFF",
+        cardBorder: "#CCFBF1",
+        headerGradient: "linear-gradient(135deg, #082F3B 0%, #164E63 100%)",
+        tableAccent: "#0E7490",
+        isDark: false
+      },
+      {
+        id: "slate-steel-light",
+        family: "azules",
+        themeMode: "light",
+        filename: "PaletaAzules_SlateSteel_Light.json",
+        name: "Slate Steel & Aeronaval Light",
+        category: "Ingeniería & Operaciones",
+        tagline: "Azul Acero Industrial, Gris Pizarra y Fondo Blanco",
+        description: "Versión de alta claridad con fondo blanco puro (#FFFFFF), tarjetas pizarra suave (#F8FAFC) y cabecera corporativa en azul acero grafito.",
+        isOriginal: false,
+        headingColor: "#1E293B",
+        textColor: "#334155",
+        textMuted: "#64748B",
+        dataColors: ["#334155", "#475569", "#64748B", "#1E293B", "#94A3B8", "#0F172A", "#CBD5E1", "#E2E8F0"],
+        background: "#FFFFFF",
+        cardBg: "#F8FAFC",
+        cardBorder: "#E2E8F0",
+        headerGradient: "linear-gradient(135deg, #1E293B 0%, #334155 100%)",
+        tableAccent: "#475569",
+        isDark: false
+      },
+
+      // ==========================================
+      // --- 7 PALETAS CON FONDO OSCURO (DARK) ---
+      // ==========================================
+      {
+        id: "bloomberg-dark",
+        family: "finanzas",
+        themeMode: "dark",
+        filename: "PaletaFinanza_BloombergDarkTitanium.json",
+        name: "Terminal Dark Titanium Luxury",
+        category: "Trading & Mercados",
+        tagline: "Titanio Pizarra, Oro Champán y Grafito",
+        description: "Optimizado para salas de trading. Fondo titanio ultra oscuro (#0B0F19) con acentos ámbar y cian de alto contraste.",
+        isOriginal: false,
+        headingColor: "#FBBF24",
+        textColor: "#F1F5F9",
+        textMuted: "#94A3B8",
+        dataColors: ["#FBBF24", "#38BDF8", "#34D399", "#FB923C", "#A78BFA", "#E2E8F0", "#64748B", "#F87171"],
+        background: "#0B0F19",
+        cardBg: "#141C2E",
+        cardBorder: "rgba(148, 163, 184, 0.22)",
+        headerGradient: "linear-gradient(135deg, #141C2E 0%, #0B0F19 100%)",
+        tableAccent: "#FBBF24",
+        isDark: true
+      },
+      {
+        id: "defi-violet",
+        family: "finanzas",
+        themeMode: "dark",
+        filename: "PaletaFinanza_DefiCyberViolet.json",
+        name: "Modern DeFi & Venture Violet",
+        category: "Cripto & Capital de Riesgo",
+        tagline: "Índigo Profundo, Violeta y Neones",
+        description: "Diseñada para fondos de Venture Capital y DeFi. Fondo violeta noche (#120D29) con acentos neón índigo.",
+        isOriginal: false,
+        headingColor: "#A78BFA",
+        textColor: "#F5F3FF",
+        textMuted: "#C7D2FE",
+        dataColors: ["#8B5CF6", "#A78BFA", "#6366F1", "#C084FC", "#4F46E5", "#E0E7FF", "#312E81", "#7C3AED"],
+        background: "#120D29",
+        cardBg: "#1D163F",
+        cardBorder: "rgba(139, 92, 246, 0.25)",
+        headerGradient: "linear-gradient(135deg, #1D163F 0%, #120D29 100%)",
+        tableAccent: "#8B5CF6",
+        isDark: true
+      },
+      {
+        id: "executive-crimson",
+        family: "finanzas",
+        themeMode: "dark",
+        filename: "PaletaFinanza_PrivateEquityCrimson.json",
+        name: "Private Equity Crimson Reserve",
+        category: "Auditoría & Fusiones",
+        tagline: "Borgoña, Rubí y Pizarra Noble",
+        description: "Esquema corporativo formal para Private Equity. Fondo borgoña vino (#1E020A) con contrastes rubí y carmesí.",
+        isOriginal: false,
+        headingColor: "#FB7185",
+        textColor: "#FFF1F2",
+        textMuted: "#FDA4AF",
+        dataColors: ["#E11D48", "#FB7185", "#BE123C", "#FDA4AF", "#9F1239", "#4C0519", "#881337", "#FECDD3"],
+        background: "#1E020A",
+        cardBg: "#2E0511",
+        cardBorder: "rgba(225, 29, 72, 0.25)",
+        headerGradient: "linear-gradient(135deg, #2E0511 0%, #1E020A 100%)",
+        tableAccent: "#E11D48",
+        isDark: true
+      },
+      {
+        id: "deep-oceanic",
+        family: "azules",
+        themeMode: "dark",
+        filename: "PaletaAzules_DeepOceanic.json",
+        name: "Deep Oceanic Enterprise",
+        category: "Banca & Corporativo",
+        tagline: "Azul Marino Ultramar y Zafiro Puro",
+        description: "Gradiente de azules profundos corporativos. Fondo abisal (#030E1F) con acentos zafiro ultramar puro.",
+        isOriginal: false,
+        headingColor: "#56A1F8",
+        textColor: "#F0F4FA",
+        textMuted: "#93C5FD",
+        dataColors: ["#1E6FD9", "#56A1F8", "#0F3874", "#80BAFF", "#1451A4", "#0A2E66", "#B3D6FF", "#061F47"],
+        background: "#030E1F",
+        cardBg: "#081A36",
+        cardBorder: "rgba(30, 111, 217, 0.28)",
+        headerGradient: "linear-gradient(135deg, #081A36 0%, #030E1F 100%)",
+        tableAccent: "#1E6FD9",
+        isDark: true
+      },
+      {
+        id: "cyber-electric",
+        family: "azules",
+        themeMode: "dark",
+        filename: "PaletaAzules_CyberElectric.json",
+        name: "Cyber Cobalt & Electric Blue",
+        category: "High-Tech & Ciberseguridad",
+        tagline: "Cobalto Intenso, Azul Eléctrico y Neón",
+        description: "Colores de alto impacto para ciberseguridad y trading. Fondo cobalto noche (#040F24) con azul eléctrico brillante.",
+        isOriginal: false,
+        headingColor: "#60A5FA",
+        textColor: "#F0F7FF",
+        textMuted: "#93C5FD",
+        dataColors: ["#2563EB", "#60A5FA", "#1D4ED8", "#93C5FD", "#3B82F6", "#1E40AF", "#BFDBFE", "#1E3A8A"],
+        background: "#040F24",
+        cardBg: "#091A3D",
+        cardBorder: "rgba(37, 99, 235, 0.3)",
+        headerGradient: "linear-gradient(135deg, #091A3D 0%, #040F24 100%)",
+        tableAccent: "#2563EB",
+        isDark: true
+      },
+      {
+        id: "slate-steel",
+        family: "azules",
+        themeMode: "dark",
+        filename: "PaletaAzules_SlateSteel.json",
+        name: "Slate Steel & Aeronaval",
+        category: "Ingeniería & Operaciones",
+        tagline: "Azul Acero Industrial, Gris Pizarra y Plata",
+        description: "Colores templados inspirados en instrumentación naval. Fondo pizarra acero (#0A0F19) con contrastes pulidos.",
+        isOriginal: false,
+        headingColor: "#94A3B8",
+        textColor: "#F1F5F9",
+        textMuted: "#94A3B8",
+        dataColors: ["#475569", "#94A3B8", "#334155", "#CBD5E1", "#64748B", "#1E293B", "#E2E8F0", "#0F172A"],
+        background: "#0A0F19",
+        cardBg: "#131C2D",
+        cardBorder: "rgba(148, 163, 184, 0.25)",
+        headerGradient: "linear-gradient(135deg, #131C2D 0%, #0A0F19 100%)",
+        tableAccent: "#475569",
+        isDark: true
+      },
+      {
+        id: "midnight-oled",
+        family: "azules",
+        themeMode: "dark",
+        filename: "PaletaAzules_MidnightOLED.json",
+        name: "Midnight Sapphire Theme",
+        category: "Analytics & Big Data",
+        tagline: "Zafiro Profundo, Azul Cielo y Carbón",
+        description: "Gradientes ultra contrastados en modo OLED. Fondo zafiro medianoche (#010E14) con acentos cielo brillante.",
+        isOriginal: false,
+        headingColor: "#38BDF8",
+        textColor: "#F0F9FF",
+        textMuted: "#7DD3FC",
+        dataColors: ["#0369A1", "#38BDF8", "#0284C7", "#7DD3FC", "#075985", "#BAE6FD", "#0C4A6E", "#082F49"],
+        background: "#010E14",
+        cardBg: "#031A26",
+        cardBorder: "rgba(56, 189, 248, 0.28)",
+        headerGradient: "linear-gradient(135deg, #031A26 0%, #010E14 100%)",
+        tableAccent: "#0284C7",
+        isDark: true
+      }
+    ];
+
+    let currentPalette = PALETTES[0];
+    let currentFilter = "all";
+    let currentCodeView = "json";
+    let trendChart = null;
+    let portfolioChart = null;
+
+    document.addEventListener("DOMContentLoaded", () => {
+      renderPaletteSelectors();
+      renderMatrixRows();
+      initCharts();
+      applyTheme(currentPalette);
+      updateJSONPreview(currentPalette);
+    });
+
+    function filterCategory(filterKey) {
+      currentFilter = filterKey;
+      const buttons = ["all", "claras", "oscuras", "finanzas", "azules"];
+
+      buttons.forEach(k => {
+        const btn = document.getElementById(`filter-btn-${k}`);
+        if (!btn) return;
+        if (k === filterKey) {
+          btn.className = "px-3 py-1.5 rounded-lg bg-amber-400 text-slate-950 font-bold transition";
+        } else {
+          btn.className = "px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition";
+        }
+      });
+
+      renderPaletteSelectors();
+    }
+
+    function renderPaletteSelectors() {
+      const container = document.getElementById("palette-cards-container");
+      if (!container) return;
+      container.innerHTML = "";
+
+      const filtered = PALETTES.filter(p => {
+        if (currentFilter === "all") return true;
+        if (currentFilter === "claras") return p.themeMode === "light";
+        if (currentFilter === "oscuras") return p.themeMode === "dark";
+        if (currentFilter === "finanzas") return p.family === "finanzas";
+        if (currentFilter === "azules") return p.family === "azules";
+        return true;
+      });
+
+      filtered.forEach((p) => {
+        const isSelected = p.id === currentPalette.id;
+        const isLight = p.themeMode === "light";
+
+        const card = document.createElement("div");
+        card.className = `p-3.5 rounded-xl border transition-all cursor-pointer flex flex-col justify-between ${isSelected
+          ? 'border-amber-400 bg-slate-800/90 shadow-lg ring-1 ring-amber-400/50'
+          : 'border-slate-800 bg-slate-900/70 hover:border-slate-700 hover:bg-slate-800/60'
+          }`;
+        card.onclick = () => selectPalette(p.id);
+
+        const swatchesHtml = p.dataColors.slice(0, 6).map(c =>
+          `<span class="h-4 flex-1 first:rounded-l-sm last:rounded-r-sm" style="background-color: ${c}" title="${c}"></span>`
+        ).join("");
+
+        card.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full ${isSelected ? 'bg-amber-400 text-slate-950' : 'bg-slate-800 text-slate-300'
+          }">
+                ${p.category}
+              </span>
+              <div class="flex items-center gap-1.5">
+                <span class="text-[10px] font-bold px-1.5 py-0.5 rounded ${isLight ? 'bg-emerald-500/15 text-emerald-400 border border-emerald-500/30' : 'bg-sky-500/15 text-sky-400 border border-sky-500/30'
+          }">
+                  ${isLight ? '☀️ Claro' : '🌙 Oscuro'}
+                </span>
+                <span class="w-3 h-3 rounded-full border border-white/20" style="background-color: ${p.background}" title="Fondo: ${p.background}"></span>
+              </div>
+            </div>
+
+            <h4 class="text-sm font-bold text-white mb-0.5 truncate">${p.name}</h4>
+            <p class="text-xs text-slate-400 mb-3 truncate">${p.tagline}</p>
+          </div>
+
+          <div>
+            <div class="flex items-center w-full rounded overflow-hidden shadow-inner mb-3">
+              ${swatchesHtml}
+            </div>
+
+            <div class="flex items-center justify-between text-[11px] pt-2 border-t border-slate-800 text-slate-400">
+              <span>Fondo: <strong style="color: ${isLight ? '#FDE68A' : '#7DD3FC'}">${p.background}</strong></span>
+              <button onclick="event.stopPropagation(); downloadPalette('${p.id}')" class="text-amber-300 hover:text-amber-200 font-bold flex items-center gap-1" title="Descargar .json">
+                <i class="ph-bold ph-download-simple"></i>
+                <span>.json</span>
+              </button>
+            </div>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function selectPalette(id) {
+      const found = PALETTES.find(p => p.id === id);
+      if (found) {
+        currentPalette = found;
+        renderPaletteSelectors();
+        applyTheme(currentPalette);
+        updateJSONPreview(currentPalette);
+      }
+    }
+
+    function applyTheme(palette) {
+      if (!palette) return;
+      const isLight = (palette.themeMode === "light");
+
+      // 1. Metadatos superiores
+      const catBadge = document.getElementById("active-category-badge");
+      if (catBadge) catBadge.innerText = palette.category;
+
+      const modeBadge = document.getElementById("active-mode-badge");
+      if (modeBadge) {
+        modeBadge.innerText = isLight ? "☀️ Fondo Claro" : "🌙 Fondo Oscuro";
+        modeBadge.className = isLight
+          ? "px-2.5 py-0.5 text-xs font-semibold rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30"
+          : "px-2.5 py-0.5 text-xs font-semibold rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30";
+      }
+
+      const idBadge = document.getElementById("active-id-badge");
+      if (idBadge) idBadge.innerText = `ID: ${palette.id}`;
+
+      const nameEl = document.getElementById("active-theme-name");
+      if (nameEl) nameEl.innerText = palette.name;
+
+      const descEl = document.getElementById("active-theme-desc");
+      if (descEl) descEl.innerText = palette.description;
+
+      const bgDot = document.getElementById("active-bg-dot");
+      if (bgDot) bgDot.style.backgroundColor = palette.background;
+
+      const bgText = document.getElementById("active-bg-text");
+      if (bgText) bgText.innerText = palette.background;
+
+      const bgChip = document.getElementById("active-bg-chip");
+      if (bgChip) {
+        bgChip.innerText = palette.background;
+        bgChip.style.backgroundColor = palette.background;
+        bgChip.style.color = isLight ? "#18181B" : "#FFFFFF";
+      }
+
+      // 2. Swatches en ficha activa
+      const swatchesContainer = document.getElementById("swatches-container");
+      if (swatchesContainer) {
+        swatchesContainer.innerHTML = "";
+
+        const allSwatches = [
+          { label: "Fondo Base", hex: palette.background, isBg: true },
+          { label: "Superficie Card", hex: palette.cardBg },
+          { label: "Color Título", hex: palette.headingColor },
+          ...palette.dataColors.map((hex, idx) => ({ label: `Data ${idx + 1}`, hex })),
+          { label: "Tabla Acento", hex: palette.tableAccent }
+        ];
+
+        allSwatches.forEach(sw => {
+          const div = document.createElement("div");
+          div.className = `group relative cursor-pointer p-1.5 rounded-lg border bg-slate-950/60 transition text-center ${sw.isBg ? 'border-amber-400/80 ring-1 ring-amber-400/40' : 'border-slate-800 hover:border-slate-600'
+            }`;
+          div.title = `Copiar ${sw.hex}`;
+          div.onclick = () => copyToClipboard(sw.hex, `Color ${sw.label} (${sw.hex}) copiado`);
+
+          div.innerHTML = `
+            <div class="w-full h-8 rounded-md mb-1.5 shadow-sm border border-white/10 flex items-center justify-center relative overflow-hidden" style="background-color: ${sw.hex}">
+              <i class="ph-bold ph-copy text-xs text-white opacity-0 group-hover:opacity-100 drop-shadow transition"></i>
+              ${sw.isBg ? '<span class="absolute top-0.5 right-0.5 w-2 h-2 rounded-full bg-amber-400" title="Fondo"></span>' : ''}
+            </div>
+            <div class="text-[10px] font-bold text-slate-300 truncate">${sw.label}</div>
+            <div class="text-[9px] font-mono text-slate-400 group-hover:text-amber-300 transition">${sw.hex}</div>
+          `;
+          swatchesContainer.appendChild(div);
+        });
+      }
+
+      // 3. APLICAR FONDO (CLARO U OSCURO) AL DASHBOARD MOCKUP
+      const mockup = document.getElementById("dashboard-mockup");
+      if (mockup) {
+        mockup.style.backgroundColor = palette.background;
+        mockup.style.color = palette.textColor;
+        mockup.style.borderColor = palette.cardBorder;
+      }
+
+      // Banner superior del mockup (Siempre con cabecera oscura corporativa como Docu_Paginas)
+      const headerBanner = document.getElementById("mockup-header-banner");
+      if (headerBanner) {
+        headerBanner.style.background = palette.headerGradient || "linear-gradient(135deg, #2E2A2F 0%, #252C37 100%)";
+      }
+
+      const accentBar = document.getElementById("mockup-accent-bar");
+      if (accentBar) {
+        accentBar.style.background = `linear-gradient(90deg, ${palette.tableAccent} 0%, ${palette.dataColors[1] || palette.tableAccent} 100%)`;
+      }
+
+      const crumbEl = document.getElementById("mockup-crumb");
+      if (crumbEl) crumbEl.style.color = palette.tableAccent;
+
+      const crumbDot = document.getElementById("crumb-dot");
+      if (crumbDot) crumbDot.style.backgroundColor = palette.tableAccent;
+
+      const titleBadge = document.getElementById("title-color-badge");
+      if (titleBadge) {
+        titleBadge.innerText = isLight ? `Modo: Fondo Claro (${palette.background})` : `Modo: Fondo Oscuro (${palette.background})`;
+        titleBadge.style.color = palette.tableAccent;
+        titleBadge.style.borderColor = hexToRgba(palette.tableAccent, 0.4);
+        titleBadge.style.backgroundColor = hexToRgba(palette.tableAccent, 0.12);
+      }
+
+      // Tarjetas KPI
+      const cardBg = palette.cardBg;
+      const cardBorder = palette.cardBorder;
+      const valColor = isLight ? palette.headingColor : "#FFFFFF";
+
+      for (let i = 1; i <= 4; i++) {
+        const card = document.getElementById(`kpi-card-${i}`);
+        if (card) {
+          card.style.backgroundColor = cardBg;
+          card.style.borderColor = cardBorder;
+          card.style.color = palette.textColor;
+        }
+
+        const valEl = document.getElementById(`kpi-val-${i}`);
+        if (valEl) valEl.style.color = valColor;
+
+        const iconBox = document.getElementById(`kpi-icon-${i}`);
+        if (iconBox) {
+          const color = palette.dataColors[(i - 1) % palette.dataColors.length];
+          iconBox.style.backgroundColor = color;
+          iconBox.style.color = getContrastColor(color);
+        }
+      }
+
+      // Paneles contenedores de gráficos
+      ["chart-panel-1", "chart-panel-2", "matrix-container"].forEach(pid => {
+        const p = document.getElementById(pid);
+        if (p) {
+          p.style.backgroundColor = cardBg;
+          p.style.borderColor = cardBorder;
+        }
+      });
+
+      // Encabezados h5 dentro de los paneles
+      const h5Color = isLight ? palette.headingColor : "#FFFFFF";
+      const chTitle1 = document.getElementById("chart-title-1");
+      if (chTitle1) chTitle1.style.color = h5Color;
+
+      const chTitle2 = document.getElementById("chart-title-2");
+      if (chTitle2) chTitle2.style.color = h5Color;
+
+      const matTitle = document.getElementById("matrix-title");
+      if (matTitle) matTitle.style.color = h5Color;
+
+      // Leyenda de dots
+      const dot1 = document.getElementById("legend-dot-1");
+      if (dot1) dot1.style.backgroundColor = palette.tableAccent;
+
+      const dot2 = document.getElementById("legend-dot-2");
+      if (dot2) dot2.style.backgroundColor = palette.dataColors[1] || palette.tableAccent;
+
+      // Matriz financiera
+      const matrixBadge = document.getElementById("matrix-accent-badge");
+      if (matrixBadge) {
+        matrixBadge.style.backgroundColor = hexToRgba(palette.tableAccent, 0.15);
+        matrixBadge.style.borderColor = hexToRgba(palette.tableAccent, 0.4);
+        matrixBadge.style.color = isLight ? palette.headingColor : palette.tableAccent;
+      }
+
+      const tableAccentCode = document.getElementById("table-accent-code");
+      if (tableAccentCode) tableAccentCode.innerText = palette.tableAccent;
+
+      const matrixHeadRow = document.getElementById("matrix-thead-row");
+      if (matrixHeadRow) {
+        matrixHeadRow.style.borderColor = cardBorder;
+        matrixHeadRow.style.backgroundColor = isLight ? "rgba(0,0,0,0.03)" : "rgba(0,0,0,0.25)";
+        matrixHeadRow.querySelectorAll("th").forEach(th => th.style.color = h5Color);
+      }
+
+      const matrixTbody = document.getElementById("matrix-tbody");
+      if (matrixTbody) {
+        matrixTbody.style.borderColor = cardBorder;
+        matrixTbody.querySelectorAll("td").forEach(td => td.style.color = palette.textColor);
+      }
+
+      const matrixTfoot = document.getElementById("matrix-tfoot");
+      if (matrixTfoot) {
+        matrixTfoot.style.borderColor = cardBorder;
+        matrixTfoot.style.backgroundColor = isLight ? "rgba(0,0,0,0.04)" : "rgba(0,0,0,0.3)";
+      }
+
+      const footMargin = document.getElementById("matrix-foot-margin");
+      if (footMargin) footMargin.style.color = palette.tableAccent;
+
+      const totalAccent = document.getElementById("matrix-total-accent");
+      if (totalAccent) totalAccent.style.color = isLight ? palette.headingColor : palette.tableAccent;
+
+      // Actualizar gráficos según modo (claro/oscuro)
+      updateChartsTheme(palette);
+    }
+
+    function initCharts() {
+      // 1. Gráfico de Líneas de Tendencia
+      const ctxTrend = document.getElementById("trendChart").getContext("2d");
+      trendChart = new Chart(ctxTrend, {
+        type: "line",
+        data: {
+          labels: ["Q1 24", "Q2 24", "Q3 24", "Q4 24", "Q1 25", "Q2 25", "Q3 25", "Q4 25", "Q1 26", "Q2 26 (P)"],
+          datasets: [
+            {
+              label: "Ingresos Netos ($M)",
+              data: [14.2, 15.6, 17.1, 19.4, 20.8, 22.3, 23.1, 24.8, 25.5, 26.8],
+              borderColor: currentPalette.tableAccent,
+              backgroundColor: hexToRgba(currentPalette.tableAccent, 0.15),
+              borderWidth: 3,
+              fill: true,
+              tension: 0.35,
+              pointBackgroundColor: currentPalette.tableAccent,
+              pointBorderColor: "#FFFFFF",
+              pointBorderWidth: 1.5,
+              pointRadius: 4.5
+            },
+            {
+              label: "Costos Operativos ($M)",
+              data: [10.1, 10.8, 11.4, 12.0, 12.3, 12.6, 12.8, 13.0, 13.2, 13.4],
+              borderColor: currentPalette.headingColor,
+              backgroundColor: "transparent",
+              borderWidth: 2,
+              borderDash: [5, 5],
+              tension: 0.2,
+              pointBackgroundColor: currentPalette.headingColor,
+              pointBorderColor: "#FFFFFF",
+              pointRadius: 3.5
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false }
+          },
+          scales: {
+            x: {
+              grid: { color: "rgba(148, 163, 184, 0.1)" },
+              ticks: { color: "#64748B", font: { family: "JetBrains Mono", size: 10 } }
+            },
+            y: {
+              grid: { color: "rgba(148, 163, 184, 0.12)" },
+              ticks: {
+                color: "#64748B",
+                font: { family: "JetBrains Mono", size: 10 },
+                callback: v => `$${v}M`
+              }
+            }
+          }
+        }
+      });
+
+      // 2. Gráfico de Dona
+      const ctxPort = document.getElementById("portfolioChart").getContext("2d");
+      portfolioChart = new Chart(ctxPort, {
+        type: "doughnut",
+        data: {
+          labels: ["División A (38%)", "División B (27%)", "División C (20%)", "División D (15%)"],
+          datasets: [{
+            data: [38, 27, 20, 15],
+            backgroundColor: currentPalette.dataColors.slice(0, 4),
+            borderWidth: 2,
+            borderColor: currentPalette.cardBg || "#FFFFFF"
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          cutout: "68%",
+          plugins: {
+            legend: { display: false }
+          }
+        }
+      });
+
+      renderPortfolioLegend(currentPalette);
+    }
+
+    function updateChartsTheme(palette) {
+      if (!trendChart || !portfolioChart) return;
+      const isLight = (palette.themeMode === "light");
+
+      // Actualizar dataset ingresos
+      trendChart.data.datasets[0].borderColor = palette.tableAccent;
+      trendChart.data.datasets[0].backgroundColor = hexToRgba(palette.tableAccent, isLight ? 0.15 : 0.25);
+      trendChart.data.datasets[0].pointBackgroundColor = palette.tableAccent;
+
+      // Actualizar dataset costos
+      trendChart.data.datasets[1].borderColor = palette.headingColor;
+      trendChart.data.datasets[1].pointBackgroundColor = palette.headingColor;
+
+      // Actualizar rejilla
+      const gridColor = isLight ? "rgba(0, 0, 0, 0.05)" : "rgba(255, 255, 255, 0.08)";
+      const tickColor = isLight ? "#64748B" : "#94A3B8";
+
+      trendChart.options.scales.x.grid.color = gridColor;
+      trendChart.options.scales.x.ticks.color = tickColor;
+      trendChart.options.scales.y.grid.color = gridColor;
+      trendChart.options.scales.y.ticks.color = tickColor;
+
+      trendChart.update();
+
+      // Actualizar dona
+      portfolioChart.data.datasets[0].backgroundColor = palette.dataColors.slice(0, 4);
+      portfolioChart.data.datasets[0].borderColor = palette.cardBg;
+      portfolioChart.update();
+
+      renderPortfolioLegend(palette);
+    }
+
+    function renderPortfolioLegend(palette) {
+      const grid = document.getElementById("portfolio-legend-grid");
+      if (!grid) return;
+      grid.innerHTML = "";
+
+      const labels = ["División A", "División B", "División C", "División D"];
+      const percents = ["38%", "27%", "20%", "15%"];
+
+      labels.forEach((lbl, i) => {
+        const color = palette.dataColors[i % palette.dataColors.length];
+        const item = document.createElement("div");
+        item.className = "flex items-center justify-between text-xs";
+        item.innerHTML = `
+          <span class="flex items-center gap-1.5 truncate">
+            <span class="w-2.5 h-2.5 rounded-full flex-shrink-0" style="background-color: ${color}"></span>
+            <span class="truncate opacity-85">${lbl}</span>
+          </span>
+          <span class="font-mono font-bold">${percents[i]}</span>
+        `;
+        grid.appendChild(item);
+      });
+    }
+
+    const MATRIX_ROWS = [
+      { unit: "División Minería & Extracción", q1: "$1,850M", q2: "$2,100M", q3: "$2,350M", q4: "$2,200M", margin: "34.2%", vol: "Baja (3.1%)", ebit: "$8,500,000" },
+      { unit: "Energía & Servicios Industriales", q1: "$1,420M", q2: "$1,610M", q3: "$1,780M", q4: "$1,740M", margin: "28.6%", vol: "Media (5.4%)", ebit: "$6,550,000" },
+      { unit: "Manufactura Pesada & Maquinaria", q1: "$1,150M", q2: "$1,300M", q3: "$1,450M", q4: "$1,400M", margin: "25.1%", vol: "Baja (3.8%)", ebit: "$5,300,000" },
+      { unit: "Logística y Suministros Globales", q1: "$1,000M", q2: "$1,100M", q3: "$1,200M", q4: "$1,200M", margin: "24.5%", vol: "Alta (7.2%)", ebit: "$4,500,000" }
+    ];
+
+    function renderMatrixRows() {
+      const tbody = document.getElementById("matrix-tbody");
+      if (!tbody) return;
+      tbody.innerHTML = MATRIX_ROWS.map(r => `
+        <tr class="hover:bg-black/5 transition">
+          <td class="py-3 px-4 font-sans font-semibold">${r.unit}</td>
+          <td class="py-3 px-4">${r.q1}</td>
+          <td class="py-3 px-4">${r.q2}</td>
+          <td class="py-3 px-4">${r.q3}</td>
+          <td class="py-3 px-4">${r.q4}</td>
+          <td class="py-3 px-4 font-bold">${r.margin}</td>
+          <td class="py-3 px-4"><span class="px-1.5 py-0.5 rounded text-[11px] font-sans font-semibold text-emerald-600 bg-emerald-500/15">${r.vol}</span></td>
+          <td class="py-3 px-4 text-right font-bold">${r.ebit}</td>
+        </tr>
+      `).join("");
+    }
+
+    function setCodeView(mode) {
+      currentCodeView = mode;
+      const btnJson = document.getElementById("tab-btn-json");
+      const btnCss = document.getElementById("tab-btn-css");
+
+      if (mode === "json") {
+        btnJson.className = "px-3 py-1.5 rounded-lg bg-amber-400 text-slate-950 text-xs font-bold transition";
+        btnCss.className = "px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-slate-200 transition";
+      } else {
+        btnCss.className = "px-3 py-1.5 rounded-lg bg-amber-400 text-slate-950 text-xs font-bold transition";
+        btnJson.className = "px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-slate-200 transition";
+      }
+      updateJSONPreview(currentPalette);
+    }
+
+    function updateJSONPreview(palette) {
+      const pre = document.getElementById("json-preview");
+      if (!pre) return;
+      if (currentCodeView === "json") {
+        const htmlJson = generateHTMLJsonObject(palette);
+        pre.innerText = JSON.stringify(htmlJson, null, 2);
+      } else {
+        pre.innerText = generateCssVariablesString(palette);
+      }
+    }
+
+    function generateHTMLJsonObject(palette) {
+      return {
+        name: palette.name,
+        target: "html",
+        themeMode: palette.themeMode,
+        isDark: palette.isDark,
+        typography: {
+          headingColor: palette.headingColor,
+          textColor: palette.textColor,
+          textMuted: palette.textMuted
+        },
+        colors: {
+          primary: palette.dataColors[0],
+          secondary: palette.dataColors[1] || palette.tableAccent,
+          accent: palette.tableAccent,
+          background: palette.background,
+          surface: palette.cardBg,
+          border: palette.cardBorder
+        },
+        chartColors: palette.dataColors,
+        cssVariables: {
+          "--color-heading": palette.headingColor,
+          "--color-text": palette.textColor,
+          "--color-text-muted": palette.textMuted,
+          "--color-primary": palette.dataColors[0],
+          "--color-secondary": palette.dataColors[1] || palette.tableAccent,
+          "--color-accent": palette.tableAccent,
+          "--color-bg": palette.background,
+          "--color-surface": palette.cardBg,
+          "--color-border": palette.cardBorder
+        }
+      };
+    }
+
+    function generateCssVariablesString(palette) {
+      return `:root {
+  /* Modo: ${palette.themeMode === 'light' ? 'Fondo Claro' : 'Fondo Oscuro'} */
+  --color-bg: ${palette.background};
+  --color-surface: ${palette.cardBg};
+  --color-border: ${palette.cardBorder};
+
+  /* Tipografía */
+  --color-heading: ${palette.headingColor};
+  --color-text: ${palette.textColor};
+  --color-text-muted: ${palette.textMuted};
+
+  /* Colores de Acento y Datos */
+  --color-primary: ${palette.dataColors[0]};
+  --color-secondary: ${palette.dataColors[1] || palette.tableAccent};
+  --color-accent: ${palette.tableAccent};
+
+  /* Paleta para Gráficos / Dashboards */
+${palette.dataColors.map((c, i) => `  --chart-color-${i + 1}: ${c};`).join("\n")}
+}`;
+    }
+
+    function downloadPalette(id) {
+      const palette = PALETTES.find(p => p.id === id) || currentPalette;
+      const jsonObj = generateHTMLJsonObject(palette);
+      const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(jsonObj, null, 2));
+      const downloadAnchor = document.createElement("a");
+      downloadAnchor.setAttribute("href", dataStr);
+      downloadAnchor.setAttribute("download", palette.filename);
+      document.body.appendChild(downloadAnchor);
+      downloadAnchor.click();
+      downloadAnchor.remove();
+
+      showToast(`Descargado "${palette.filename}" (${palette.themeMode === 'light' ? 'Fondo Claro' : 'Fondo Oscuro'})`, "ph-download-simple text-amber-400");
+    }
+
+    function downloadActivePaletteJSON() {
+      downloadPalette(currentPalette.id);
+    }
+
+    function copyPaletteJSON() {
+      const jsonObj = generateHTMLJsonObject(currentPalette);
+      navigator.clipboard.writeText(JSON.stringify(jsonObj, null, 2)).then(() => {
+        showToast("JSON para HTML copiado al portapapeles", "ph-check-circle text-emerald-400");
+      });
+    }
+
+    function copyCSSVariables() {
+      const cssStr = generateCssVariablesString(currentPalette);
+      navigator.clipboard.writeText(cssStr).then(() => {
+        showToast("Variables CSS (:root) copiadas al portapapeles", "ph-brackets-curly text-emerald-400");
+      });
+    }
+
+    function copyCurrentCodeView() {
+      if (currentCodeView === "json") {
+        copyPaletteJSON();
+      } else {
+        copyCSSVariables();
+      }
+    }
+
+    function copyToClipboard(text, msg) {
+      navigator.clipboard.writeText(text).then(() => {
+        showToast(msg || `Copiado: ${text}`, "ph-copy text-amber-400");
+      });
+    }
+
+    function downloadAllPalettesZip() {
+      let delay = 0;
+      PALETTES.forEach((p) => {
+        setTimeout(() => {
+          downloadPalette(p.id);
+        }, delay);
+        delay += 250;
+      });
+      showToast("Descargando las 14 paletas en formato JSON...", "ph-download-simple text-amber-400");
+    }
+
+    function scrollToExplorer() {
+      const el = document.getElementById("variants-selector");
+      if (el) el.scrollIntoView({ behavior: "smooth" });
+    }
+
+    function hexToRgba(hex, alpha) {
+      if (!hex || hex[0] !== "#") return hex;
+      let c = hex.slice(1);
+      if (c.length === 3) c = c.split("").map(x => x + x).join("");
+      const r = parseInt(c.substring(0, 2), 16) || 0;
+      const g = parseInt(c.substring(2, 4), 16) || 0;
+      const b = parseInt(c.substring(4, 6), 16) || 0;
+      return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+    }
+
+    function getContrastColor(hex) {
+      if (!hex || hex[0] !== "#") return "#FFFFFF";
+      let c = hex.slice(1);
+      if (c.length === 3) c = c.split("").map(x => x + x).join("");
+      const r = parseInt(c.substring(0, 2), 16) || 0;
+      const g = parseInt(c.substring(2, 4), 16) || 0;
+      const b = parseInt(c.substring(4, 6), 16) || 0;
+      const yiq = ((r * 299) + (g * 587) + (b * 114)) / 1000;
+      return (yiq >= 150) ? "#18181B" : "#FFFFFF";
+    }
+
+    function showToast(message, iconClass = "ph-check-circle text-emerald-400") {
+      const toast = document.getElementById("toast");
+      const msg = document.getElementById("toast-message");
+      const icon = document.getElementById("toast-icon");
+      if (!toast || !msg) return;
+
+      msg.innerText = message;
+      if (icon) icon.className = `ph ${iconClass} text-xl`;
+      toast.classList.remove("translate-y-24", "opacity-0");
+      toast.classList.add("translate-y-0", "opacity-100");
+
+      setTimeout(() => {
+        toast.classList.remove("translate-y-0", "opacity-100");
+        toast.classList.add("translate-y-24", "opacity-0");
+      }, 3000);
+    }
+  </script>
+</body>
+
+</html>

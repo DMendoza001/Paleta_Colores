@@ -1,0 +1,42 @@
+﻿{
+    "name":  "Risk \u0026 Yield Amber Copper",
+    "category":  "Renta Fija \u0026 Commodities",
+    "tagline":  "Ámbar Cálido, Cobre y Terracota",
+    "target":  "html",
+    "themeMode":  "light",
+    "isDark":  false,
+    "typography":  {
+                       "headingColor":  "#78350F",
+                       "textColor":  "#78350F",
+                       "textMuted":  "#92400E"
+                   },
+    "colors":  {
+                   "primary":  "#D97706",
+                   "secondary":  "#F59E0B",
+                   "accent":  "#D97706",
+                   "background":  "#FFFBEB",
+                   "surface":  "#FFFFFF",
+                   "border":  "#FEF3C7"
+               },
+    "chartColors":  [
+                        "#D97706",
+                        "#F59E0B",
+                        "#B45309",
+                        "#78350F",
+                        "#FBBF24",
+                        "#EA580C",
+                        "#92400E",
+                        "#FDE68A"
+                    ],
+    "cssVariables":  {
+                         "--color-heading":  "#78350F",
+                         "--color-text":  "#78350F",
+                         "--color-text-muted":  "#92400E",
+                         "--color-primary":  "#D97706",
+                         "--color-secondary":  "#F59E0B",
+                         "--color-accent":  "#D97706",
+                         "--color-bg":  "#FFFBEB",
+                         "--color-surface":  "#FFFFFF",
+                         "--color-border":  "#FEF3C7"
+                     }
+}

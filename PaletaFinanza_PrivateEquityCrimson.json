@@ -1,0 +1,42 @@
+﻿{
+    "name":  "Private Equity Crimson Reserve",
+    "category":  "Auditoría \u0026 Fusiones",
+    "tagline":  "Borgoña, Rubí y Pizarra Noble",
+    "target":  "html",
+    "themeMode":  "dark",
+    "isDark":  true,
+    "typography":  {
+                       "headingColor":  "#FB7185",
+                       "textColor":  "#FFF1F2",
+                       "textMuted":  "#FDA4AF"
+                   },
+    "colors":  {
+                   "primary":  "#E11D48",
+                   "secondary":  "#FB7185",
+                   "accent":  "#E11D48",
+                   "background":  "#1E020A",
+                   "surface":  "#2E0511",
+                   "border":  "rgba(225, 29, 72, 0.25)"
+               },
+    "chartColors":  [
+                        "#E11D48",
+                        "#FB7185",
+                        "#BE123C",
+                        "#FDA4AF",
+                        "#9F1239",
+                        "#4C0519",
+                        "#881337",
+                        "#FECDD3"
+                    ],
+    "cssVariables":  {
+                         "--color-heading":  "#FB7185",
+                         "--color-text":  "#FFF1F2",
+                         "--color-text-muted":  "#FDA4AF",
+                         "--color-primary":  "#E11D48",
+                         "--color-secondary":  "#FB7185",
+                         "--color-accent":  "#E11D48",
+                         "--color-bg":  "#1E020A",
+                         "--color-surface":  "#2E0511",
+                         "--color-border":  "rgba(225, 29, 72, 0.25)"
+                     }
+}

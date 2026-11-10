@@ -1,0 +1,42 @@
+﻿{
+    "name":  "Fintech Emerald Growth",
+    "category":  "Crecimiento \u0026 ESG",
+    "tagline":  "Esmeralda, Menta y Verde Inversión",
+    "target":  "html",
+    "themeMode":  "light",
+    "isDark":  false,
+    "typography":  {
+                       "headingColor":  "#064E3B",
+                       "textColor":  "#064E3B",
+                       "textMuted":  "#047857"
+                   },
+    "colors":  {
+                   "primary":  "#10B981",
+                   "secondary":  "#059669",
+                   "accent":  "#10B981",
+                   "background":  "#F0FDF4",
+                   "surface":  "#FFFFFF",
+                   "border":  "#DCFCE7"
+               },
+    "chartColors":  [
+                        "#10B981",
+                        "#059669",
+                        "#34D399",
+                        "#047857",
+                        "#6EE7B7",
+                        "#0F766E",
+                        "#14B8A6",
+                        "#064E3B"
+                    ],
+    "cssVariables":  {
+                         "--color-heading":  "#064E3B",
+                         "--color-text":  "#064E3B",
+                         "--color-text-muted":  "#047857",
+                         "--color-primary":  "#10B981",
+                         "--color-secondary":  "#059669",
+                         "--color-accent":  "#10B981",
+                         "--color-bg":  "#F0FDF4",
+                         "--color-surface":  "#FFFFFF",
+                         "--color-border":  "#DCFCE7"
+                     }
+}

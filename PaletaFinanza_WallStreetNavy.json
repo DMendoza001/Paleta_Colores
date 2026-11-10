@@ -1,0 +1,42 @@
+﻿{
+    "name":  "Wall Street Classic Navy",
+    "category":  "Banca Corporativa",
+    "tagline":  "Azul Zafiro, Cobalto y Platino",
+    "target":  "html",
+    "themeMode":  "light",
+    "isDark":  false,
+    "typography":  {
+                       "headingColor":  "#1E3A8A",
+                       "textColor":  "#1E3A8A",
+                       "textMuted":  "#475569"
+                   },
+    "colors":  {
+                   "primary":  "#1D4ED8",
+                   "secondary":  "#2563EB",
+                   "accent":  "#1D4ED8",
+                   "background":  "#F8FAFC",
+                   "surface":  "#FFFFFF",
+                   "border":  "#E2E8F0"
+               },
+    "chartColors":  [
+                        "#1D4ED8",
+                        "#2563EB",
+                        "#3B82F6",
+                        "#1E3A8A",
+                        "#60A5FA",
+                        "#93C5FD",
+                        "#0F172A",
+                        "#475569"
+                    ],
+    "cssVariables":  {
+                         "--color-heading":  "#1E3A8A",
+                         "--color-text":  "#1E3A8A",
+                         "--color-text-muted":  "#475569",
+                         "--color-primary":  "#1D4ED8",
+                         "--color-secondary":  "#2563EB",
+                         "--color-accent":  "#1D4ED8",
+                         "--color-bg":  "#F8FAFC",
+                         "--color-surface":  "#FFFFFF",
+                         "--color-border":  "#E2E8F0"
+                     }
+}

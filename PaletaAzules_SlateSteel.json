@@ -1,0 +1,42 @@
+﻿{
+    "name":  "Slate Steel \u0026 Aeronaval",
+    "category":  "Ingeniería \u0026 Operaciones",
+    "tagline":  "Azul Acero Industrial, Gris Pizarra y Plata",
+    "target":  "html",
+    "themeMode":  "dark",
+    "isDark":  true,
+    "typography":  {
+                       "headingColor":  "#94A3B8",
+                       "textColor":  "#F1F5F9",
+                       "textMuted":  "#94A3B8"
+                   },
+    "colors":  {
+                   "primary":  "#475569",
+                   "secondary":  "#94A3B8",
+                   "accent":  "#475569",
+                   "background":  "#0A0F19",
+                   "surface":  "#131C2D",
+                   "border":  "rgba(148, 163, 184, 0.25)"
+               },
+    "chartColors":  [
+                        "#475569",
+                        "#94A3B8",
+                        "#334155",
+                        "#CBD5E1",
+                        "#64748B",
+                        "#1E293B",
+                        "#E2E8F0",
+                        "#0F172A"
+                    ],
+    "cssVariables":  {
+                         "--color-heading":  "#94A3B8",
+                         "--color-text":  "#F1F5F9",
+                         "--color-text-muted":  "#94A3B8",
+                         "--color-primary":  "#475569",
+                         "--color-secondary":  "#94A3B8",
+                         "--color-accent":  "#475569",
+                         "--color-bg":  "#0A0F19",
+                         "--color-surface":  "#131C2D",
+                         "--color-border":  "rgba(148, 163, 184, 0.25)"
+                     }
+}

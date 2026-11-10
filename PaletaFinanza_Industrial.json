@@ -1,0 +1,42 @@
+﻿{
+    "name":  "Pantone Industrial Palette",
+    "category":  "Finanzas Clásica",
+    "tagline":  "Oro Industrial, Carbón y Grises Técnicos",
+    "target":  "html",
+    "themeMode":  "light",
+    "isDark":  false,
+    "typography":  {
+                       "headingColor":  "#2E2A2F",
+                       "textColor":  "#2E2A2F",
+                       "textMuted":  "#605C5E"
+                   },
+    "colors":  {
+                   "primary":  "#F4D03F",
+                   "secondary":  "#BAA063",
+                   "accent":  "#F4D03F",
+                   "background":  "#F2F4F8",
+                   "surface":  "#FFFFFF",
+                   "border":  "#E2E8F0"
+               },
+    "chartColors":  [
+                        "#F4D03F",
+                        "#BAA063",
+                        "#2E2A2F",
+                        "#605C5E",
+                        "#878994",
+                        "#CDCAC0",
+                        "#252C37",
+                        "#F8CC5A"
+                    ],
+    "cssVariables":  {
+                         "--color-heading":  "#2E2A2F",
+                         "--color-text":  "#2E2A2F",
+                         "--color-text-muted":  "#605C5E",
+                         "--color-primary":  "#F4D03F",
+                         "--color-secondary":  "#BAA063",
+                         "--color-accent":  "#F4D03F",
+                         "--color-bg":  "#F2F4F8",
+                         "--color-surface":  "#FFFFFF",
+                         "--color-border":  "#E2E8F0"
+                     }
+}

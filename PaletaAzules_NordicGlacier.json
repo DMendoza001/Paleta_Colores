@@ -1,0 +1,42 @@
+﻿{
+    "name":  "Nordic Glacier \u0026 Frost",
+    "category":  "Tecnología \u0026 SaaS",
+    "tagline":  "Azul Glaciar, Ártico y Cian Frío",
+    "target":  "html",
+    "themeMode":  "light",
+    "isDark":  false,
+    "typography":  {
+                       "headingColor":  "#0F2744",
+                       "textColor":  "#1A202C",
+                       "textMuted":  "#64748B"
+                   },
+    "colors":  {
+                   "primary":  "#2B6CB0",
+                   "secondary":  "#3182CE",
+                   "accent":  "#2B6CB0",
+                   "background":  "#F4F8FC",
+                   "surface":  "#FFFFFF",
+                   "border":  "#E2E8F0"
+               },
+    "chartColors":  [
+                        "#2B6CB0",
+                        "#3182CE",
+                        "#4299E1",
+                        "#1A365D",
+                        "#63B3ED",
+                        "#2C5282",
+                        "#90CDF4",
+                        "#BEE3F8"
+                    ],
+    "cssVariables":  {
+                         "--color-heading":  "#0F2744",
+                         "--color-text":  "#1A202C",
+                         "--color-text-muted":  "#64748B",
+                         "--color-primary":  "#2B6CB0",
+                         "--color-secondary":  "#3182CE",
+                         "--color-accent":  "#2B6CB0",
+                         "--color-bg":  "#F4F8FC",
+                         "--color-surface":  "#FFFFFF",
+                         "--color-border":  "#E2E8F0"
+                     }
+}

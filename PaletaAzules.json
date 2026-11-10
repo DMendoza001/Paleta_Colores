@@ -1,0 +1,16 @@
+{
+  "name": "CRM Pipeline Blue Theme",
+  "dataColors": [
+    "#37638B",
+    "#1D4A74",
+    "#6E91B3",
+    "#A2BFDB",
+    "#50789E",
+    "#264F7C",
+    "#87A8C8",
+    "#B9D2E8"
+  ],
+  "background": "#E9EFF6",
+  "foreground": "#1E293B",
+  "tableAccent": "#1D4A74"
+}

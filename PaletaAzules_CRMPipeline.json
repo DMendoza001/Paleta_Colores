@@ -1,0 +1,42 @@
+﻿{
+    "name":  "CRM Pipeline Blue Theme",
+    "category":  "CRM \u0026 Ventas B2B",
+    "tagline":  "Azul Acero, Zafiro y Azul Cielo Suave",
+    "target":  "html",
+    "themeMode":  "light",
+    "isDark":  false,
+    "typography":  {
+                       "headingColor":  "#0F2238",
+                       "textColor":  "#1E293B",
+                       "textMuted":  "#64748B"
+                   },
+    "colors":  {
+                   "primary":  "#37638B",
+                   "secondary":  "#1D4A74",
+                   "accent":  "#1D4A74",
+                   "background":  "#E9EFF6",
+                   "surface":  "#FFFFFF",
+                   "border":  "#D2E0EE"
+               },
+    "chartColors":  [
+                        "#37638B",
+                        "#1D4A74",
+                        "#6E91B3",
+                        "#A2BFDB",
+                        "#50789E",
+                        "#264F7C",
+                        "#87A8C8",
+                        "#B9D2E8"
+                    ],
+    "cssVariables":  {
+                         "--color-heading":  "#0F2238",
+                         "--color-text":  "#1E293B",
+                         "--color-text-muted":  "#64748B",
+                         "--color-primary":  "#37638B",
+                         "--color-secondary":  "#1D4A74",
+                         "--color-accent":  "#1D4A74",
+                         "--color-bg":  "#E9EFF6",
+                         "--color-surface":  "#FFFFFF",
+                         "--color-border":  "#D2E0EE"
+                     }
+}

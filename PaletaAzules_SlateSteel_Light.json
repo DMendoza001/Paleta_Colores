@@ -1,0 +1,43 @@
+{
+  "name": "Slate Steel & Aeronaval Light",
+  "category": "Ingeniería & Operaciones",
+  "tagline": "Azul Acero Industrial, Gris Pizarra y Fondo Blanco",
+  "target": "html",
+  "themeMode": "light",
+  "isDark": false,
+  "typography": {
+    "headingColor": "#1E293B",
+    "textColor": "#334155",
+    "textMuted": "#64748B"
+  },
+  "colors": {
+    "primary": "#334155",
+    "secondary": "#475569",
+    "accent": "#475569",
+    "background": "#FFFFFF",
+    "surface": "#F8FAFC",
+    "border": "#E2E8F0"
+  },
+  "chartColors": [
+    "#334155",
+    "#475569",
+    "#64748B",
+    "#1E293B",
+    "#94A3B8",
+    "#0F172A",
+    "#CBD5E1",
+    "#E2E8F0"
+  ],
+  "cssVariables": {
+    "--color-heading": "#1E293B",
+    "--color-text": "#334155",
+    "--color-text-muted": "#64748B",
+    "--color-primary": "#334155",
+    "--color-secondary": "#475569",
+    "--color-accent": "#475569",
+    "--color-bg": "#FFFFFF",
+    "--color-surface": "#F8FAFC",
+    "--color-border": "#E2E8F0"
+  }
+}
+

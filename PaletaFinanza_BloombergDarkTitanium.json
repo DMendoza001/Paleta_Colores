@@ -1,0 +1,42 @@
+﻿{
+    "name":  "Terminal Dark Titanium Luxury",
+    "category":  "Trading \u0026 Mercados",
+    "tagline":  "Titanio Pizarra, Oro Champán y Grafito",
+    "target":  "html",
+    "themeMode":  "dark",
+    "isDark":  true,
+    "typography":  {
+                       "headingColor":  "#FBBF24",
+                       "textColor":  "#F1F5F9",
+                       "textMuted":  "#94A3B8"
+                   },
+    "colors":  {
+                   "primary":  "#FBBF24",
+                   "secondary":  "#38BDF8",
+                   "accent":  "#FBBF24",
+                   "background":  "#0B0F19",
+                   "surface":  "#141C2E",
+                   "border":  "rgba(148, 163, 184, 0.22)"
+               },
+    "chartColors":  [
+                        "#FBBF24",
+                        "#38BDF8",
+                        "#34D399",
+                        "#FB923C",
+                        "#A78BFA",
+                        "#E2E8F0",
+                        "#64748B",
+                        "#F87171"
+                    ],
+    "cssVariables":  {
+                         "--color-heading":  "#FBBF24",
+                         "--color-text":  "#F1F5F9",
+                         "--color-text-muted":  "#94A3B8",
+                         "--color-primary":  "#FBBF24",
+                         "--color-secondary":  "#38BDF8",
+                         "--color-accent":  "#FBBF24",
+                         "--color-bg":  "#0B0F19",
+                         "--color-surface":  "#141C2E",
+                         "--color-border":  "rgba(148, 163, 184, 0.22)"
+                     }
+}
