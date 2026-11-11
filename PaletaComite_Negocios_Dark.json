@@ -1,0 +1,57 @@
+{
+  "name": "Comité de Negocios Dark",
+  "category": "Comité & Directorio",
+  "tagline": "Pizarra Noche, Azul Pantone y Gris Perla",
+  "target": "html",
+  "themeMode": "dark",
+  "isDark": true,
+  "headerBanner": {
+    "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+    "background": "#262B3A",
+    "gradient": "linear-gradient(135deg, #262B3A 0%, #1C202B 100%)",
+    "textColor": "#FFFFFF",
+    "subtextColor": "#C6D2E0"
+  },
+  "typography": {
+    "headingColor": "#C6D2E0",
+    "textColor": "#E8ECF2",
+    "textMuted": "#AEB2B5",
+    "headerText": "#FFFFFF",
+    "headerSubtext": "#C6D2E0"
+  },
+  "colors": {
+    "primary": "#6B89BA",
+    "secondary": "#89A0C2",
+    "accent": "#6B89BA",
+    "background": "#1C202B",
+    "surface": "#262B3A",
+    "border": "rgba(198, 210, 224, 0.2)",
+    "headerBg": "#262B3A",
+    "headerGradient": "linear-gradient(135deg, #262B3A 0%, #1C202B 100%)"
+  },
+  "chartColors": [
+    "#6B89BA",
+    "#89A0C2",
+    "#9497A0",
+    "#ABC0DC",
+    "#7C8A9E",
+    "#AEB2B5",
+    "#B8C7DC",
+    "#D5D5D8"
+  ],
+  "cssVariables": {
+    "--color-header-bg": "#262B3A",
+    "--color-header-gradient": "linear-gradient(135deg, #262B3A 0%, #1C202B 100%)",
+    "--color-header-text": "#FFFFFF",
+    "--color-header-subtext": "#C6D2E0",
+    "--color-heading": "#C6D2E0",
+    "--color-text": "#E8ECF2",
+    "--color-text-muted": "#AEB2B5",
+    "--color-primary": "#6B89BA",
+    "--color-secondary": "#89A0C2",
+    "--color-accent": "#6B89BA",
+    "--color-bg": "#1C202B",
+    "--color-surface": "#262B3A",
+    "--color-border": "rgba(198, 210, 224, 0.2)"
+  }
+}

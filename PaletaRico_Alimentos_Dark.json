@@ -1,0 +1,57 @@
+{
+  "name": "Rico Alimentos Dark",
+  "category": "Corporación Rico SAC",
+  "tagline": "Azul Marino Rico, Ámbar Trigo y Acero",
+  "target": "html",
+  "themeMode": "dark",
+  "isDark": true,
+  "headerBanner": {
+    "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+    "background": "#273147",
+    "gradient": "linear-gradient(135deg, #273147 0%, #1A2232 100%)",
+    "textColor": "#FFFFFF",
+    "subtextColor": "#EAD084"
+  },
+  "typography": {
+    "headingColor": "#EAD084",
+    "textColor": "#F1F3F6",
+    "textMuted": "#A1A5B4",
+    "headerText": "#FFFFFF",
+    "headerSubtext": "#EAD084"
+  },
+  "colors": {
+    "primary": "#DCB258",
+    "secondary": "#6286A8",
+    "accent": "#DCB258",
+    "background": "#1A2232",
+    "surface": "#273147",
+    "border": "rgba(161, 165, 180, 0.22)",
+    "headerBg": "#273147",
+    "headerGradient": "linear-gradient(135deg, #273147 0%, #1A2232 100%)"
+  },
+  "chartColors": [
+    "#DCB258",
+    "#6286A8",
+    "#DE9F56",
+    "#819FB9",
+    "#98A0B0",
+    "#E8C87A",
+    "#A1A5B4",
+    "#C4CBD6"
+  ],
+  "cssVariables": {
+    "--color-header-bg": "#273147",
+    "--color-header-gradient": "linear-gradient(135deg, #273147 0%, #1A2232 100%)",
+    "--color-header-text": "#FFFFFF",
+    "--color-header-subtext": "#EAD084",
+    "--color-heading": "#EAD084",
+    "--color-text": "#F1F3F6",
+    "--color-text-muted": "#A1A5B4",
+    "--color-primary": "#DCB258",
+    "--color-secondary": "#6286A8",
+    "--color-accent": "#DCB258",
+    "--color-bg": "#1A2232",
+    "--color-surface": "#273147",
+    "--color-border": "rgba(161, 165, 180, 0.22)"
+  }
+}

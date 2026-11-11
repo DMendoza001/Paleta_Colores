@@ -1,0 +1,57 @@
+{
+  "name": "Comité Ejecutivo (Azul & Arena)",
+  "category": "Comité & Directorio",
+  "tagline": "Azul Pantone, Arena Mate y Gris Cálido",
+  "target": "html",
+  "themeMode": "light",
+  "isDark": false,
+  "headerBanner": {
+    "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+    "background": "#353A4C",
+    "gradient": "linear-gradient(135deg, #353A4C 0%, #464E63 100%)",
+    "textColor": "#FFFFFF",
+    "subtextColor": "#D2DCE8"
+  },
+  "typography": {
+    "headingColor": "#353A4C",
+    "textColor": "#3C3F4A",
+    "textMuted": "#656466",
+    "headerText": "#FFFFFF",
+    "headerSubtext": "#D2DCE8"
+  },
+  "colors": {
+    "primary": "#5A77A8",
+    "secondary": "#B8A27A",
+    "accent": "#5A77A8",
+    "background": "#F5F6F8",
+    "surface": "#FFFFFF",
+    "border": "#E2E6EE",
+    "headerBg": "#353A4C",
+    "headerGradient": "linear-gradient(135deg, #353A4C 0%, #464E63 100%)"
+  },
+  "chartColors": [
+    "#5A77A8",
+    "#B8A27A",
+    "#778CA8",
+    "#8D8B88",
+    "#95ABC4",
+    "#C9B896",
+    "#AEB2B5",
+    "#C6D2E0"
+  ],
+  "cssVariables": {
+    "--color-header-bg": "#353A4C",
+    "--color-header-gradient": "linear-gradient(135deg, #353A4C 0%, #464E63 100%)",
+    "--color-header-text": "#FFFFFF",
+    "--color-header-subtext": "#D2DCE8",
+    "--color-heading": "#353A4C",
+    "--color-text": "#3C3F4A",
+    "--color-text-muted": "#656466",
+    "--color-primary": "#5A77A8",
+    "--color-secondary": "#B8A27A",
+    "--color-accent": "#5A77A8",
+    "--color-bg": "#F5F6F8",
+    "--color-surface": "#FFFFFF",
+    "--color-border": "#E2E6EE"
+  }
+}

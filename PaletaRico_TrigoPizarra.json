@@ -1,0 +1,57 @@
+{
+  "name": "Rico Agroindustrial (Trigo & Pizarra)",
+  "category": "Corporación Rico SAC",
+  "tagline": "Ocre Trigo Mate, Azul Pizarra y Piedra",
+  "target": "html",
+  "themeMode": "light",
+  "isDark": false,
+  "headerBanner": {
+    "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+    "background": "#2B3548",
+    "gradient": "linear-gradient(135deg, #2B3548 0%, #37435A 100%)",
+    "textColor": "#FFFFFF",
+    "subtextColor": "#E8D192"
+  },
+  "typography": {
+    "headingColor": "#2B3548",
+    "textColor": "#343B4C",
+    "textMuted": "#6E7687",
+    "headerText": "#FFFFFF",
+    "headerSubtext": "#E8D192"
+  },
+  "colors": {
+    "primary": "#C89D54",
+    "secondary": "#647C96",
+    "accent": "#647C96",
+    "background": "#F8F7F4",
+    "surface": "#FFFFFF",
+    "border": "#E6E4DD",
+    "headerBg": "#2B3548",
+    "headerGradient": "linear-gradient(135deg, #2B3548 0%, #37435A 100%)"
+  },
+  "chartColors": [
+    "#C89D54",
+    "#647C96",
+    "#D6B26D",
+    "#7E889B",
+    "#8F8578",
+    "#9BA3B2",
+    "#E0C68C",
+    "#B5BCC8"
+  ],
+  "cssVariables": {
+    "--color-header-bg": "#2B3548",
+    "--color-header-gradient": "linear-gradient(135deg, #2B3548 0%, #37435A 100%)",
+    "--color-header-text": "#FFFFFF",
+    "--color-header-subtext": "#E8D192",
+    "--color-heading": "#2B3548",
+    "--color-text": "#343B4C",
+    "--color-text-muted": "#6E7687",
+    "--color-primary": "#C89D54",
+    "--color-secondary": "#647C96",
+    "--color-accent": "#647C96",
+    "--color-bg": "#F8F7F4",
+    "--color-surface": "#FFFFFF",
+    "--color-border": "#E6E4DD"
+  }
+}

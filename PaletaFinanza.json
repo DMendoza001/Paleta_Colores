@@ -1,16 +1,16 @@
 {
   "name": "Pantone Industrial Palette",
   "dataColors": [
-    "#F4D03F",
-    "#2E2A2F",
-    "#CDCAC0",
-    "#605C5E",
     "#BAA063",
-    "#252C37",
+    "#7A828E",
+    "#948E88",
+    "#A89F91",
     "#878994",
-    "#F8CC5A"
+    "#C4B282",
+    "#B5B2AA",
+    "#6B727D"
   ],
   "background": "#F2F4F8",
-  "foreground": "#2E2A2F",
-  "tableAccent": "#F4D03F"
+  "foreground": "#38353B",
+  "tableAccent": "#BAA063"
 }

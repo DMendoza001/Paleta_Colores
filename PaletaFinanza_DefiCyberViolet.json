@@ -1,42 +1,57 @@
-﻿{
-    "name":  "Modern DeFi \u0026 Venture Violet",
-    "category":  "Cripto \u0026 Capital de Riesgo",
-    "tagline":  "Índigo Profundo, Violeta y Neones",
-    "target":  "html",
-    "themeMode":  "dark",
-    "isDark":  true,
-    "typography":  {
-                       "headingColor":  "#A78BFA",
-                       "textColor":  "#F5F3FF",
-                       "textMuted":  "#C7D2FE"
-                   },
-    "colors":  {
-                   "primary":  "#8B5CF6",
-                   "secondary":  "#A78BFA",
-                   "accent":  "#8B5CF6",
-                   "background":  "#120D29",
-                   "surface":  "#1D163F",
-                   "border":  "rgba(139, 92, 246, 0.25)"
-               },
-    "chartColors":  [
-                        "#8B5CF6",
-                        "#A78BFA",
-                        "#6366F1",
-                        "#C084FC",
-                        "#4F46E5",
-                        "#E0E7FF",
-                        "#312E81",
-                        "#7C3AED"
-                    ],
-    "cssVariables":  {
-                         "--color-heading":  "#A78BFA",
-                         "--color-text":  "#F5F3FF",
-                         "--color-text-muted":  "#C7D2FE",
-                         "--color-primary":  "#8B5CF6",
-                         "--color-secondary":  "#A78BFA",
-                         "--color-accent":  "#8B5CF6",
-                         "--color-bg":  "#120D29",
-                         "--color-surface":  "#1D163F",
-                         "--color-border":  "rgba(139, 92, 246, 0.25)"
-                     }
+{
+  "name": "Modern DeFi & Venture Violet",
+  "category": "Cripto & Capital de Riesgo",
+  "tagline": "Índigo Profundo, Violeta y Neones",
+  "target": "html",
+  "themeMode": "dark",
+  "isDark": true,
+  "headerBanner": {
+    "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+    "background": "#1D163F",
+    "gradient": "linear-gradient(135deg, #1D163F 0%, #120D29 100%)",
+    "textColor": "#FFFFFF",
+    "subtextColor": "#C7D2FE"
+  },
+  "typography": {
+    "headingColor": "#A78BFA",
+    "textColor": "#F5F3FF",
+    "textMuted": "#C7D2FE",
+    "headerText": "#FFFFFF",
+    "headerSubtext": "#C7D2FE"
+  },
+  "colors": {
+    "primary": "#8B5CF6",
+    "secondary": "#A78BFA",
+    "accent": "#8B5CF6",
+    "background": "#120D29",
+    "surface": "#1D163F",
+    "border": "rgba(139, 92, 246, 0.25)",
+    "headerBg": "#1D163F",
+    "headerGradient": "linear-gradient(135deg, #1D163F 0%, #120D29 100%)"
+  },
+  "chartColors": [
+    "#8B5CF6",
+    "#A78BFA",
+    "#6366F1",
+    "#C084FC",
+    "#4F46E5",
+    "#E0E7FF",
+    "#312E81",
+    "#7C3AED"
+  ],
+  "cssVariables": {
+    "--color-header-bg": "#1D163F",
+    "--color-header-gradient": "linear-gradient(135deg, #1D163F 0%, #120D29 100%)",
+    "--color-header-text": "#FFFFFF",
+    "--color-header-subtext": "#C7D2FE",
+    "--color-heading": "#A78BFA",
+    "--color-text": "#F5F3FF",
+    "--color-text-muted": "#C7D2FE",
+    "--color-primary": "#8B5CF6",
+    "--color-secondary": "#A78BFA",
+    "--color-accent": "#8B5CF6",
+    "--color-bg": "#120D29",
+    "--color-surface": "#1D163F",
+    "--color-border": "rgba(139, 92, 246, 0.25)"
+  }
 }

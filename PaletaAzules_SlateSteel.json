@@ -1,42 +1,57 @@
-﻿{
-    "name":  "Slate Steel \u0026 Aeronaval",
-    "category":  "Ingeniería \u0026 Operaciones",
-    "tagline":  "Azul Acero Industrial, Gris Pizarra y Plata",
-    "target":  "html",
-    "themeMode":  "dark",
-    "isDark":  true,
-    "typography":  {
-                       "headingColor":  "#94A3B8",
-                       "textColor":  "#F1F5F9",
-                       "textMuted":  "#94A3B8"
-                   },
-    "colors":  {
-                   "primary":  "#475569",
-                   "secondary":  "#94A3B8",
-                   "accent":  "#475569",
-                   "background":  "#0A0F19",
-                   "surface":  "#131C2D",
-                   "border":  "rgba(148, 163, 184, 0.25)"
-               },
-    "chartColors":  [
-                        "#475569",
-                        "#94A3B8",
-                        "#334155",
-                        "#CBD5E1",
-                        "#64748B",
-                        "#1E293B",
-                        "#E2E8F0",
-                        "#0F172A"
-                    ],
-    "cssVariables":  {
-                         "--color-heading":  "#94A3B8",
-                         "--color-text":  "#F1F5F9",
-                         "--color-text-muted":  "#94A3B8",
-                         "--color-primary":  "#475569",
-                         "--color-secondary":  "#94A3B8",
-                         "--color-accent":  "#475569",
-                         "--color-bg":  "#0A0F19",
-                         "--color-surface":  "#131C2D",
-                         "--color-border":  "rgba(148, 163, 184, 0.25)"
-                     }
+{
+  "name": "Slate Steel & Aeronaval",
+  "category": "Ingeniería & Operaciones",
+  "tagline": "Azul Acero Industrial, Gris Pizarra y Plata",
+  "target": "html",
+  "themeMode": "dark",
+  "isDark": true,
+  "headerBanner": {
+    "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+    "background": "#131C2D",
+    "gradient": "linear-gradient(135deg, #131C2D 0%, #0A0F19 100%)",
+    "textColor": "#FFFFFF",
+    "subtextColor": "#CBD5E1"
+  },
+  "typography": {
+    "headingColor": "#94A3B8",
+    "textColor": "#F1F5F9",
+    "textMuted": "#94A3B8",
+    "headerText": "#FFFFFF",
+    "headerSubtext": "#CBD5E1"
+  },
+  "colors": {
+    "primary": "#475569",
+    "secondary": "#94A3B8",
+    "accent": "#475569",
+    "background": "#0A0F19",
+    "surface": "#131C2D",
+    "border": "rgba(148, 163, 184, 0.25)",
+    "headerBg": "#131C2D",
+    "headerGradient": "linear-gradient(135deg, #131C2D 0%, #0A0F19 100%)"
+  },
+  "chartColors": [
+    "#475569",
+    "#94A3B8",
+    "#334155",
+    "#CBD5E1",
+    "#64748B",
+    "#1E293B",
+    "#E2E8F0",
+    "#0F172A"
+  ],
+  "cssVariables": {
+    "--color-header-bg": "#131C2D",
+    "--color-header-gradient": "linear-gradient(135deg, #131C2D 0%, #0A0F19 100%)",
+    "--color-header-text": "#FFFFFF",
+    "--color-header-subtext": "#CBD5E1",
+    "--color-heading": "#94A3B8",
+    "--color-text": "#F1F5F9",
+    "--color-text-muted": "#94A3B8",
+    "--color-primary": "#475569",
+    "--color-secondary": "#94A3B8",
+    "--color-accent": "#475569",
+    "--color-bg": "#0A0F19",
+    "--color-surface": "#131C2D",
+    "--color-border": "rgba(148, 163, 184, 0.25)"
+  }
 }

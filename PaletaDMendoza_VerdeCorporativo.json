@@ -1,0 +1,57 @@
+{
+  "name": "DMendoza Verde Corporativo",
+  "category": "Sostenibilidad & Campo",
+  "tagline": "Verde Azulado, Teal Suave y Esmeralda Templado",
+  "target": "html",
+  "themeMode": "light",
+  "isDark": false,
+  "headerBanner": {
+    "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+    "background": "#173B3D",
+    "gradient": "linear-gradient(135deg, #173B3D 0%, #112B2C 100%)",
+    "textColor": "#FFFFFF",
+    "subtextColor": "#ABCDC6"
+  },
+  "typography": {
+    "headingColor": "#173B3D",
+    "textColor": "#2B484A",
+    "textMuted": "#607C7D",
+    "headerText": "#FFFFFF",
+    "headerSubtext": "#ABCDC6"
+  },
+  "colors": {
+    "primary": "#2A7C85",
+    "secondary": "#3A8574",
+    "accent": "#2A7C85",
+    "background": "#F3F8F7",
+    "surface": "#FFFFFF",
+    "border": "#DCEAE7",
+    "headerBg": "#173B3D",
+    "headerGradient": "linear-gradient(135deg, #173B3D 0%, #112B2C 100%)"
+  },
+  "chartColors": [
+    "#2A7C85",
+    "#3A8574",
+    "#48788E",
+    "#509686",
+    "#649CA4",
+    "#78ABA0",
+    "#90BEB7",
+    "#ABCDC6"
+  ],
+  "cssVariables": {
+    "--color-header-bg": "#173B3D",
+    "--color-header-gradient": "linear-gradient(135deg, #173B3D 0%, #112B2C 100%)",
+    "--color-header-text": "#FFFFFF",
+    "--color-header-subtext": "#ABCDC6",
+    "--color-heading": "#173B3D",
+    "--color-text": "#2B484A",
+    "--color-text-muted": "#607C7D",
+    "--color-primary": "#2A7C85",
+    "--color-secondary": "#3A8574",
+    "--color-accent": "#2A7C85",
+    "--color-bg": "#F3F8F7",
+    "--color-surface": "#FFFFFF",
+    "--color-border": "#DCEAE7"
+  }
+}

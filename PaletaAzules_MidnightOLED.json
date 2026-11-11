@@ -1,42 +1,57 @@
-﻿{
-    "name":  "Midnight Sapphire Theme",
-    "category":  "Analytics \u0026 Big Data",
-    "tagline":  "Zafiro Profundo, Azul Cielo y Carbón",
-    "target":  "html",
-    "themeMode":  "dark",
-    "isDark":  true,
-    "typography":  {
-                       "headingColor":  "#38BDF8",
-                       "textColor":  "#F0F9FF",
-                       "textMuted":  "#7DD3FC"
-                   },
-    "colors":  {
-                   "primary":  "#0369A1",
-                   "secondary":  "#38BDF8",
-                   "accent":  "#0284C7",
-                   "background":  "#010E14",
-                   "surface":  "#031A26",
-                   "border":  "rgba(56, 189, 248, 0.28)"
-               },
-    "chartColors":  [
-                        "#0369A1",
-                        "#38BDF8",
-                        "#0284C7",
-                        "#7DD3FC",
-                        "#075985",
-                        "#BAE6FD",
-                        "#0C4A6E",
-                        "#082F49"
-                    ],
-    "cssVariables":  {
-                         "--color-heading":  "#38BDF8",
-                         "--color-text":  "#F0F9FF",
-                         "--color-text-muted":  "#7DD3FC",
-                         "--color-primary":  "#0369A1",
-                         "--color-secondary":  "#38BDF8",
-                         "--color-accent":  "#0284C7",
-                         "--color-bg":  "#010E14",
-                         "--color-surface":  "#031A26",
-                         "--color-border":  "rgba(56, 189, 248, 0.28)"
-                     }
+{
+  "name": "Midnight Sapphire Theme",
+  "category": "Analytics & Big Data",
+  "tagline": "Zafiro Profundo, Azul Cielo y Carbón",
+  "target": "html",
+  "themeMode": "dark",
+  "isDark": true,
+  "headerBanner": {
+    "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+    "background": "#031A26",
+    "gradient": "linear-gradient(135deg, #031A26 0%, #010E14 100%)",
+    "textColor": "#FFFFFF",
+    "subtextColor": "#7DD3FC"
+  },
+  "typography": {
+    "headingColor": "#38BDF8",
+    "textColor": "#F0F9FF",
+    "textMuted": "#7DD3FC",
+    "headerText": "#FFFFFF",
+    "headerSubtext": "#7DD3FC"
+  },
+  "colors": {
+    "primary": "#0369A1",
+    "secondary": "#38BDF8",
+    "accent": "#0284C7",
+    "background": "#010E14",
+    "surface": "#031A26",
+    "border": "rgba(56, 189, 248, 0.28)",
+    "headerBg": "#031A26",
+    "headerGradient": "linear-gradient(135deg, #031A26 0%, #010E14 100%)"
+  },
+  "chartColors": [
+    "#0369A1",
+    "#38BDF8",
+    "#0284C7",
+    "#7DD3FC",
+    "#075985",
+    "#BAE6FD",
+    "#0C4A6E",
+    "#082F49"
+  ],
+  "cssVariables": {
+    "--color-header-bg": "#031A26",
+    "--color-header-gradient": "linear-gradient(135deg, #031A26 0%, #010E14 100%)",
+    "--color-header-text": "#FFFFFF",
+    "--color-header-subtext": "#7DD3FC",
+    "--color-heading": "#38BDF8",
+    "--color-text": "#F0F9FF",
+    "--color-text-muted": "#7DD3FC",
+    "--color-primary": "#0369A1",
+    "--color-secondary": "#38BDF8",
+    "--color-accent": "#0284C7",
+    "--color-bg": "#010E14",
+    "--color-surface": "#031A26",
+    "--color-border": "rgba(56, 189, 248, 0.28)"
+  }
 }

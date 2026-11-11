@@ -1,42 +1,57 @@
-﻿{
-    "name":  "Cyber Cobalt \u0026 Electric Blue",
-    "category":  "High-Tech \u0026 Ciberseguridad",
-    "tagline":  "Cobalto Intenso, Azul Eléctrico y Neón",
-    "target":  "html",
-    "themeMode":  "dark",
-    "isDark":  true,
-    "typography":  {
-                       "headingColor":  "#60A5FA",
-                       "textColor":  "#F0F7FF",
-                       "textMuted":  "#93C5FD"
-                   },
-    "colors":  {
-                   "primary":  "#2563EB",
-                   "secondary":  "#60A5FA",
-                   "accent":  "#2563EB",
-                   "background":  "#040F24",
-                   "surface":  "#091A3D",
-                   "border":  "rgba(37, 99, 235, 0.3)"
-               },
-    "chartColors":  [
-                        "#2563EB",
-                        "#60A5FA",
-                        "#1D4ED8",
-                        "#93C5FD",
-                        "#3B82F6",
-                        "#1E40AF",
-                        "#BFDBFE",
-                        "#1E3A8A"
-                    ],
-    "cssVariables":  {
-                         "--color-heading":  "#60A5FA",
-                         "--color-text":  "#F0F7FF",
-                         "--color-text-muted":  "#93C5FD",
-                         "--color-primary":  "#2563EB",
-                         "--color-secondary":  "#60A5FA",
-                         "--color-accent":  "#2563EB",
-                         "--color-bg":  "#040F24",
-                         "--color-surface":  "#091A3D",
-                         "--color-border":  "rgba(37, 99, 235, 0.3)"
-                     }
+{
+  "name": "Cyber Cobalt & Electric Blue",
+  "category": "High-Tech & Ciberseguridad",
+  "tagline": "Cobalto Intenso, Azul Eléctrico y Neón",
+  "target": "html",
+  "themeMode": "dark",
+  "isDark": true,
+  "headerBanner": {
+    "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+    "background": "#091A3D",
+    "gradient": "linear-gradient(135deg, #091A3D 0%, #040F24 100%)",
+    "textColor": "#FFFFFF",
+    "subtextColor": "#93C5FD"
+  },
+  "typography": {
+    "headingColor": "#60A5FA",
+    "textColor": "#F0F7FF",
+    "textMuted": "#93C5FD",
+    "headerText": "#FFFFFF",
+    "headerSubtext": "#93C5FD"
+  },
+  "colors": {
+    "primary": "#2563EB",
+    "secondary": "#60A5FA",
+    "accent": "#2563EB",
+    "background": "#040F24",
+    "surface": "#091A3D",
+    "border": "rgba(37, 99, 235, 0.3)",
+    "headerBg": "#091A3D",
+    "headerGradient": "linear-gradient(135deg, #091A3D 0%, #040F24 100%)"
+  },
+  "chartColors": [
+    "#2563EB",
+    "#60A5FA",
+    "#1D4ED8",
+    "#93C5FD",
+    "#3B82F6",
+    "#1E40AF",
+    "#BFDBFE",
+    "#1E3A8A"
+  ],
+  "cssVariables": {
+    "--color-header-bg": "#091A3D",
+    "--color-header-gradient": "linear-gradient(135deg, #091A3D 0%, #040F24 100%)",
+    "--color-header-text": "#FFFFFF",
+    "--color-header-subtext": "#93C5FD",
+    "--color-heading": "#60A5FA",
+    "--color-text": "#F0F7FF",
+    "--color-text-muted": "#93C5FD",
+    "--color-primary": "#2563EB",
+    "--color-secondary": "#60A5FA",
+    "--color-accent": "#2563EB",
+    "--color-bg": "#040F24",
+    "--color-surface": "#091A3D",
+    "--color-border": "rgba(37, 99, 235, 0.3)"
+  }
 }

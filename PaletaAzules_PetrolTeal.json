@@ -1,42 +1,57 @@
-﻿{
-    "name":  "Petrol Blue \u0026 Oceanic Teal",
-    "category":  "Supply Chain \u0026 Operaciones",
-    "tagline":  "Azul Petróleo, Cerceta y Aguamarina",
-    "target":  "html",
-    "themeMode":  "light",
-    "isDark":  false,
-    "typography":  {
-                       "headingColor":  "#082F3B",
-                       "textColor":  "#134E4A",
-                       "textMuted":  "#0F766E"
-                   },
-    "colors":  {
-                   "primary":  "#0E7490",
-                   "secondary":  "#0891B2",
-                   "accent":  "#0E7490",
-                   "background":  "#F0FDFA",
-                   "surface":  "#FFFFFF",
-                   "border":  "#CCFBF1"
-               },
-    "chartColors":  [
-                        "#0E7490",
-                        "#0891B2",
-                        "#06B6D4",
-                        "#155E75",
-                        "#22D3EE",
-                        "#164E63",
-                        "#67E8F9",
-                        "#CFFAFE"
-                    ],
-    "cssVariables":  {
-                         "--color-heading":  "#082F3B",
-                         "--color-text":  "#134E4A",
-                         "--color-text-muted":  "#0F766E",
-                         "--color-primary":  "#0E7490",
-                         "--color-secondary":  "#0891B2",
-                         "--color-accent":  "#0E7490",
-                         "--color-bg":  "#F0FDFA",
-                         "--color-surface":  "#FFFFFF",
-                         "--color-border":  "#CCFBF1"
-                     }
+{
+  "name": "Petrol Blue & Oceanic Teal",
+  "category": "Supply Chain & Operaciones",
+  "tagline": "Azul Petróleo, Cerceta y Aguamarina",
+  "target": "html",
+  "themeMode": "light",
+  "isDark": false,
+  "headerBanner": {
+    "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+    "background": "#082F3B",
+    "gradient": "linear-gradient(135deg, #082F3B 0%, #164E63 100%)",
+    "textColor": "#FFFFFF",
+    "subtextColor": "#67E8F9"
+  },
+  "typography": {
+    "headingColor": "#082F3B",
+    "textColor": "#134E4A",
+    "textMuted": "#0F766E",
+    "headerText": "#FFFFFF",
+    "headerSubtext": "#67E8F9"
+  },
+  "colors": {
+    "primary": "#0E7490",
+    "secondary": "#0891B2",
+    "accent": "#0E7490",
+    "background": "#F0FDFA",
+    "surface": "#FFFFFF",
+    "border": "#CCFBF1",
+    "headerBg": "#082F3B",
+    "headerGradient": "linear-gradient(135deg, #082F3B 0%, #164E63 100%)"
+  },
+  "chartColors": [
+    "#0E7490",
+    "#0891B2",
+    "#06B6D4",
+    "#155E75",
+    "#22D3EE",
+    "#164E63",
+    "#67E8F9",
+    "#CFFAFE"
+  ],
+  "cssVariables": {
+    "--color-header-bg": "#082F3B",
+    "--color-header-gradient": "linear-gradient(135deg, #082F3B 0%, #164E63 100%)",
+    "--color-header-text": "#FFFFFF",
+    "--color-header-subtext": "#67E8F9",
+    "--color-heading": "#082F3B",
+    "--color-text": "#134E4A",
+    "--color-text-muted": "#0F766E",
+    "--color-primary": "#0E7490",
+    "--color-secondary": "#0891B2",
+    "--color-accent": "#0E7490",
+    "--color-bg": "#F0FDFA",
+    "--color-surface": "#FFFFFF",
+    "--color-border": "#CCFBF1"
+  }
 }

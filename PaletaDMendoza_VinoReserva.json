@@ -1,0 +1,57 @@
+{
+  "name": "DMendoza Vino & Ciruela Noble",
+  "category": "Auditoría & Finanzas",
+  "tagline": "Borgoña Terciopelo, Ciruela Mate y Rosa Cenizo",
+  "target": "html",
+  "themeMode": "light",
+  "isDark": false,
+  "headerBanner": {
+    "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+    "background": "#3F1823",
+    "gradient": "linear-gradient(135deg, #3F1823 0%, #2A0E16 100%)",
+    "textColor": "#FFFFFF",
+    "subtextColor": "#DFC2CB"
+  },
+  "typography": {
+    "headingColor": "#3F1823",
+    "textColor": "#4D2833",
+    "textMuted": "#7E5B66",
+    "headerText": "#FFFFFF",
+    "headerSubtext": "#DFC2CB"
+  },
+  "colors": {
+    "primary": "#8E3B4F",
+    "secondary": "#784755",
+    "accent": "#8E3B4F",
+    "background": "#FAF5F6",
+    "surface": "#FFFFFF",
+    "border": "#EFE1E4",
+    "headerBg": "#3F1823",
+    "headerGradient": "linear-gradient(135deg, #3F1823 0%, #2A0E16 100%)"
+  },
+  "chartColors": [
+    "#8E3B4F",
+    "#784755",
+    "#A65469",
+    "#8E606D",
+    "#BA7184",
+    "#A27683",
+    "#CFA2AF",
+    "#DFC2CB"
+  ],
+  "cssVariables": {
+    "--color-header-bg": "#3F1823",
+    "--color-header-gradient": "linear-gradient(135deg, #3F1823 0%, #2A0E16 100%)",
+    "--color-header-text": "#FFFFFF",
+    "--color-header-subtext": "#DFC2CB",
+    "--color-heading": "#3F1823",
+    "--color-text": "#4D2833",
+    "--color-text-muted": "#7E5B66",
+    "--color-primary": "#8E3B4F",
+    "--color-secondary": "#784755",
+    "--color-accent": "#8E3B4F",
+    "--color-bg": "#FAF5F6",
+    "--color-surface": "#FFFFFF",
+    "--color-border": "#EFE1E4"
+  }
+}

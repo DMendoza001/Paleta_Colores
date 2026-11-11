@@ -1,0 +1,57 @@
+{
+  "name": "DMendoza Azules de Gestión",
+  "category": "Gestión Institucional",
+  "tagline": "Zafiro Corporativo, Azul Acero y Celeste Pizarra",
+  "target": "html",
+  "themeMode": "light",
+  "isDark": false,
+  "headerBanner": {
+    "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+    "background": "#13273D",
+    "gradient": "linear-gradient(135deg, #13273D 0%, #0C1A2B 100%)",
+    "textColor": "#FFFFFF",
+    "subtextColor": "#ADC7DC"
+  },
+  "typography": {
+    "headingColor": "#13273D",
+    "textColor": "#233B53",
+    "textMuted": "#5C7591",
+    "headerText": "#FFFFFF",
+    "headerSubtext": "#ADC7DC"
+  },
+  "colors": {
+    "primary": "#2B6999",
+    "secondary": "#3E5C7D",
+    "accent": "#2B6999",
+    "background": "#F3F7FB",
+    "surface": "#FFFFFF",
+    "border": "#DCE6F0",
+    "headerBg": "#13273D",
+    "headerGradient": "linear-gradient(135deg, #13273D 0%, #0C1A2B 100%)"
+  },
+  "chartColors": [
+    "#2B6999",
+    "#3E5C7D",
+    "#487CA8",
+    "#597593",
+    "#6292BC",
+    "#7D9BB7",
+    "#8FAFCB",
+    "#ADC7DC"
+  ],
+  "cssVariables": {
+    "--color-header-bg": "#13273D",
+    "--color-header-gradient": "linear-gradient(135deg, #13273D 0%, #0C1A2B 100%)",
+    "--color-header-text": "#FFFFFF",
+    "--color-header-subtext": "#ADC7DC",
+    "--color-heading": "#13273D",
+    "--color-text": "#233B53",
+    "--color-text-muted": "#5C7591",
+    "--color-primary": "#2B6999",
+    "--color-secondary": "#3E5C7D",
+    "--color-accent": "#2B6999",
+    "--color-bg": "#F3F7FB",
+    "--color-surface": "#FFFFFF",
+    "--color-border": "#DCE6F0"
+  }
+}

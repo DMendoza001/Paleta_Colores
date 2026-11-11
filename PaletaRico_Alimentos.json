@@ -1,0 +1,57 @@
+{
+  "name": "Rico Alimentos Corporativo",
+  "category": "Corporación Rico SAC",
+  "tagline": "Azul Acero, Ámbar Trigo Suave y Pizarra",
+  "target": "html",
+  "themeMode": "light",
+  "isDark": false,
+  "headerBanner": {
+    "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+    "background": "#273147",
+    "gradient": "linear-gradient(135deg, #273147 0%, #313544 100%)",
+    "textColor": "#FFFFFF",
+    "subtextColor": "#EAD084"
+  },
+  "typography": {
+    "headingColor": "#273147",
+    "textColor": "#313544",
+    "textMuted": "#687082",
+    "headerText": "#FFFFFF",
+    "headerSubtext": "#EAD084"
+  },
+  "colors": {
+    "primary": "#527394",
+    "secondary": "#D4A84F",
+    "accent": "#527394",
+    "background": "#F6F7F9",
+    "surface": "#FFFFFF",
+    "border": "#E2E6EC",
+    "headerBg": "#273147",
+    "headerGradient": "linear-gradient(135deg, #273147 0%, #313544 100%)"
+  },
+  "chartColors": [
+    "#527394",
+    "#D4A84F",
+    "#6B86A2",
+    "#D99B52",
+    "#868E9E",
+    "#E0BE72",
+    "#A1A5B4",
+    "#B8C2CE"
+  ],
+  "cssVariables": {
+    "--color-header-bg": "#273147",
+    "--color-header-gradient": "linear-gradient(135deg, #273147 0%, #313544 100%)",
+    "--color-header-text": "#FFFFFF",
+    "--color-header-subtext": "#EAD084",
+    "--color-heading": "#273147",
+    "--color-text": "#313544",
+    "--color-text-muted": "#687082",
+    "--color-primary": "#527394",
+    "--color-secondary": "#D4A84F",
+    "--color-accent": "#527394",
+    "--color-bg": "#F6F7F9",
+    "--color-surface": "#FFFFFF",
+    "--color-border": "#E2E6EC"
+  }
+}

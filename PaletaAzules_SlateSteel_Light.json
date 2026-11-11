@@ -5,10 +5,19 @@
   "target": "html",
   "themeMode": "light",
   "isDark": false,
+  "headerBanner": {
+    "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+    "background": "#0F172A",
+    "gradient": "linear-gradient(135deg, #0F172A 0%, #1E293B 100%)",
+    "textColor": "#FFFFFF",
+    "subtextColor": "#CBD5E1"
+  },
   "typography": {
     "headingColor": "#1E293B",
     "textColor": "#334155",
-    "textMuted": "#64748B"
+    "textMuted": "#64748B",
+    "headerText": "#FFFFFF",
+    "headerSubtext": "#CBD5E1"
   },
   "colors": {
     "primary": "#334155",
@@ -16,7 +25,9 @@
     "accent": "#475569",
     "background": "#FFFFFF",
     "surface": "#F8FAFC",
-    "border": "#E2E8F0"
+    "border": "#E2E8F0",
+    "headerBg": "#0F172A",
+    "headerGradient": "linear-gradient(135deg, #0F172A 0%, #1E293B 100%)"
   },
   "chartColors": [
     "#334155",
@@ -29,6 +40,10 @@
     "#E2E8F0"
   ],
   "cssVariables": {
+    "--color-header-bg": "#0F172A",
+    "--color-header-gradient": "linear-gradient(135deg, #0F172A 0%, #1E293B 100%)",
+    "--color-header-text": "#FFFFFF",
+    "--color-header-subtext": "#CBD5E1",
     "--color-heading": "#1E293B",
     "--color-text": "#334155",
     "--color-text-muted": "#64748B",
@@ -40,4 +55,3 @@
     "--color-border": "#E2E8F0"
   }
 }
-

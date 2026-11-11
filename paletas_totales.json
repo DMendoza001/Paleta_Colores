@@ -1,730 +1,1712 @@
-﻿{
-    "version":  "3.0.0",
-    "target":  "html",
-    "totalPalettes":  15,
-    "lightThemes":  8,
-    "darkThemes":  7,
-    "description":  "Catálogo completo de 14 paletas (7 con fondos claros y 7 con fondos oscuros) optimizadas para desarrollo web y dashboards HTML.",
-    "palettes":  [
-                     {
-                         "id":  "finanza-industrial",
-                         "family":  "finanzas",
-                         "themeMode":  "light",
-                         "filename":  "PaletaFinanza_Industrial.json",
-                         "palette":  {
-                                         "name":  "Pantone Industrial Palette",
-                                         "category":  "Finanzas Clásica",
-                                         "tagline":  "Oro Industrial, Carbón y Grises Técnicos",
-                                         "target":  "html",
-                                         "themeMode":  "light",
-                                         "isDark":  false,
-                                         "typography":  {
-                                                            "headingColor":  "#2E2A2F",
-                                                            "textColor":  "#2E2A2F",
-                                                            "textMuted":  "#605C5E"
-                                                        },
-                                         "colors":  {
-                                                        "primary":  "#F4D03F",
-                                                        "secondary":  "#BAA063",
-                                                        "accent":  "#F4D03F",
-                                                        "background":  "#F2F4F8",
-                                                        "surface":  "#FFFFFF",
-                                                        "border":  "#E2E8F0"
-                                                    },
-                                         "chartColors":  [
-                                                             "#F4D03F",
-                                                             "#BAA063",
-                                                             "#2E2A2F",
-                                                             "#605C5E",
-                                                             "#878994",
-                                                             "#CDCAC0",
-                                                             "#252C37",
-                                                             "#F8CC5A"
-                                                         ],
-                                         "cssVariables":  {
-                                                              "--color-heading":  "#2E2A2F",
-                                                              "--color-text":  "#2E2A2F",
-                                                              "--color-text-muted":  "#605C5E",
-                                                              "--color-primary":  "#F4D03F",
-                                                              "--color-secondary":  "#BAA063",
-                                                              "--color-accent":  "#F4D03F",
-                                                              "--color-bg":  "#F2F4F8",
-                                                              "--color-surface":  "#FFFFFF",
-                                                              "--color-border":  "#E2E8F0"
-                                                          }
-                                     }
-                     },
-                     {
-                         "id":  "crm-pipeline-blue",
-                         "family":  "azules",
-                         "themeMode":  "light",
-                         "filename":  "PaletaAzules_CRMPipeline.json",
-                         "palette":  {
-                                         "name":  "CRM Pipeline Blue Theme",
-                                         "category":  "CRM \u0026 Ventas B2B",
-                                         "tagline":  "Azul Acero, Zafiro y Azul Cielo Suave",
-                                         "target":  "html",
-                                         "themeMode":  "light",
-                                         "isDark":  false,
-                                         "typography":  {
-                                                            "headingColor":  "#0F2238",
-                                                            "textColor":  "#1E293B",
-                                                            "textMuted":  "#64748B"
-                                                        },
-                                         "colors":  {
-                                                        "primary":  "#37638B",
-                                                        "secondary":  "#1D4A74",
-                                                        "accent":  "#1D4A74",
-                                                        "background":  "#E9EFF6",
-                                                        "surface":  "#FFFFFF",
-                                                        "border":  "#D2E0EE"
-                                                    },
-                                         "chartColors":  [
-                                                             "#37638B",
-                                                             "#1D4A74",
-                                                             "#6E91B3",
-                                                             "#A2BFDB",
-                                                             "#50789E",
-                                                             "#264F7C",
-                                                             "#87A8C8",
-                                                             "#B9D2E8"
-                                                         ],
-                                         "cssVariables":  {
-                                                              "--color-heading":  "#0F2238",
-                                                              "--color-text":  "#1E293B",
-                                                              "--color-text-muted":  "#64748B",
-                                                              "--color-primary":  "#37638B",
-                                                              "--color-secondary":  "#1D4A74",
-                                                              "--color-accent":  "#1D4A74",
-                                                              "--color-bg":  "#E9EFF6",
-                                                              "--color-surface":  "#FFFFFF",
-                                                              "--color-border":  "#D2E0EE"
-                                                          }
-                                     }
-                     },
-                     {
-                         "id":  "fintech-emerald",
-                         "family":  "finanzas",
-                         "themeMode":  "light",
-                         "filename":  "PaletaFinanza_FintechEmerald.json",
-                         "palette":  {
-                                         "name":  "Fintech Emerald Growth",
-                                         "category":  "Crecimiento \u0026 ESG",
-                                         "tagline":  "Esmeralda, Menta y Verde Inversión",
-                                         "target":  "html",
-                                         "themeMode":  "light",
-                                         "isDark":  false,
-                                         "typography":  {
-                                                            "headingColor":  "#064E3B",
-                                                            "textColor":  "#064E3B",
-                                                            "textMuted":  "#047857"
-                                                        },
-                                         "colors":  {
-                                                        "primary":  "#10B981",
-                                                        "secondary":  "#059669",
-                                                        "accent":  "#10B981",
-                                                        "background":  "#F0FDF4",
-                                                        "surface":  "#FFFFFF",
-                                                        "border":  "#DCFCE7"
-                                                    },
-                                         "chartColors":  [
-                                                             "#10B981",
-                                                             "#059669",
-                                                             "#34D399",
-                                                             "#047857",
-                                                             "#6EE7B7",
-                                                             "#0F766E",
-                                                             "#14B8A6",
-                                                             "#064E3B"
-                                                         ],
-                                         "cssVariables":  {
-                                                              "--color-heading":  "#064E3B",
-                                                              "--color-text":  "#064E3B",
-                                                              "--color-text-muted":  "#047857",
-                                                              "--color-primary":  "#10B981",
-                                                              "--color-secondary":  "#059669",
-                                                              "--color-accent":  "#10B981",
-                                                              "--color-bg":  "#F0FDF4",
-                                                              "--color-surface":  "#FFFFFF",
-                                                              "--color-border":  "#DCFCE7"
-                                                          }
-                                     }
-                     },
-                     {
-                         "id":  "wallstreet-navy",
-                         "family":  "finanzas",
-                         "themeMode":  "light",
-                         "filename":  "PaletaFinanza_WallStreetNavy.json",
-                         "palette":  {
-                                         "name":  "Wall Street Classic Navy",
-                                         "category":  "Banca Corporativa",
-                                         "tagline":  "Azul Zafiro, Cobalto y Platino",
-                                         "target":  "html",
-                                         "themeMode":  "light",
-                                         "isDark":  false,
-                                         "typography":  {
-                                                            "headingColor":  "#1E3A8A",
-                                                            "textColor":  "#1E3A8A",
-                                                            "textMuted":  "#475569"
-                                                        },
-                                         "colors":  {
-                                                        "primary":  "#1D4ED8",
-                                                        "secondary":  "#2563EB",
-                                                        "accent":  "#1D4ED8",
-                                                        "background":  "#F8FAFC",
-                                                        "surface":  "#FFFFFF",
-                                                        "border":  "#E2E8F0"
-                                                    },
-                                         "chartColors":  [
-                                                             "#1D4ED8",
-                                                             "#2563EB",
-                                                             "#3B82F6",
-                                                             "#1E3A8A",
-                                                             "#60A5FA",
-                                                             "#93C5FD",
-                                                             "#0F172A",
-                                                             "#475569"
-                                                         ],
-                                         "cssVariables":  {
-                                                              "--color-heading":  "#1E3A8A",
-                                                              "--color-text":  "#1E3A8A",
-                                                              "--color-text-muted":  "#475569",
-                                                              "--color-primary":  "#1D4ED8",
-                                                              "--color-secondary":  "#2563EB",
-                                                              "--color-accent":  "#1D4ED8",
-                                                              "--color-bg":  "#F8FAFC",
-                                                              "--color-surface":  "#FFFFFF",
-                                                              "--color-border":  "#E2E8F0"
-                                                          }
-                                     }
-                     },
-                     {
-                         "id":  "risk-amber",
-                         "family":  "finanzas",
-                         "themeMode":  "light",
-                         "filename":  "PaletaFinanza_RiskYieldAmber.json",
-                         "palette":  {
-                                         "name":  "Risk \u0026 Yield Amber Copper",
-                                         "category":  "Renta Fija \u0026 Commodities",
-                                         "tagline":  "Ámbar Cálido, Cobre y Terracota",
-                                         "target":  "html",
-                                         "themeMode":  "light",
-                                         "isDark":  false,
-                                         "typography":  {
-                                                            "headingColor":  "#78350F",
-                                                            "textColor":  "#78350F",
-                                                            "textMuted":  "#92400E"
-                                                        },
-                                         "colors":  {
-                                                        "primary":  "#D97706",
-                                                        "secondary":  "#F59E0B",
-                                                        "accent":  "#D97706",
-                                                        "background":  "#FFFBEB",
-                                                        "surface":  "#FFFFFF",
-                                                        "border":  "#FEF3C7"
-                                                    },
-                                         "chartColors":  [
-                                                             "#D97706",
-                                                             "#F59E0B",
-                                                             "#B45309",
-                                                             "#78350F",
-                                                             "#FBBF24",
-                                                             "#EA580C",
-                                                             "#92400E",
-                                                             "#FDE68A"
-                                                         ],
-                                         "cssVariables":  {
-                                                              "--color-heading":  "#78350F",
-                                                              "--color-text":  "#78350F",
-                                                              "--color-text-muted":  "#92400E",
-                                                              "--color-primary":  "#D97706",
-                                                              "--color-secondary":  "#F59E0B",
-                                                              "--color-accent":  "#D97706",
-                                                              "--color-bg":  "#FFFBEB",
-                                                              "--color-surface":  "#FFFFFF",
-                                                              "--color-border":  "#FEF3C7"
-                                                          }
-                                     }
-                     },
-                     {
-                         "id":  "nordic-glacier",
-                         "family":  "azules",
-                         "themeMode":  "light",
-                         "filename":  "PaletaAzules_NordicGlacier.json",
-                         "palette":  {
-                                         "name":  "Nordic Glacier \u0026 Frost",
-                                         "category":  "Tecnología \u0026 SaaS",
-                                         "tagline":  "Azul Glaciar, Ártico y Cian Frío",
-                                         "target":  "html",
-                                         "themeMode":  "light",
-                                         "isDark":  false,
-                                         "typography":  {
-                                                            "headingColor":  "#0F2744",
-                                                            "textColor":  "#1A202C",
-                                                            "textMuted":  "#64748B"
-                                                        },
-                                         "colors":  {
-                                                        "primary":  "#2B6CB0",
-                                                        "secondary":  "#3182CE",
-                                                        "accent":  "#2B6CB0",
-                                                        "background":  "#F4F8FC",
-                                                        "surface":  "#FFFFFF",
-                                                        "border":  "#E2E8F0"
-                                                    },
-                                         "chartColors":  [
-                                                             "#2B6CB0",
-                                                             "#3182CE",
-                                                             "#4299E1",
-                                                             "#1A365D",
-                                                             "#63B3ED",
-                                                             "#2C5282",
-                                                             "#90CDF4",
-                                                             "#BEE3F8"
-                                                         ],
-                                         "cssVariables":  {
-                                                              "--color-heading":  "#0F2744",
-                                                              "--color-text":  "#1A202C",
-                                                              "--color-text-muted":  "#64748B",
-                                                              "--color-primary":  "#2B6CB0",
-                                                              "--color-secondary":  "#3182CE",
-                                                              "--color-accent":  "#2B6CB0",
-                                                              "--color-bg":  "#F4F8FC",
-                                                              "--color-surface":  "#FFFFFF",
-                                                              "--color-border":  "#E2E8F0"
-                                                          }
-                                     }
-                     },
-                     {
-                         "id":  "petrol-teal",
-                         "family":  "azules",
-                         "themeMode":  "light",
-                         "filename":  "PaletaAzules_PetrolTeal.json",
-                         "palette":  {
-                                         "name":  "Petrol Blue \u0026 Oceanic Teal",
-                                         "category":  "Supply Chain \u0026 Operaciones",
-                                         "tagline":  "Azul Petróleo, Cerceta y Aguamarina",
-                                         "target":  "html",
-                                         "themeMode":  "light",
-                                         "isDark":  false,
-                                         "typography":  {
-                                                            "headingColor":  "#082F3B",
-                                                            "textColor":  "#134E4A",
-                                                            "textMuted":  "#0F766E"
-                                                        },
-                                         "colors":  {
-                                                        "primary":  "#0E7490",
-                                                        "secondary":  "#0891B2",
-                                                        "accent":  "#0E7490",
-                                                        "background":  "#F0FDFA",
-                                                        "surface":  "#FFFFFF",
-                                                        "border":  "#CCFBF1"
-                                                    },
-                                         "chartColors":  [
-                                                             "#0E7490",
-                                                             "#0891B2",
-                                                             "#06B6D4",
-                                                             "#155E75",
-                                                             "#22D3EE",
-                                                             "#164E63",
-                                                             "#67E8F9",
-                                                             "#CFFAFE"
-                                                         ],
-                                         "cssVariables":  {
-                                                              "--color-heading":  "#082F3B",
-                                                              "--color-text":  "#134E4A",
-                                                              "--color-text-muted":  "#0F766E",
-                                                              "--color-primary":  "#0E7490",
-                                                              "--color-secondary":  "#0891B2",
-                                                              "--color-accent":  "#0E7490",
-                                                              "--color-bg":  "#F0FDFA",
-                                                              "--color-surface":  "#FFFFFF",
-                                                              "--color-border":  "#CCFBF1"
-                                                          }
-                                     }
-                     },
-                     {
-                         "id":  "bloomberg-dark",
-                         "family":  "finanzas",
-                         "themeMode":  "dark",
-                         "filename":  "PaletaFinanza_BloombergDarkTitanium.json",
-                         "palette":  {
-                                         "name":  "Terminal Dark Titanium Luxury",
-                                         "category":  "Trading \u0026 Mercados",
-                                         "tagline":  "Titanio Pizarra, Oro Champán y Grafito",
-                                         "target":  "html",
-                                         "themeMode":  "dark",
-                                         "isDark":  true,
-                                         "typography":  {
-                                                            "headingColor":  "#FBBF24",
-                                                            "textColor":  "#F1F5F9",
-                                                            "textMuted":  "#94A3B8"
-                                                        },
-                                         "colors":  {
-                                                        "primary":  "#FBBF24",
-                                                        "secondary":  "#38BDF8",
-                                                        "accent":  "#FBBF24",
-                                                        "background":  "#0B0F19",
-                                                        "surface":  "#141C2E",
-                                                        "border":  "rgba(148, 163, 184, 0.22)"
-                                                    },
-                                         "chartColors":  [
-                                                             "#FBBF24",
-                                                             "#38BDF8",
-                                                             "#34D399",
-                                                             "#FB923C",
-                                                             "#A78BFA",
-                                                             "#E2E8F0",
-                                                             "#64748B",
-                                                             "#F87171"
-                                                         ],
-                                         "cssVariables":  {
-                                                              "--color-heading":  "#FBBF24",
-                                                              "--color-text":  "#F1F5F9",
-                                                              "--color-text-muted":  "#94A3B8",
-                                                              "--color-primary":  "#FBBF24",
-                                                              "--color-secondary":  "#38BDF8",
-                                                              "--color-accent":  "#FBBF24",
-                                                              "--color-bg":  "#0B0F19",
-                                                              "--color-surface":  "#141C2E",
-                                                              "--color-border":  "rgba(148, 163, 184, 0.22)"
-                                                          }
-                                     }
-                     },
-                     {
-                         "id":  "defi-violet",
-                         "family":  "finanzas",
-                         "themeMode":  "dark",
-                         "filename":  "PaletaFinanza_DefiCyberViolet.json",
-                         "palette":  {
-                                         "name":  "Modern DeFi \u0026 Venture Violet",
-                                         "category":  "Cripto \u0026 Capital de Riesgo",
-                                         "tagline":  "Índigo Profundo, Violeta y Neones",
-                                         "target":  "html",
-                                         "themeMode":  "dark",
-                                         "isDark":  true,
-                                         "typography":  {
-                                                            "headingColor":  "#A78BFA",
-                                                            "textColor":  "#F5F3FF",
-                                                            "textMuted":  "#C7D2FE"
-                                                        },
-                                         "colors":  {
-                                                        "primary":  "#8B5CF6",
-                                                        "secondary":  "#A78BFA",
-                                                        "accent":  "#8B5CF6",
-                                                        "background":  "#120D29",
-                                                        "surface":  "#1D163F",
-                                                        "border":  "rgba(139, 92, 246, 0.25)"
-                                                    },
-                                         "chartColors":  [
-                                                             "#8B5CF6",
-                                                             "#A78BFA",
-                                                             "#6366F1",
-                                                             "#C084FC",
-                                                             "#4F46E5",
-                                                             "#E0E7FF",
-                                                             "#312E81",
-                                                             "#7C3AED"
-                                                         ],
-                                         "cssVariables":  {
-                                                              "--color-heading":  "#A78BFA",
-                                                              "--color-text":  "#F5F3FF",
-                                                              "--color-text-muted":  "#C7D2FE",
-                                                              "--color-primary":  "#8B5CF6",
-                                                              "--color-secondary":  "#A78BFA",
-                                                              "--color-accent":  "#8B5CF6",
-                                                              "--color-bg":  "#120D29",
-                                                              "--color-surface":  "#1D163F",
-                                                              "--color-border":  "rgba(139, 92, 246, 0.25)"
-                                                          }
-                                     }
-                     },
-                     {
-                         "id":  "executive-crimson",
-                         "family":  "finanzas",
-                         "themeMode":  "dark",
-                         "filename":  "PaletaFinanza_PrivateEquityCrimson.json",
-                         "palette":  {
-                                         "name":  "Private Equity Crimson Reserve",
-                                         "category":  "Auditoría \u0026 Fusiones",
-                                         "tagline":  "Borgoña, Rubí y Pizarra Noble",
-                                         "target":  "html",
-                                         "themeMode":  "dark",
-                                         "isDark":  true,
-                                         "typography":  {
-                                                            "headingColor":  "#FB7185",
-                                                            "textColor":  "#FFF1F2",
-                                                            "textMuted":  "#FDA4AF"
-                                                        },
-                                         "colors":  {
-                                                        "primary":  "#E11D48",
-                                                        "secondary":  "#FB7185",
-                                                        "accent":  "#E11D48",
-                                                        "background":  "#1E020A",
-                                                        "surface":  "#2E0511",
-                                                        "border":  "rgba(225, 29, 72, 0.25)"
-                                                    },
-                                         "chartColors":  [
-                                                             "#E11D48",
-                                                             "#FB7185",
-                                                             "#BE123C",
-                                                             "#FDA4AF",
-                                                             "#9F1239",
-                                                             "#4C0519",
-                                                             "#881337",
-                                                             "#FECDD3"
-                                                         ],
-                                         "cssVariables":  {
-                                                              "--color-heading":  "#FB7185",
-                                                              "--color-text":  "#FFF1F2",
-                                                              "--color-text-muted":  "#FDA4AF",
-                                                              "--color-primary":  "#E11D48",
-                                                              "--color-secondary":  "#FB7185",
-                                                              "--color-accent":  "#E11D48",
-                                                              "--color-bg":  "#1E020A",
-                                                              "--color-surface":  "#2E0511",
-                                                              "--color-border":  "rgba(225, 29, 72, 0.25)"
-                                                          }
-                                     }
-                     },
-                     {
-                         "id":  "deep-oceanic",
-                         "family":  "azules",
-                         "themeMode":  "dark",
-                         "filename":  "PaletaAzules_DeepOceanic.json",
-                         "palette":  {
-                                         "name":  "Deep Oceanic Enterprise",
-                                         "category":  "Banca \u0026 Corporativo",
-                                         "tagline":  "Azul Marino Ultramar y Zafiro Puro",
-                                         "target":  "html",
-                                         "themeMode":  "dark",
-                                         "isDark":  true,
-                                         "typography":  {
-                                                            "headingColor":  "#56A1F8",
-                                                            "textColor":  "#F0F4FA",
-                                                            "textMuted":  "#93C5FD"
-                                                        },
-                                         "colors":  {
-                                                        "primary":  "#1E6FD9",
-                                                        "secondary":  "#56A1F8",
-                                                        "accent":  "#1E6FD9",
-                                                        "background":  "#030E1F",
-                                                        "surface":  "#081A36",
-                                                        "border":  "rgba(30, 111, 217, 0.28)"
-                                                    },
-                                         "chartColors":  [
-                                                             "#1E6FD9",
-                                                             "#56A1F8",
-                                                             "#0F3874",
-                                                             "#80BAFF",
-                                                             "#1451A4",
-                                                             "#0A2E66",
-                                                             "#B3D6FF",
-                                                             "#061F47"
-                                                         ],
-                                         "cssVariables":  {
-                                                              "--color-heading":  "#56A1F8",
-                                                              "--color-text":  "#F0F4FA",
-                                                              "--color-text-muted":  "#93C5FD",
-                                                              "--color-primary":  "#1E6FD9",
-                                                              "--color-secondary":  "#56A1F8",
-                                                              "--color-accent":  "#1E6FD9",
-                                                              "--color-bg":  "#030E1F",
-                                                              "--color-surface":  "#081A36",
-                                                              "--color-border":  "rgba(30, 111, 217, 0.28)"
-                                                          }
-                                     }
-                     },
-                     {
-                         "id":  "cyber-electric",
-                         "family":  "azules",
-                         "themeMode":  "dark",
-                         "filename":  "PaletaAzules_CyberElectric.json",
-                         "palette":  {
-                                         "name":  "Cyber Cobalt \u0026 Electric Blue",
-                                         "category":  "High-Tech \u0026 Ciberseguridad",
-                                         "tagline":  "Cobalto Intenso, Azul Eléctrico y Neón",
-                                         "target":  "html",
-                                         "themeMode":  "dark",
-                                         "isDark":  true,
-                                         "typography":  {
-                                                            "headingColor":  "#60A5FA",
-                                                            "textColor":  "#F0F7FF",
-                                                            "textMuted":  "#93C5FD"
-                                                        },
-                                         "colors":  {
-                                                        "primary":  "#2563EB",
-                                                        "secondary":  "#60A5FA",
-                                                        "accent":  "#2563EB",
-                                                        "background":  "#040F24",
-                                                        "surface":  "#091A3D",
-                                                        "border":  "rgba(37, 99, 235, 0.3)"
-                                                    },
-                                         "chartColors":  [
-                                                             "#2563EB",
-                                                             "#60A5FA",
-                                                             "#1D4ED8",
-                                                             "#93C5FD",
-                                                             "#3B82F6",
-                                                             "#1E40AF",
-                                                             "#BFDBFE",
-                                                             "#1E3A8A"
-                                                         ],
-                                         "cssVariables":  {
-                                                              "--color-heading":  "#60A5FA",
-                                                              "--color-text":  "#F0F7FF",
-                                                              "--color-text-muted":  "#93C5FD",
-                                                              "--color-primary":  "#2563EB",
-                                                              "--color-secondary":  "#60A5FA",
-                                                              "--color-accent":  "#2563EB",
-                                                              "--color-bg":  "#040F24",
-                                                              "--color-surface":  "#091A3D",
-                                                              "--color-border":  "rgba(37, 99, 235, 0.3)"
-                                                          }
-                                     }
-                     },
-                     {
-                         "id":  "slate-steel",
-                         "family":  "azules",
-                         "themeMode":  "dark",
-                         "filename":  "PaletaAzules_SlateSteel.json",
-                         "palette":  {
-                                         "name":  "Slate Steel \u0026 Aeronaval",
-                                         "category":  "Ingeniería \u0026 Operaciones",
-                                         "tagline":  "Azul Acero Industrial, Gris Pizarra y Plata",
-                                         "target":  "html",
-                                         "themeMode":  "dark",
-                                         "isDark":  true,
-                                         "typography":  {
-                                                            "headingColor":  "#94A3B8",
-                                                            "textColor":  "#F1F5F9",
-                                                            "textMuted":  "#94A3B8"
-                                                        },
-                                         "colors":  {
-                                                        "primary":  "#475569",
-                                                        "secondary":  "#94A3B8",
-                                                        "accent":  "#475569",
-                                                        "background":  "#0A0F19",
-                                                        "surface":  "#131C2D",
-                                                        "border":  "rgba(148, 163, 184, 0.25)"
-                                                    },
-                                         "chartColors":  [
-                                                             "#475569",
-                                                             "#94A3B8",
-                                                             "#334155",
-                                                             "#CBD5E1",
-                                                             "#64748B",
-                                                             "#1E293B",
-                                                             "#E2E8F0",
-                                                             "#0F172A"
-                                                         ],
-                                         "cssVariables":  {
-                                                              "--color-heading":  "#94A3B8",
-                                                              "--color-text":  "#F1F5F9",
-                                                              "--color-text-muted":  "#94A3B8",
-                                                              "--color-primary":  "#475569",
-                                                              "--color-secondary":  "#94A3B8",
-                                                              "--color-accent":  "#475569",
-                                                              "--color-bg":  "#0A0F19",
-                                                              "--color-surface":  "#131C2D",
-                                                              "--color-border":  "rgba(148, 163, 184, 0.25)"
-                                                          }
-                                     }
-                     },
-                     {
-                         "id":  "midnight-oled",
-                         "family":  "azules",
-                         "themeMode":  "dark",
-                         "filename":  "PaletaAzules_MidnightOLED.json",
-                         "palette":  {
-                                         "name":  "Midnight Sapphire Theme",
-                                         "category":  "Analytics \u0026 Big Data",
-                                         "tagline":  "Zafiro Profundo, Azul Cielo y Carbón",
-                                         "target":  "html",
-                                         "themeMode":  "dark",
-                                         "isDark":  true,
-                                         "typography":  {
-                                                            "headingColor":  "#38BDF8",
-                                                            "textColor":  "#F0F9FF",
-                                                            "textMuted":  "#7DD3FC"
-                                                        },
-                                         "colors":  {
-                                                        "primary":  "#0369A1",
-                                                        "secondary":  "#38BDF8",
-                                                        "accent":  "#0284C7",
-                                                        "background":  "#010E14",
-                                                        "surface":  "#031A26",
-                                                        "border":  "rgba(56, 189, 248, 0.28)"
-                                                    },
-                                         "chartColors":  [
-                                                             "#0369A1",
-                                                             "#38BDF8",
-                                                             "#0284C7",
-                                                             "#7DD3FC",
-                                                             "#075985",
-                                                             "#BAE6FD",
-                                                             "#0C4A6E",
-                                                             "#082F49"
-                                                         ],
-                                         "cssVariables":  {
-                                                              "--color-heading":  "#38BDF8",
-                                                              "--color-text":  "#F0F9FF",
-                                                              "--color-text-muted":  "#7DD3FC",
-                                                              "--color-primary":  "#0369A1",
-                                                              "--color-secondary":  "#38BDF8",
-                                                              "--color-accent":  "#0284C7",
-                                                              "--color-bg":  "#010E14",
-                                                              "--color-surface":  "#031A26",
-                                                              "--color-border":  "rgba(56, 189, 248, 0.28)"
-                                                          }
-                                     }
-                     },
-                     {
-                         "id":  "slate-steel-light",
-                         "family":  "azules",
-                         "themeMode":  "light",
-                         "filename":  "PaletaAzules_SlateSteel_Light.json",
-                         "palette":  {
-                                         "name":  "Slate Steel \u0026 Aeronaval Light",
-                                         "category":  "IngenierÃ­a \u0026 Operaciones",
-                                         "tagline":  "Azul Acero Industrial, Gris Pizarra y Fondo Blanco",
-                                         "target":  "html",
-                                         "themeMode":  "light",
-                                         "isDark":  false,
-                                         "typography":  {
-                                                            "headingColor":  "#1E293B",
-                                                            "textColor":  "#334155",
-                                                            "textMuted":  "#64748B"
-                                                        },
-                                         "colors":  {
-                                                        "primary":  "#334155",
-                                                        "secondary":  "#475569",
-                                                        "accent":  "#475569",
-                                                        "background":  "#FFFFFF",
-                                                        "surface":  "#F8FAFC",
-                                                        "border":  "#E2E8F0"
-                                                    },
-                                         "chartColors":  [
-                                                             "#334155",
-                                                             "#475569",
-                                                             "#64748B",
-                                                             "#1E293B",
-                                                             "#94A3B8",
-                                                             "#0F172A",
-                                                             "#CBD5E1",
-                                                             "#E2E8F0"
-                                                         ],
-                                         "cssVariables":  {
-                                                              "--color-heading":  "#1E293B",
-                                                              "--color-text":  "#334155",
-                                                              "--color-text-muted":  "#64748B",
-                                                              "--color-primary":  "#334155",
-                                                              "--color-secondary":  "#475569",
-                                                              "--color-accent":  "#475569",
-                                                              "--color-bg":  "#FFFFFF",
-                                                              "--color-surface":  "#F8FAFC",
-                                                              "--color-border":  "#E2E8F0"
-                                                          }
-                                     }
-                     }
-                 ]
+{
+  "version": "3.3.0",
+  "target": "html",
+  "totalPalettes": 27,
+  "lightThemes": 18,
+  "darkThemes": 9,
+  "headerRule": "La cabecera/título del dashboard siempre tiene como fondo el tema oscuro de la paleta aplicada y texto blanco (#FFFFFF) o color claro armónico.",
+  "description": "Catálogo completo de 27 paletas (18 con fondos claros y 9 con fondos oscuros) optimizadas para desarrollo web y dashboards HTML.",
+  "palettes": [
+    {
+      "id": "finanza-industrial",
+      "family": "finanzas",
+      "themeMode": "light",
+      "filename": "PaletaFinanza_Industrial.json",
+      "palette": {
+        "name": "Pantone Industrial Palette",
+        "category": "Finanzas Clásica",
+        "tagline": "Bronce Mate, Piedra Taupe y Pizarra Suave",
+        "target": "html",
+        "themeMode": "light",
+        "isDark": false,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#38353B",
+          "gradient": "linear-gradient(135deg, #38353B 0%, #434B57 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#E2D5B5"
+        },
+        "typography": {
+          "headingColor": "#38353B",
+          "textColor": "#4A474C",
+          "textMuted": "#787479",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#E2D5B5"
+        },
+        "colors": {
+          "primary": "#BAA063",
+          "secondary": "#7A828E",
+          "accent": "#BAA063",
+          "background": "#F2F4F8",
+          "surface": "#FFFFFF",
+          "border": "#E2E8F0",
+          "headerBg": "#38353B",
+          "headerGradient": "linear-gradient(135deg, #38353B 0%, #434B57 100%)"
+        },
+        "chartColors": [
+          "#BAA063",
+          "#7A828E",
+          "#948E88",
+          "#A89F91",
+          "#878994",
+          "#C4B282",
+          "#B5B2AA",
+          "#6B727D"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#38353B",
+          "--color-header-gradient": "linear-gradient(135deg, #38353B 0%, #434B57 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#E2D5B5",
+          "--color-heading": "#38353B",
+          "--color-text": "#4A474C",
+          "--color-text-muted": "#787479",
+          "--color-primary": "#BAA063",
+          "--color-secondary": "#7A828E",
+          "--color-accent": "#BAA063",
+          "--color-bg": "#F2F4F8",
+          "--color-surface": "#FFFFFF",
+          "--color-border": "#E2E8F0"
+        }
+      }
+    },
+    {
+      "id": "crm-pipeline-blue",
+      "family": "azules",
+      "themeMode": "light",
+      "filename": "PaletaAzules_CRMPipeline.json",
+      "palette": {
+        "name": "CRM Pipeline Blue Theme",
+        "category": "CRM & Ventas B2B",
+        "tagline": "Azul Acero, Zafiro y Azul Cielo Suave",
+        "target": "html",
+        "themeMode": "light",
+        "isDark": false,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#0F2238",
+          "gradient": "linear-gradient(135deg, #0F2238 0%, #1D4A74 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#B9D2E8"
+        },
+        "typography": {
+          "headingColor": "#0F2238",
+          "textColor": "#1E293B",
+          "textMuted": "#64748B",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#B9D2E8"
+        },
+        "colors": {
+          "primary": "#37638B",
+          "secondary": "#1D4A74",
+          "accent": "#1D4A74",
+          "background": "#E9EFF6",
+          "surface": "#FFFFFF",
+          "border": "#D2E0EE",
+          "headerBg": "#0F2238",
+          "headerGradient": "linear-gradient(135deg, #0F2238 0%, #1D4A74 100%)"
+        },
+        "chartColors": [
+          "#37638B",
+          "#1D4A74",
+          "#6E91B3",
+          "#A2BFDB",
+          "#50789E",
+          "#264F7C",
+          "#87A8C8",
+          "#B9D2E8"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#0F2238",
+          "--color-header-gradient": "linear-gradient(135deg, #0F2238 0%, #1D4A74 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#B9D2E8",
+          "--color-heading": "#0F2238",
+          "--color-text": "#1E293B",
+          "--color-text-muted": "#64748B",
+          "--color-primary": "#37638B",
+          "--color-secondary": "#1D4A74",
+          "--color-accent": "#1D4A74",
+          "--color-bg": "#E9EFF6",
+          "--color-surface": "#FFFFFF",
+          "--color-border": "#D2E0EE"
+        }
+      }
+    },
+    {
+      "id": "fintech-emerald",
+      "family": "finanzas",
+      "themeMode": "light",
+      "filename": "PaletaFinanza_FintechEmerald.json",
+      "palette": {
+        "name": "Fintech Emerald Growth",
+        "category": "Crecimiento & ESG",
+        "tagline": "Esmeralda, Menta y Verde Inversión",
+        "target": "html",
+        "themeMode": "light",
+        "isDark": false,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#064E3B",
+          "gradient": "linear-gradient(135deg, #064E3B 0%, #047857 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#6EE7B7"
+        },
+        "typography": {
+          "headingColor": "#064E3B",
+          "textColor": "#064E3B",
+          "textMuted": "#047857",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#6EE7B7"
+        },
+        "colors": {
+          "primary": "#10B981",
+          "secondary": "#059669",
+          "accent": "#10B981",
+          "background": "#F0FDF4",
+          "surface": "#FFFFFF",
+          "border": "#DCFCE7",
+          "headerBg": "#064E3B",
+          "headerGradient": "linear-gradient(135deg, #064E3B 0%, #047857 100%)"
+        },
+        "chartColors": [
+          "#10B981",
+          "#059669",
+          "#34D399",
+          "#047857",
+          "#6EE7B7",
+          "#0F766E",
+          "#14B8A6",
+          "#064E3B"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#064E3B",
+          "--color-header-gradient": "linear-gradient(135deg, #064E3B 0%, #047857 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#6EE7B7",
+          "--color-heading": "#064E3B",
+          "--color-text": "#064E3B",
+          "--color-text-muted": "#047857",
+          "--color-primary": "#10B981",
+          "--color-secondary": "#059669",
+          "--color-accent": "#10B981",
+          "--color-bg": "#F0FDF4",
+          "--color-surface": "#FFFFFF",
+          "--color-border": "#DCFCE7"
+        }
+      }
+    },
+    {
+      "id": "wallstreet-navy",
+      "family": "finanzas",
+      "themeMode": "light",
+      "filename": "PaletaFinanza_WallStreetNavy.json",
+      "palette": {
+        "name": "Wall Street Classic Navy",
+        "category": "Banca Corporativa",
+        "tagline": "Azul Zafiro, Cobalto y Platino",
+        "target": "html",
+        "themeMode": "light",
+        "isDark": false,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#0F172A",
+          "gradient": "linear-gradient(135deg, #0F172A 0%, #1E3A8A 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#93C5FD"
+        },
+        "typography": {
+          "headingColor": "#1E3A8A",
+          "textColor": "#1E3A8A",
+          "textMuted": "#475569",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#93C5FD"
+        },
+        "colors": {
+          "primary": "#1D4ED8",
+          "secondary": "#2563EB",
+          "accent": "#1D4ED8",
+          "background": "#F8FAFC",
+          "surface": "#FFFFFF",
+          "border": "#E2E8F0",
+          "headerBg": "#0F172A",
+          "headerGradient": "linear-gradient(135deg, #0F172A 0%, #1E3A8A 100%)"
+        },
+        "chartColors": [
+          "#1D4ED8",
+          "#2563EB",
+          "#3B82F6",
+          "#1E3A8A",
+          "#60A5FA",
+          "#93C5FD",
+          "#0F172A",
+          "#475569"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#0F172A",
+          "--color-header-gradient": "linear-gradient(135deg, #0F172A 0%, #1E3A8A 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#93C5FD",
+          "--color-heading": "#1E3A8A",
+          "--color-text": "#1E3A8A",
+          "--color-text-muted": "#475569",
+          "--color-primary": "#1D4ED8",
+          "--color-secondary": "#2563EB",
+          "--color-accent": "#1D4ED8",
+          "--color-bg": "#F8FAFC",
+          "--color-surface": "#FFFFFF",
+          "--color-border": "#E2E8F0"
+        }
+      }
+    },
+    {
+      "id": "risk-amber",
+      "family": "finanzas",
+      "themeMode": "light",
+      "filename": "PaletaFinanza_RiskYieldAmber.json",
+      "palette": {
+        "name": "Risk & Yield Amber Copper",
+        "category": "Renta Fija & Commodities",
+        "tagline": "Ámbar Cálido, Cobre y Terracota",
+        "target": "html",
+        "themeMode": "light",
+        "isDark": false,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#451A03",
+          "gradient": "linear-gradient(135deg, #451A03 0%, #78350F 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#FDE68A"
+        },
+        "typography": {
+          "headingColor": "#78350F",
+          "textColor": "#78350F",
+          "textMuted": "#92400E",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#FDE68A"
+        },
+        "colors": {
+          "primary": "#D97706",
+          "secondary": "#F59E0B",
+          "accent": "#D97706",
+          "background": "#FFFBEB",
+          "surface": "#FFFFFF",
+          "border": "#FEF3C7",
+          "headerBg": "#451A03",
+          "headerGradient": "linear-gradient(135deg, #451A03 0%, #78350F 100%)"
+        },
+        "chartColors": [
+          "#D97706",
+          "#F59E0B",
+          "#B45309",
+          "#78350F",
+          "#FBBF24",
+          "#EA580C",
+          "#92400E",
+          "#FDE68A"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#451A03",
+          "--color-header-gradient": "linear-gradient(135deg, #451A03 0%, #78350F 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#FDE68A",
+          "--color-heading": "#78350F",
+          "--color-text": "#78350F",
+          "--color-text-muted": "#92400E",
+          "--color-primary": "#D97706",
+          "--color-secondary": "#F59E0B",
+          "--color-accent": "#D97706",
+          "--color-bg": "#FFFBEB",
+          "--color-surface": "#FFFFFF",
+          "--color-border": "#FEF3C7"
+        }
+      }
+    },
+    {
+      "id": "nordic-glacier",
+      "family": "azules",
+      "themeMode": "light",
+      "filename": "PaletaAzules_NordicGlacier.json",
+      "palette": {
+        "name": "Nordic Glacier & Frost",
+        "category": "Tecnología & SaaS",
+        "tagline": "Azul Glaciar, Ártico y Cian Frío",
+        "target": "html",
+        "themeMode": "light",
+        "isDark": false,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#0F2744",
+          "gradient": "linear-gradient(135deg, #0F2744 0%, #1A365D 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#BEE3F8"
+        },
+        "typography": {
+          "headingColor": "#0F2744",
+          "textColor": "#1A202C",
+          "textMuted": "#64748B",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#BEE3F8"
+        },
+        "colors": {
+          "primary": "#2B6CB0",
+          "secondary": "#3182CE",
+          "accent": "#2B6CB0",
+          "background": "#F4F8FC",
+          "surface": "#FFFFFF",
+          "border": "#E2E8F0",
+          "headerBg": "#0F2744",
+          "headerGradient": "linear-gradient(135deg, #0F2744 0%, #1A365D 100%)"
+        },
+        "chartColors": [
+          "#2B6CB0",
+          "#3182CE",
+          "#4299E1",
+          "#1A365D",
+          "#63B3ED",
+          "#2C5282",
+          "#90CDF4",
+          "#BEE3F8"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#0F2744",
+          "--color-header-gradient": "linear-gradient(135deg, #0F2744 0%, #1A365D 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#BEE3F8",
+          "--color-heading": "#0F2744",
+          "--color-text": "#1A202C",
+          "--color-text-muted": "#64748B",
+          "--color-primary": "#2B6CB0",
+          "--color-secondary": "#3182CE",
+          "--color-accent": "#2B6CB0",
+          "--color-bg": "#F4F8FC",
+          "--color-surface": "#FFFFFF",
+          "--color-border": "#E2E8F0"
+        }
+      }
+    },
+    {
+      "id": "petrol-teal",
+      "family": "azules",
+      "themeMode": "light",
+      "filename": "PaletaAzules_PetrolTeal.json",
+      "palette": {
+        "name": "Petrol Blue & Oceanic Teal",
+        "category": "Supply Chain & Operaciones",
+        "tagline": "Azul Petróleo, Cerceta y Aguamarina",
+        "target": "html",
+        "themeMode": "light",
+        "isDark": false,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#082F3B",
+          "gradient": "linear-gradient(135deg, #082F3B 0%, #164E63 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#67E8F9"
+        },
+        "typography": {
+          "headingColor": "#082F3B",
+          "textColor": "#134E4A",
+          "textMuted": "#0F766E",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#67E8F9"
+        },
+        "colors": {
+          "primary": "#0E7490",
+          "secondary": "#0891B2",
+          "accent": "#0E7490",
+          "background": "#F0FDFA",
+          "surface": "#FFFFFF",
+          "border": "#CCFBF1",
+          "headerBg": "#082F3B",
+          "headerGradient": "linear-gradient(135deg, #082F3B 0%, #164E63 100%)"
+        },
+        "chartColors": [
+          "#0E7490",
+          "#0891B2",
+          "#06B6D4",
+          "#155E75",
+          "#22D3EE",
+          "#164E63",
+          "#67E8F9",
+          "#CFFAFE"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#082F3B",
+          "--color-header-gradient": "linear-gradient(135deg, #082F3B 0%, #164E63 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#67E8F9",
+          "--color-heading": "#082F3B",
+          "--color-text": "#134E4A",
+          "--color-text-muted": "#0F766E",
+          "--color-primary": "#0E7490",
+          "--color-secondary": "#0891B2",
+          "--color-accent": "#0E7490",
+          "--color-bg": "#F0FDFA",
+          "--color-surface": "#FFFFFF",
+          "--color-border": "#CCFBF1"
+        }
+      }
+    },
+    {
+      "id": "slate-steel-light",
+      "family": "azules",
+      "themeMode": "light",
+      "filename": "PaletaAzules_SlateSteel_Light.json",
+      "palette": {
+        "name": "Slate Steel & Aeronaval Light",
+        "category": "Ingeniería & Operaciones",
+        "tagline": "Azul Acero Industrial, Gris Pizarra y Fondo Blanco",
+        "target": "html",
+        "themeMode": "light",
+        "isDark": false,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#0F172A",
+          "gradient": "linear-gradient(135deg, #0F172A 0%, #1E293B 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#CBD5E1"
+        },
+        "typography": {
+          "headingColor": "#1E293B",
+          "textColor": "#334155",
+          "textMuted": "#64748B",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#CBD5E1"
+        },
+        "colors": {
+          "primary": "#334155",
+          "secondary": "#475569",
+          "accent": "#475569",
+          "background": "#FFFFFF",
+          "surface": "#F8FAFC",
+          "border": "#E2E8F0",
+          "headerBg": "#0F172A",
+          "headerGradient": "linear-gradient(135deg, #0F172A 0%, #1E293B 100%)"
+        },
+        "chartColors": [
+          "#334155",
+          "#475569",
+          "#64748B",
+          "#1E293B",
+          "#94A3B8",
+          "#0F172A",
+          "#CBD5E1",
+          "#E2E8F0"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#0F172A",
+          "--color-header-gradient": "linear-gradient(135deg, #0F172A 0%, #1E293B 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#CBD5E1",
+          "--color-heading": "#1E293B",
+          "--color-text": "#334155",
+          "--color-text-muted": "#64748B",
+          "--color-primary": "#334155",
+          "--color-secondary": "#475569",
+          "--color-accent": "#475569",
+          "--color-bg": "#FFFFFF",
+          "--color-surface": "#F8FAFC",
+          "--color-border": "#E2E8F0"
+        }
+      }
+    },
+    {
+      "id": "comite-negocios",
+      "family": "corporativo",
+      "themeMode": "light",
+      "filename": "PaletaComite_Negocios.json",
+      "palette": {
+        "name": "Comité de Negocios (Pantone Blue & Grey)",
+        "category": "Comité & Directorio",
+        "tagline": "Azul Pantone Suave, Gris Perla y Pizarra",
+        "target": "html",
+        "themeMode": "light",
+        "isDark": false,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#353A4C",
+          "gradient": "linear-gradient(135deg, #353A4C 0%, #3C3F4A 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#C6D2E0"
+        },
+        "typography": {
+          "headingColor": "#353A4C",
+          "textColor": "#3C3F4A",
+          "textMuted": "#656466",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#C6D2E0"
+        },
+        "colors": {
+          "primary": "#5A77A8",
+          "secondary": "#748CAB",
+          "accent": "#5A77A8",
+          "background": "#F4F6F9",
+          "surface": "#FFFFFF",
+          "border": "#E2E8F0",
+          "headerBg": "#353A4C",
+          "headerGradient": "linear-gradient(135deg, #353A4C 0%, #3C3F4A 100%)"
+        },
+        "chartColors": [
+          "#5A77A8",
+          "#748CAB",
+          "#8C95A2",
+          "#91A6C4",
+          "#7E7D7E",
+          "#A3B4CC",
+          "#AEB2B5",
+          "#C6D2E0"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#353A4C",
+          "--color-header-gradient": "linear-gradient(135deg, #353A4C 0%, #3C3F4A 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#C6D2E0",
+          "--color-heading": "#353A4C",
+          "--color-text": "#3C3F4A",
+          "--color-text-muted": "#656466",
+          "--color-primary": "#5A77A8",
+          "--color-secondary": "#748CAB",
+          "--color-accent": "#5A77A8",
+          "--color-bg": "#F4F6F9",
+          "--color-surface": "#FFFFFF",
+          "--color-border": "#E2E8F0"
+        }
+      }
+    },
+    {
+      "id": "rico-alimentos",
+      "family": "corporativo",
+      "themeMode": "light",
+      "filename": "PaletaRico_Alimentos.json",
+      "palette": {
+        "name": "Rico Alimentos Corporativo",
+        "category": "Corporación Rico SAC",
+        "tagline": "Azul Acero, Ámbar Trigo Suave y Pizarra",
+        "target": "html",
+        "themeMode": "light",
+        "isDark": false,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#273147",
+          "gradient": "linear-gradient(135deg, #273147 0%, #313544 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#EAD084"
+        },
+        "typography": {
+          "headingColor": "#273147",
+          "textColor": "#313544",
+          "textMuted": "#687082",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#EAD084"
+        },
+        "colors": {
+          "primary": "#527394",
+          "secondary": "#D4A84F",
+          "accent": "#527394",
+          "background": "#F6F7F9",
+          "surface": "#FFFFFF",
+          "border": "#E2E6EC",
+          "headerBg": "#273147",
+          "headerGradient": "linear-gradient(135deg, #273147 0%, #313544 100%)"
+        },
+        "chartColors": [
+          "#527394",
+          "#D4A84F",
+          "#6B86A2",
+          "#D99B52",
+          "#868E9E",
+          "#E0BE72",
+          "#A1A5B4",
+          "#B8C2CE"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#273147",
+          "--color-header-gradient": "linear-gradient(135deg, #273147 0%, #313544 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#EAD084",
+          "--color-heading": "#273147",
+          "--color-text": "#313544",
+          "--color-text-muted": "#687082",
+          "--color-primary": "#527394",
+          "--color-secondary": "#D4A84F",
+          "--color-accent": "#527394",
+          "--color-bg": "#F6F7F9",
+          "--color-surface": "#FFFFFF",
+          "--color-border": "#E2E6EC"
+        }
+      }
+    },
+    {
+      "id": "rico-trigo-pizarra",
+      "family": "corporativo",
+      "themeMode": "light",
+      "filename": "PaletaRico_TrigoPizarra.json",
+      "palette": {
+        "name": "Rico Agroindustrial (Trigo & Pizarra)",
+        "category": "Corporación Rico SAC",
+        "tagline": "Ocre Trigo Mate, Azul Pizarra y Piedra",
+        "target": "html",
+        "themeMode": "light",
+        "isDark": false,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#2B3548",
+          "gradient": "linear-gradient(135deg, #2B3548 0%, #37435A 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#E8D192"
+        },
+        "typography": {
+          "headingColor": "#2B3548",
+          "textColor": "#343B4C",
+          "textMuted": "#6E7687",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#E8D192"
+        },
+        "colors": {
+          "primary": "#C89D54",
+          "secondary": "#647C96",
+          "accent": "#647C96",
+          "background": "#F8F7F4",
+          "surface": "#FFFFFF",
+          "border": "#E6E4DD",
+          "headerBg": "#2B3548",
+          "headerGradient": "linear-gradient(135deg, #2B3548 0%, #37435A 100%)"
+        },
+        "chartColors": [
+          "#C89D54",
+          "#647C96",
+          "#D6B26D",
+          "#7E889B",
+          "#8F8578",
+          "#9BA3B2",
+          "#E0C68C",
+          "#B5BCC8"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#2B3548",
+          "--color-header-gradient": "linear-gradient(135deg, #2B3548 0%, #37435A 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#E8D192",
+          "--color-heading": "#2B3548",
+          "--color-text": "#343B4C",
+          "--color-text-muted": "#6E7687",
+          "--color-primary": "#C89D54",
+          "--color-secondary": "#647C96",
+          "--color-accent": "#647C96",
+          "--color-bg": "#F8F7F4",
+          "--color-surface": "#FFFFFF",
+          "--color-border": "#E6E4DD"
+        }
+      }
+    },
+    {
+      "id": "comite-directorio-arena",
+      "family": "corporativo",
+      "themeMode": "light",
+      "filename": "PaletaComite_Directorio.json",
+      "palette": {
+        "name": "Comité Ejecutivo (Azul & Arena)",
+        "category": "Comité & Directorio",
+        "tagline": "Azul Pantone, Arena Mate y Gris Cálido",
+        "target": "html",
+        "themeMode": "light",
+        "isDark": false,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#353A4C",
+          "gradient": "linear-gradient(135deg, #353A4C 0%, #464E63 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#D2DCE8"
+        },
+        "typography": {
+          "headingColor": "#353A4C",
+          "textColor": "#3C3F4A",
+          "textMuted": "#656466",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#D2DCE8"
+        },
+        "colors": {
+          "primary": "#5A77A8",
+          "secondary": "#B8A27A",
+          "accent": "#5A77A8",
+          "background": "#F5F6F8",
+          "surface": "#FFFFFF",
+          "border": "#E2E6EE",
+          "headerBg": "#353A4C",
+          "headerGradient": "linear-gradient(135deg, #353A4C 0%, #464E63 100%)"
+        },
+        "chartColors": [
+          "#5A77A8",
+          "#B8A27A",
+          "#778CA8",
+          "#8D8B88",
+          "#95ABC4",
+          "#C9B896",
+          "#AEB2B5",
+          "#C6D2E0"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#353A4C",
+          "--color-header-gradient": "linear-gradient(135deg, #353A4C 0%, #464E63 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#D2DCE8",
+          "--color-heading": "#353A4C",
+          "--color-text": "#3C3F4A",
+          "--color-text-muted": "#656466",
+          "--color-primary": "#5A77A8",
+          "--color-secondary": "#B8A27A",
+          "--color-accent": "#5A77A8",
+          "--color-bg": "#F5F6F8",
+          "--color-surface": "#FFFFFF",
+          "--color-border": "#E2E6EE"
+        }
+      }
+    },
+    {
+      "id": "bloomberg-dark",
+      "family": "finanzas",
+      "themeMode": "dark",
+      "filename": "PaletaFinanza_BloombergDarkTitanium.json",
+      "palette": {
+        "name": "Terminal Dark Titanium Luxury",
+        "category": "Trading & Mercados",
+        "tagline": "Titanio Pizarra, Oro Champán y Grafito",
+        "target": "html",
+        "themeMode": "dark",
+        "isDark": true,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#141C2E",
+          "gradient": "linear-gradient(135deg, #141C2E 0%, #0B0F19 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#FBBF24"
+        },
+        "typography": {
+          "headingColor": "#FBBF24",
+          "textColor": "#F1F5F9",
+          "textMuted": "#94A3B8",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#FBBF24"
+        },
+        "colors": {
+          "primary": "#FBBF24",
+          "secondary": "#38BDF8",
+          "accent": "#FBBF24",
+          "background": "#0B0F19",
+          "surface": "#141C2E",
+          "border": "rgba(148, 163, 184, 0.22)",
+          "headerBg": "#141C2E",
+          "headerGradient": "linear-gradient(135deg, #141C2E 0%, #0B0F19 100%)"
+        },
+        "chartColors": [
+          "#FBBF24",
+          "#38BDF8",
+          "#34D399",
+          "#FB923C",
+          "#A78BFA",
+          "#E2E8F0",
+          "#64748B",
+          "#F87171"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#141C2E",
+          "--color-header-gradient": "linear-gradient(135deg, #141C2E 0%, #0B0F19 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#FBBF24",
+          "--color-heading": "#FBBF24",
+          "--color-text": "#F1F5F9",
+          "--color-text-muted": "#94A3B8",
+          "--color-primary": "#FBBF24",
+          "--color-secondary": "#38BDF8",
+          "--color-accent": "#FBBF24",
+          "--color-bg": "#0B0F19",
+          "--color-surface": "#141C2E",
+          "--color-border": "rgba(148, 163, 184, 0.22)"
+        }
+      }
+    },
+    {
+      "id": "defi-violet",
+      "family": "finanzas",
+      "themeMode": "dark",
+      "filename": "PaletaFinanza_DefiCyberViolet.json",
+      "palette": {
+        "name": "Modern DeFi & Venture Violet",
+        "category": "Cripto & Capital de Riesgo",
+        "tagline": "Índigo Profundo, Violeta y Neones",
+        "target": "html",
+        "themeMode": "dark",
+        "isDark": true,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#1D163F",
+          "gradient": "linear-gradient(135deg, #1D163F 0%, #120D29 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#C7D2FE"
+        },
+        "typography": {
+          "headingColor": "#A78BFA",
+          "textColor": "#F5F3FF",
+          "textMuted": "#C7D2FE",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#C7D2FE"
+        },
+        "colors": {
+          "primary": "#8B5CF6",
+          "secondary": "#A78BFA",
+          "accent": "#8B5CF6",
+          "background": "#120D29",
+          "surface": "#1D163F",
+          "border": "rgba(139, 92, 246, 0.25)",
+          "headerBg": "#1D163F",
+          "headerGradient": "linear-gradient(135deg, #1D163F 0%, #120D29 100%)"
+        },
+        "chartColors": [
+          "#8B5CF6",
+          "#A78BFA",
+          "#6366F1",
+          "#C084FC",
+          "#4F46E5",
+          "#E0E7FF",
+          "#312E81",
+          "#7C3AED"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#1D163F",
+          "--color-header-gradient": "linear-gradient(135deg, #1D163F 0%, #120D29 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#C7D2FE",
+          "--color-heading": "#A78BFA",
+          "--color-text": "#F5F3FF",
+          "--color-text-muted": "#C7D2FE",
+          "--color-primary": "#8B5CF6",
+          "--color-secondary": "#A78BFA",
+          "--color-accent": "#8B5CF6",
+          "--color-bg": "#120D29",
+          "--color-surface": "#1D163F",
+          "--color-border": "rgba(139, 92, 246, 0.25)"
+        }
+      }
+    },
+    {
+      "id": "executive-crimson",
+      "family": "finanzas",
+      "themeMode": "dark",
+      "filename": "PaletaFinanza_PrivateEquityCrimson.json",
+      "palette": {
+        "name": "Private Equity Crimson Reserve",
+        "category": "Auditoría & Fusiones",
+        "tagline": "Borgoña, Rubí y Pizarra Noble",
+        "target": "html",
+        "themeMode": "dark",
+        "isDark": true,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#2E0511",
+          "gradient": "linear-gradient(135deg, #2E0511 0%, #1E020A 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#FECDD3"
+        },
+        "typography": {
+          "headingColor": "#FB7185",
+          "textColor": "#FFF1F2",
+          "textMuted": "#FDA4AF",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#FECDD3"
+        },
+        "colors": {
+          "primary": "#E11D48",
+          "secondary": "#FB7185",
+          "accent": "#E11D48",
+          "background": "#1E020A",
+          "surface": "#2E0511",
+          "border": "rgba(225, 29, 72, 0.25)",
+          "headerBg": "#2E0511",
+          "headerGradient": "linear-gradient(135deg, #2E0511 0%, #1E020A 100%)"
+        },
+        "chartColors": [
+          "#E11D48",
+          "#FB7185",
+          "#BE123C",
+          "#FDA4AF",
+          "#9F1239",
+          "#4C0519",
+          "#881337",
+          "#FECDD3"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#2E0511",
+          "--color-header-gradient": "linear-gradient(135deg, #2E0511 0%, #1E020A 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#FECDD3",
+          "--color-heading": "#FB7185",
+          "--color-text": "#FFF1F2",
+          "--color-text-muted": "#FDA4AF",
+          "--color-primary": "#E11D48",
+          "--color-secondary": "#FB7185",
+          "--color-accent": "#E11D48",
+          "--color-bg": "#1E020A",
+          "--color-surface": "#2E0511",
+          "--color-border": "rgba(225, 29, 72, 0.25)"
+        }
+      }
+    },
+    {
+      "id": "deep-oceanic",
+      "family": "azules",
+      "themeMode": "dark",
+      "filename": "PaletaAzules_DeepOceanic.json",
+      "palette": {
+        "name": "Deep Oceanic Enterprise",
+        "category": "Banca & Corporativo",
+        "tagline": "Azul Marino Ultramar y Zafiro Puro",
+        "target": "html",
+        "themeMode": "dark",
+        "isDark": true,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#081A36",
+          "gradient": "linear-gradient(135deg, #081A36 0%, #030E1F 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#B3D6FF"
+        },
+        "typography": {
+          "headingColor": "#56A1F8",
+          "textColor": "#F0F4FA",
+          "textMuted": "#93C5FD",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#B3D6FF"
+        },
+        "colors": {
+          "primary": "#1E6FD9",
+          "secondary": "#56A1F8",
+          "accent": "#1E6FD9",
+          "background": "#030E1F",
+          "surface": "#081A36",
+          "border": "rgba(30, 111, 217, 0.28)",
+          "headerBg": "#081A36",
+          "headerGradient": "linear-gradient(135deg, #081A36 0%, #030E1F 100%)"
+        },
+        "chartColors": [
+          "#1E6FD9",
+          "#56A1F8",
+          "#0F3874",
+          "#80BAFF",
+          "#1451A4",
+          "#0A2E66",
+          "#B3D6FF",
+          "#061F47"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#081A36",
+          "--color-header-gradient": "linear-gradient(135deg, #081A36 0%, #030E1F 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#B3D6FF",
+          "--color-heading": "#56A1F8",
+          "--color-text": "#F0F4FA",
+          "--color-text-muted": "#93C5FD",
+          "--color-primary": "#1E6FD9",
+          "--color-secondary": "#56A1F8",
+          "--color-accent": "#1E6FD9",
+          "--color-bg": "#030E1F",
+          "--color-surface": "#081A36",
+          "--color-border": "rgba(30, 111, 217, 0.28)"
+        }
+      }
+    },
+    {
+      "id": "cyber-electric",
+      "family": "azules",
+      "themeMode": "dark",
+      "filename": "PaletaAzules_CyberElectric.json",
+      "palette": {
+        "name": "Cyber Cobalt & Electric Blue",
+        "category": "High-Tech & Ciberseguridad",
+        "tagline": "Cobalto Intenso, Azul Eléctrico y Neón",
+        "target": "html",
+        "themeMode": "dark",
+        "isDark": true,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#091A3D",
+          "gradient": "linear-gradient(135deg, #091A3D 0%, #040F24 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#93C5FD"
+        },
+        "typography": {
+          "headingColor": "#60A5FA",
+          "textColor": "#F0F7FF",
+          "textMuted": "#93C5FD",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#93C5FD"
+        },
+        "colors": {
+          "primary": "#2563EB",
+          "secondary": "#60A5FA",
+          "accent": "#2563EB",
+          "background": "#040F24",
+          "surface": "#091A3D",
+          "border": "rgba(37, 99, 235, 0.3)",
+          "headerBg": "#091A3D",
+          "headerGradient": "linear-gradient(135deg, #091A3D 0%, #040F24 100%)"
+        },
+        "chartColors": [
+          "#2563EB",
+          "#60A5FA",
+          "#1D4ED8",
+          "#93C5FD",
+          "#3B82F6",
+          "#1E40AF",
+          "#BFDBFE",
+          "#1E3A8A"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#091A3D",
+          "--color-header-gradient": "linear-gradient(135deg, #091A3D 0%, #040F24 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#93C5FD",
+          "--color-heading": "#60A5FA",
+          "--color-text": "#F0F7FF",
+          "--color-text-muted": "#93C5FD",
+          "--color-primary": "#2563EB",
+          "--color-secondary": "#60A5FA",
+          "--color-accent": "#2563EB",
+          "--color-bg": "#040F24",
+          "--color-surface": "#091A3D",
+          "--color-border": "rgba(37, 99, 235, 0.3)"
+        }
+      }
+    },
+    {
+      "id": "slate-steel",
+      "family": "azules",
+      "themeMode": "dark",
+      "filename": "PaletaAzules_SlateSteel.json",
+      "palette": {
+        "name": "Slate Steel & Aeronaval",
+        "category": "Ingeniería & Operaciones",
+        "tagline": "Azul Acero Industrial, Gris Pizarra y Plata",
+        "target": "html",
+        "themeMode": "dark",
+        "isDark": true,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#131C2D",
+          "gradient": "linear-gradient(135deg, #131C2D 0%, #0A0F19 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#CBD5E1"
+        },
+        "typography": {
+          "headingColor": "#94A3B8",
+          "textColor": "#F1F5F9",
+          "textMuted": "#94A3B8",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#CBD5E1"
+        },
+        "colors": {
+          "primary": "#475569",
+          "secondary": "#94A3B8",
+          "accent": "#475569",
+          "background": "#0A0F19",
+          "surface": "#131C2D",
+          "border": "rgba(148, 163, 184, 0.25)",
+          "headerBg": "#131C2D",
+          "headerGradient": "linear-gradient(135deg, #131C2D 0%, #0A0F19 100%)"
+        },
+        "chartColors": [
+          "#475569",
+          "#94A3B8",
+          "#334155",
+          "#CBD5E1",
+          "#64748B",
+          "#1E293B",
+          "#E2E8F0",
+          "#0F172A"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#131C2D",
+          "--color-header-gradient": "linear-gradient(135deg, #131C2D 0%, #0A0F19 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#CBD5E1",
+          "--color-heading": "#94A3B8",
+          "--color-text": "#F1F5F9",
+          "--color-text-muted": "#94A3B8",
+          "--color-primary": "#475569",
+          "--color-secondary": "#94A3B8",
+          "--color-accent": "#475569",
+          "--color-bg": "#0A0F19",
+          "--color-surface": "#131C2D",
+          "--color-border": "rgba(148, 163, 184, 0.25)"
+        }
+      }
+    },
+    {
+      "id": "midnight-oled",
+      "family": "azules",
+      "themeMode": "dark",
+      "filename": "PaletaAzules_MidnightOLED.json",
+      "palette": {
+        "name": "Midnight Sapphire Theme",
+        "category": "Analytics & Big Data",
+        "tagline": "Zafiro Profundo, Azul Cielo y Carbón",
+        "target": "html",
+        "themeMode": "dark",
+        "isDark": true,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#031A26",
+          "gradient": "linear-gradient(135deg, #031A26 0%, #010E14 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#7DD3FC"
+        },
+        "typography": {
+          "headingColor": "#38BDF8",
+          "textColor": "#F0F9FF",
+          "textMuted": "#7DD3FC",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#7DD3FC"
+        },
+        "colors": {
+          "primary": "#0369A1",
+          "secondary": "#38BDF8",
+          "accent": "#0284C7",
+          "background": "#010E14",
+          "surface": "#031A26",
+          "border": "rgba(56, 189, 248, 0.28)",
+          "headerBg": "#031A26",
+          "headerGradient": "linear-gradient(135deg, #031A26 0%, #010E14 100%)"
+        },
+        "chartColors": [
+          "#0369A1",
+          "#38BDF8",
+          "#0284C7",
+          "#7DD3FC",
+          "#075985",
+          "#BAE6FD",
+          "#0C4A6E",
+          "#082F49"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#031A26",
+          "--color-header-gradient": "linear-gradient(135deg, #031A26 0%, #010E14 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#7DD3FC",
+          "--color-heading": "#38BDF8",
+          "--color-text": "#F0F9FF",
+          "--color-text-muted": "#7DD3FC",
+          "--color-primary": "#0369A1",
+          "--color-secondary": "#38BDF8",
+          "--color-accent": "#0284C7",
+          "--color-bg": "#010E14",
+          "--color-surface": "#031A26",
+          "--color-border": "rgba(56, 189, 248, 0.28)"
+        }
+      }
+    },
+    {
+      "id": "comite-negocios-dark",
+      "family": "corporativo",
+      "themeMode": "dark",
+      "filename": "PaletaComite_Negocios_Dark.json",
+      "palette": {
+        "name": "Comité de Negocios Dark",
+        "category": "Comité & Directorio",
+        "tagline": "Pizarra Noche, Azul Pantone y Gris Perla",
+        "target": "html",
+        "themeMode": "dark",
+        "isDark": true,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#262B3A",
+          "gradient": "linear-gradient(135deg, #262B3A 0%, #1C202B 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#C6D2E0"
+        },
+        "typography": {
+          "headingColor": "#C6D2E0",
+          "textColor": "#E8ECF2",
+          "textMuted": "#AEB2B5",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#C6D2E0"
+        },
+        "colors": {
+          "primary": "#6B89BA",
+          "secondary": "#89A0C2",
+          "accent": "#6B89BA",
+          "background": "#1C202B",
+          "surface": "#262B3A",
+          "border": "rgba(198, 210, 224, 0.2)",
+          "headerBg": "#262B3A",
+          "headerGradient": "linear-gradient(135deg, #262B3A 0%, #1C202B 100%)"
+        },
+        "chartColors": [
+          "#6B89BA",
+          "#89A0C2",
+          "#9497A0",
+          "#ABC0DC",
+          "#7C8A9E",
+          "#AEB2B5",
+          "#B8C7DC",
+          "#D5D5D8"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#262B3A",
+          "--color-header-gradient": "linear-gradient(135deg, #262B3A 0%, #1C202B 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#C6D2E0",
+          "--color-heading": "#C6D2E0",
+          "--color-text": "#E8ECF2",
+          "--color-text-muted": "#AEB2B5",
+          "--color-primary": "#6B89BA",
+          "--color-secondary": "#89A0C2",
+          "--color-accent": "#6B89BA",
+          "--color-bg": "#1C202B",
+          "--color-surface": "#262B3A",
+          "--color-border": "rgba(198, 210, 224, 0.2)"
+        }
+      }
+    },
+    {
+      "id": "rico-alimentos-dark",
+      "family": "corporativo",
+      "themeMode": "dark",
+      "filename": "PaletaRico_Alimentos_Dark.json",
+      "palette": {
+        "name": "Rico Alimentos Dark",
+        "category": "Corporación Rico SAC",
+        "tagline": "Azul Marino Rico, Ámbar Trigo y Acero",
+        "target": "html",
+        "themeMode": "dark",
+        "isDark": true,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#273147",
+          "gradient": "linear-gradient(135deg, #273147 0%, #1A2232 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#EAD084"
+        },
+        "typography": {
+          "headingColor": "#EAD084",
+          "textColor": "#F1F3F6",
+          "textMuted": "#A1A5B4",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#EAD084"
+        },
+        "colors": {
+          "primary": "#DCB258",
+          "secondary": "#6286A8",
+          "accent": "#DCB258",
+          "background": "#1A2232",
+          "surface": "#273147",
+          "border": "rgba(161, 165, 180, 0.22)",
+          "headerBg": "#273147",
+          "headerGradient": "linear-gradient(135deg, #273147 0%, #1A2232 100%)"
+        },
+        "chartColors": [
+          "#DCB258",
+          "#6286A8",
+          "#DE9F56",
+          "#819FB9",
+          "#98A0B0",
+          "#E8C87A",
+          "#A1A5B4",
+          "#C4CBD6"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#273147",
+          "--color-header-gradient": "linear-gradient(135deg, #273147 0%, #1A2232 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#EAD084",
+          "--color-heading": "#EAD084",
+          "--color-text": "#F1F3F6",
+          "--color-text-muted": "#A1A5B4",
+          "--color-primary": "#DCB258",
+          "--color-secondary": "#6286A8",
+          "--color-accent": "#DCB258",
+          "--color-bg": "#1A2232",
+          "--color-surface": "#273147",
+          "--color-border": "rgba(161, 165, 180, 0.22)"
+        }
+      }
+    },
+    {
+      "id": "dmendoza-maquila",
+      "family": "corporativo",
+      "themeMode": "light",
+      "filename": "PaletaDMendoza_Maquila.json",
+      "palette": {
+        "name": "DMendoza Maquila Acero & Cian",
+        "category": "Operaciones & Maquila",
+        "tagline": "Azul Acero, Verde Azulado y Bruma Glaciar",
+        "target": "html",
+        "themeMode": "light",
+        "isDark": false,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#244358",
+          "gradient": "linear-gradient(135deg, #244358 0%, #1A3445 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#B8D4E1"
+        },
+        "typography": {
+          "headingColor": "#244358",
+          "textColor": "#334E60",
+          "textMuted": "#6B8594",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#B8D4E1"
+        },
+        "colors": {
+          "primary": "#3D6B88",
+          "secondary": "#4A7C93",
+          "accent": "#3D6B88",
+          "background": "#F3F7FA",
+          "surface": "#FFFFFF",
+          "border": "#DCE6EC",
+          "headerBg": "#244358",
+          "headerGradient": "linear-gradient(135deg, #244358 0%, #1A3445 100%)"
+        },
+        "chartColors": [
+          "#3D6B88",
+          "#4A7C93",
+          "#5C8F9E",
+          "#729FA8",
+          "#88B1BF",
+          "#A2C3D2",
+          "#B8D4E1",
+          "#CEE3ED"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#244358",
+          "--color-header-gradient": "linear-gradient(135deg, #244358 0%, #1A3445 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#B8D4E1",
+          "--color-heading": "#244358",
+          "--color-text": "#334E60",
+          "--color-text-muted": "#6B8594",
+          "--color-primary": "#3D6B88",
+          "--color-secondary": "#4A7C93",
+          "--color-accent": "#3D6B88",
+          "--color-bg": "#F3F7FA",
+          "--color-surface": "#FFFFFF",
+          "--color-border": "#DCE6EC"
+        }
+      }
+    },
+    {
+      "id": "dmendoza-rendimientos",
+      "family": "corporativo",
+      "themeMode": "light",
+      "filename": "PaletaDMendoza_Rendimientos.json",
+      "palette": {
+        "name": "DMendoza Rendimientos & Eficiencia",
+        "category": "Rendimientos & KPIs",
+        "tagline": "Azul Pizarra, Cian Suave y Menta Glaciar",
+        "target": "html",
+        "themeMode": "light",
+        "isDark": false,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#273240",
+          "gradient": "linear-gradient(135deg, #273240 0%, #1B2430 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#A8CCC4"
+        },
+        "typography": {
+          "headingColor": "#273240",
+          "textColor": "#354050",
+          "textMuted": "#6A7788",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#A8CCC4"
+        },
+        "colors": {
+          "primary": "#4CA3C7",
+          "secondary": "#5B748C",
+          "accent": "#4CA3C7",
+          "background": "#F4F7F8",
+          "surface": "#FFFFFF",
+          "border": "#DFE7EB",
+          "headerBg": "#273240",
+          "headerGradient": "linear-gradient(135deg, #273240 0%, #1B2430 100%)"
+        },
+        "chartColors": [
+          "#4CA3C7",
+          "#5B748C",
+          "#4893B3",
+          "#6F9EB4",
+          "#7E96A6",
+          "#8CB9B0",
+          "#A8CCC4",
+          "#C6DED7"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#273240",
+          "--color-header-gradient": "linear-gradient(135deg, #273240 0%, #1B2430 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#A8CCC4",
+          "--color-heading": "#273240",
+          "--color-text": "#354050",
+          "--color-text-muted": "#6A7788",
+          "--color-primary": "#4CA3C7",
+          "--color-secondary": "#5B748C",
+          "--color-accent": "#4CA3C7",
+          "--color-bg": "#F4F7F8",
+          "--color-surface": "#FFFFFF",
+          "--color-border": "#DFE7EB"
+        }
+      }
+    },
+    {
+      "id": "dmendoza-verde-corporativo",
+      "family": "corporativo",
+      "themeMode": "light",
+      "filename": "PaletaDMendoza_VerdeCorporativo.json",
+      "palette": {
+        "name": "DMendoza Verde Corporativo",
+        "category": "Sostenibilidad & Campo",
+        "tagline": "Verde Azulado, Teal Suave y Esmeralda Templado",
+        "target": "html",
+        "themeMode": "light",
+        "isDark": false,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#173B3D",
+          "gradient": "linear-gradient(135deg, #173B3D 0%, #112B2C 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#ABCDC6"
+        },
+        "typography": {
+          "headingColor": "#173B3D",
+          "textColor": "#2B484A",
+          "textMuted": "#607C7D",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#ABCDC6"
+        },
+        "colors": {
+          "primary": "#2A7C85",
+          "secondary": "#3A8574",
+          "accent": "#2A7C85",
+          "background": "#F3F8F7",
+          "surface": "#FFFFFF",
+          "border": "#DCEAE7",
+          "headerBg": "#173B3D",
+          "headerGradient": "linear-gradient(135deg, #173B3D 0%, #112B2C 100%)"
+        },
+        "chartColors": [
+          "#2A7C85",
+          "#3A8574",
+          "#48788E",
+          "#509686",
+          "#649CA4",
+          "#78ABA0",
+          "#90BEB7",
+          "#ABCDC6"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#173B3D",
+          "--color-header-gradient": "linear-gradient(135deg, #173B3D 0%, #112B2C 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#ABCDC6",
+          "--color-heading": "#173B3D",
+          "--color-text": "#2B484A",
+          "--color-text-muted": "#607C7D",
+          "--color-primary": "#2A7C85",
+          "--color-secondary": "#3A8574",
+          "--color-accent": "#2A7C85",
+          "--color-bg": "#F3F8F7",
+          "--color-surface": "#FFFFFF",
+          "--color-border": "#DCEAE7"
+        }
+      }
+    },
+    {
+      "id": "dmendoza-verdes-profundos",
+      "family": "corporativo",
+      "themeMode": "light",
+      "filename": "PaletaDMendoza_VerdesProfundos.json",
+      "palette": {
+        "name": "DMendoza Verdes Profundos",
+        "category": "Agroindustria & Calidad",
+        "tagline": "Verde Abeto, Jade Suave y Salvia Grisácea",
+        "target": "html",
+        "themeMode": "light",
+        "isDark": false,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#183333",
+          "gradient": "linear-gradient(135deg, #183333 0%, #102424 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#B8DDD7"
+        },
+        "typography": {
+          "headingColor": "#183333",
+          "textColor": "#273F3F",
+          "textMuted": "#5F7878",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#B8DDD7"
+        },
+        "colors": {
+          "primary": "#3A8280",
+          "secondary": "#457774",
+          "accent": "#3A8280",
+          "background": "#F4F8F7",
+          "surface": "#FFFFFF",
+          "border": "#DEEBE8",
+          "headerBg": "#183333",
+          "headerGradient": "linear-gradient(135deg, #183333 0%, #102424 100%)"
+        },
+        "chartColors": [
+          "#3A8280",
+          "#457774",
+          "#4D938B",
+          "#5C7F8C",
+          "#6E9C97",
+          "#7FAFAA",
+          "#98C6BF",
+          "#B8DDD7"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#183333",
+          "--color-header-gradient": "linear-gradient(135deg, #183333 0%, #102424 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#B8DDD7",
+          "--color-heading": "#183333",
+          "--color-text": "#273F3F",
+          "--color-text-muted": "#5F7878",
+          "--color-primary": "#3A8280",
+          "--color-secondary": "#457774",
+          "--color-accent": "#3A8280",
+          "--color-bg": "#F4F8F7",
+          "--color-surface": "#FFFFFF",
+          "--color-border": "#DEEBE8"
+        }
+      }
+    },
+    {
+      "id": "dmendoza-azules",
+      "family": "azules",
+      "themeMode": "light",
+      "filename": "PaletaDMendoza_Azules.json",
+      "palette": {
+        "name": "DMendoza Azules de Gestión",
+        "category": "Gestión Institucional",
+        "tagline": "Zafiro Corporativo, Azul Acero y Celeste Pizarra",
+        "target": "html",
+        "themeMode": "light",
+        "isDark": false,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#13273D",
+          "gradient": "linear-gradient(135deg, #13273D 0%, #0C1A2B 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#ADC7DC"
+        },
+        "typography": {
+          "headingColor": "#13273D",
+          "textColor": "#233B53",
+          "textMuted": "#5C7591",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#ADC7DC"
+        },
+        "colors": {
+          "primary": "#2B6999",
+          "secondary": "#3E5C7D",
+          "accent": "#2B6999",
+          "background": "#F3F7FB",
+          "surface": "#FFFFFF",
+          "border": "#DCE6F0",
+          "headerBg": "#13273D",
+          "headerGradient": "linear-gradient(135deg, #13273D 0%, #0C1A2B 100%)"
+        },
+        "chartColors": [
+          "#2B6999",
+          "#3E5C7D",
+          "#487CA8",
+          "#597593",
+          "#6292BC",
+          "#7D9BB7",
+          "#8FAFCB",
+          "#ADC7DC"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#13273D",
+          "--color-header-gradient": "linear-gradient(135deg, #13273D 0%, #0C1A2B 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#ADC7DC",
+          "--color-heading": "#13273D",
+          "--color-text": "#233B53",
+          "--color-text-muted": "#5C7591",
+          "--color-primary": "#2B6999",
+          "--color-secondary": "#3E5C7D",
+          "--color-accent": "#2B6999",
+          "--color-bg": "#F3F7FB",
+          "--color-surface": "#FFFFFF",
+          "--color-border": "#DCE6F0"
+        }
+      }
+    },
+    {
+      "id": "dmendoza-vino-reserva",
+      "family": "corporativo",
+      "themeMode": "light",
+      "filename": "PaletaDMendoza_VinoReserva.json",
+      "palette": {
+        "name": "DMendoza Vino & Ciruela Noble",
+        "category": "Auditoría & Finanzas",
+        "tagline": "Borgoña Terciopelo, Ciruela Mate y Rosa Cenizo",
+        "target": "html",
+        "themeMode": "light",
+        "isDark": false,
+        "headerBanner": {
+          "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          "background": "#3F1823",
+          "gradient": "linear-gradient(135deg, #3F1823 0%, #2A0E16 100%)",
+          "textColor": "#FFFFFF",
+          "subtextColor": "#DFC2CB"
+        },
+        "typography": {
+          "headingColor": "#3F1823",
+          "textColor": "#4D2833",
+          "textMuted": "#7E5B66",
+          "headerText": "#FFFFFF",
+          "headerSubtext": "#DFC2CB"
+        },
+        "colors": {
+          "primary": "#8E3B4F",
+          "secondary": "#784755",
+          "accent": "#8E3B4F",
+          "background": "#FAF5F6",
+          "surface": "#FFFFFF",
+          "border": "#EFE1E4",
+          "headerBg": "#3F1823",
+          "headerGradient": "linear-gradient(135deg, #3F1823 0%, #2A0E16 100%)"
+        },
+        "chartColors": [
+          "#8E3B4F",
+          "#784755",
+          "#A65469",
+          "#8E606D",
+          "#BA7184",
+          "#A27683",
+          "#CFA2AF",
+          "#DFC2CB"
+        ],
+        "cssVariables": {
+          "--color-header-bg": "#3F1823",
+          "--color-header-gradient": "linear-gradient(135deg, #3F1823 0%, #2A0E16 100%)",
+          "--color-header-text": "#FFFFFF",
+          "--color-header-subtext": "#DFC2CB",
+          "--color-heading": "#3F1823",
+          "--color-text": "#4D2833",
+          "--color-text-muted": "#7E5B66",
+          "--color-primary": "#8E3B4F",
+          "--color-secondary": "#784755",
+          "--color-accent": "#8E3B4F",
+          "--color-bg": "#FAF5F6",
+          "--color-surface": "#FFFFFF",
+          "--color-border": "#EFE1E4"
+        }
+      }
+    }
+  ]
 }

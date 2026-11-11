@@ -1,42 +1,57 @@
-﻿{
-    "name":  "Wall Street Classic Navy",
-    "category":  "Banca Corporativa",
-    "tagline":  "Azul Zafiro, Cobalto y Platino",
-    "target":  "html",
-    "themeMode":  "light",
-    "isDark":  false,
-    "typography":  {
-                       "headingColor":  "#1E3A8A",
-                       "textColor":  "#1E3A8A",
-                       "textMuted":  "#475569"
-                   },
-    "colors":  {
-                   "primary":  "#1D4ED8",
-                   "secondary":  "#2563EB",
-                   "accent":  "#1D4ED8",
-                   "background":  "#F8FAFC",
-                   "surface":  "#FFFFFF",
-                   "border":  "#E2E8F0"
-               },
-    "chartColors":  [
-                        "#1D4ED8",
-                        "#2563EB",
-                        "#3B82F6",
-                        "#1E3A8A",
-                        "#60A5FA",
-                        "#93C5FD",
-                        "#0F172A",
-                        "#475569"
-                    ],
-    "cssVariables":  {
-                         "--color-heading":  "#1E3A8A",
-                         "--color-text":  "#1E3A8A",
-                         "--color-text-muted":  "#475569",
-                         "--color-primary":  "#1D4ED8",
-                         "--color-secondary":  "#2563EB",
-                         "--color-accent":  "#1D4ED8",
-                         "--color-bg":  "#F8FAFC",
-                         "--color-surface":  "#FFFFFF",
-                         "--color-border":  "#E2E8F0"
-                     }
+{
+  "name": "Wall Street Classic Navy",
+  "category": "Banca Corporativa",
+  "tagline": "Azul Zafiro, Cobalto y Platino",
+  "target": "html",
+  "themeMode": "light",
+  "isDark": false,
+  "headerBanner": {
+    "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+    "background": "#0F172A",
+    "gradient": "linear-gradient(135deg, #0F172A 0%, #1E3A8A 100%)",
+    "textColor": "#FFFFFF",
+    "subtextColor": "#93C5FD"
+  },
+  "typography": {
+    "headingColor": "#1E3A8A",
+    "textColor": "#1E3A8A",
+    "textMuted": "#475569",
+    "headerText": "#FFFFFF",
+    "headerSubtext": "#93C5FD"
+  },
+  "colors": {
+    "primary": "#1D4ED8",
+    "secondary": "#2563EB",
+    "accent": "#1D4ED8",
+    "background": "#F8FAFC",
+    "surface": "#FFFFFF",
+    "border": "#E2E8F0",
+    "headerBg": "#0F172A",
+    "headerGradient": "linear-gradient(135deg, #0F172A 0%, #1E3A8A 100%)"
+  },
+  "chartColors": [
+    "#1D4ED8",
+    "#2563EB",
+    "#3B82F6",
+    "#1E3A8A",
+    "#60A5FA",
+    "#93C5FD",
+    "#0F172A",
+    "#475569"
+  ],
+  "cssVariables": {
+    "--color-header-bg": "#0F172A",
+    "--color-header-gradient": "linear-gradient(135deg, #0F172A 0%, #1E3A8A 100%)",
+    "--color-header-text": "#FFFFFF",
+    "--color-header-subtext": "#93C5FD",
+    "--color-heading": "#1E3A8A",
+    "--color-text": "#1E3A8A",
+    "--color-text-muted": "#475569",
+    "--color-primary": "#1D4ED8",
+    "--color-secondary": "#2563EB",
+    "--color-accent": "#1D4ED8",
+    "--color-bg": "#F8FAFC",
+    "--color-surface": "#FFFFFF",
+    "--color-border": "#E2E8F0"
+  }
 }

@@ -1,0 +1,57 @@
+{
+  "name": "DMendoza Verdes Profundos",
+  "category": "Agroindustria & Calidad",
+  "tagline": "Verde Abeto, Jade Suave y Salvia Grisácea",
+  "target": "html",
+  "themeMode": "light",
+  "isDark": false,
+  "headerBanner": {
+    "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+    "background": "#183333",
+    "gradient": "linear-gradient(135deg, #183333 0%, #102424 100%)",
+    "textColor": "#FFFFFF",
+    "subtextColor": "#B8DDD7"
+  },
+  "typography": {
+    "headingColor": "#183333",
+    "textColor": "#273F3F",
+    "textMuted": "#5F7878",
+    "headerText": "#FFFFFF",
+    "headerSubtext": "#B8DDD7"
+  },
+  "colors": {
+    "primary": "#3A8280",
+    "secondary": "#457774",
+    "accent": "#3A8280",
+    "background": "#F4F8F7",
+    "surface": "#FFFFFF",
+    "border": "#DEEBE8",
+    "headerBg": "#183333",
+    "headerGradient": "linear-gradient(135deg, #183333 0%, #102424 100%)"
+  },
+  "chartColors": [
+    "#3A8280",
+    "#457774",
+    "#4D938B",
+    "#5C7F8C",
+    "#6E9C97",
+    "#7FAFAA",
+    "#98C6BF",
+    "#B8DDD7"
+  ],
+  "cssVariables": {
+    "--color-header-bg": "#183333",
+    "--color-header-gradient": "linear-gradient(135deg, #183333 0%, #102424 100%)",
+    "--color-header-text": "#FFFFFF",
+    "--color-header-subtext": "#B8DDD7",
+    "--color-heading": "#183333",
+    "--color-text": "#273F3F",
+    "--color-text-muted": "#5F7878",
+    "--color-primary": "#3A8280",
+    "--color-secondary": "#457774",
+    "--color-accent": "#3A8280",
+    "--color-bg": "#F4F8F7",
+    "--color-surface": "#FFFFFF",
+    "--color-border": "#DEEBE8"
+  }
+}

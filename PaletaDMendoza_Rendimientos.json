@@ -1,0 +1,57 @@
+{
+  "name": "DMendoza Rendimientos & Eficiencia",
+  "category": "Rendimientos & KPIs",
+  "tagline": "Azul Pizarra, Cian Suave y Menta Glaciar",
+  "target": "html",
+  "themeMode": "light",
+  "isDark": false,
+  "headerBanner": {
+    "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+    "background": "#273240",
+    "gradient": "linear-gradient(135deg, #273240 0%, #1B2430 100%)",
+    "textColor": "#FFFFFF",
+    "subtextColor": "#A8CCC4"
+  },
+  "typography": {
+    "headingColor": "#273240",
+    "textColor": "#354050",
+    "textMuted": "#6A7788",
+    "headerText": "#FFFFFF",
+    "headerSubtext": "#A8CCC4"
+  },
+  "colors": {
+    "primary": "#4CA3C7",
+    "secondary": "#5B748C",
+    "accent": "#4CA3C7",
+    "background": "#F4F7F8",
+    "surface": "#FFFFFF",
+    "border": "#DFE7EB",
+    "headerBg": "#273240",
+    "headerGradient": "linear-gradient(135deg, #273240 0%, #1B2430 100%)"
+  },
+  "chartColors": [
+    "#4CA3C7",
+    "#5B748C",
+    "#4893B3",
+    "#6F9EB4",
+    "#7E96A6",
+    "#8CB9B0",
+    "#A8CCC4",
+    "#C6DED7"
+  ],
+  "cssVariables": {
+    "--color-header-bg": "#273240",
+    "--color-header-gradient": "linear-gradient(135deg, #273240 0%, #1B2430 100%)",
+    "--color-header-text": "#FFFFFF",
+    "--color-header-subtext": "#A8CCC4",
+    "--color-heading": "#273240",
+    "--color-text": "#354050",
+    "--color-text-muted": "#6A7788",
+    "--color-primary": "#4CA3C7",
+    "--color-secondary": "#5B748C",
+    "--color-accent": "#4CA3C7",
+    "--color-bg": "#F4F7F8",
+    "--color-surface": "#FFFFFF",
+    "--color-border": "#DFE7EB"
+  }
+}

@@ -86,8 +86,8 @@
               HTML & Web Ready
             </span>
           </div>
-          <p class="text-xs text-slate-400">15 Paletas completas • <strong class="text-amber-300 font-semibold">8 Fondos
-              Claros</strong> + <strong class="text-sky-300 font-semibold">7 Fondos Oscuros</strong></p>
+          <p class="text-xs text-slate-400">27 Paletas completas • <strong class="text-amber-300 font-semibold">18
+              Fondos Claros</strong> + <strong class="text-sky-300 font-semibold">9 Fondos Oscuros</strong></p>
         </div>
       </div>
 
@@ -96,7 +96,7 @@
         <button onclick="downloadAllPalettesZip()"
           class="flex items-center gap-2 px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-slate-200 transition">
           <i class="ph-bold ph-download-simple"></i>
-          <span>Descargar Todas (15 JSON)</span>
+          <span>Descargar Todas (27 JSON)</span>
         </button>
         <button onclick="scrollToExplorer()"
           class="flex items-center gap-2 px-3.5 py-2 rounded-lg bg-gradient-to-r from-amber-500 to-yellow-400 hover:from-amber-400 hover:to-yellow-300 text-slate-950 text-xs font-bold transition shadow-md shadow-amber-500/20">
@@ -127,15 +127,19 @@
           class="flex flex-wrap items-center gap-1.5 p-1 rounded-xl bg-slate-900 border border-slate-800 text-xs font-medium">
           <button onclick="filterCategory('all')" id="filter-btn-all"
             class="px-3 py-1.5 rounded-lg bg-amber-400 text-slate-950 font-bold transition">
-            Todas (15)
+            Todas (27)
+          </button>
+          <button onclick="filterCategory('corporativo')" id="filter-btn-corporativo"
+            class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition">
+            🏢 DMendoza Temas (12)
           </button>
           <button onclick="filterCategory('claras')" id="filter-btn-claras"
             class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition">
-            ☀️ Fondos Claros (8)
+            ☀️ Fondos Claros (18)
           </button>
           <button onclick="filterCategory('oscuras')" id="filter-btn-oscuras"
             class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition">
-            🌙 Fondos Oscuros (7)
+            🌙 Fondos Oscuros (9)
           </button>
           <button onclick="filterCategory('finanzas')" id="filter-btn-finanzas"
             class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition">
@@ -144,8 +148,6 @@
           <button onclick="filterCategory('azules')" id="filter-btn-azules"
             class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition">
             🔷 Azules (8)
-          </button>
-          🔷 Azules (7)
           </button>
         </div>
       </div>
@@ -362,11 +364,11 @@
 
         </div>
 
-        <!-- 2. Gráficos: Líneas (Trend) & Dona (Portfolio) -->
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-6">
+        <!-- 2. Gráficos: Líneas (Trend) & Barras Comparativas (Contraste de Paleta) -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
 
           <!-- Gráfico de Tendencia -->
-          <div class="lg:col-span-2 p-5 rounded-xl border shadow-sm transition" id="chart-panel-1"
+          <div class="p-5 rounded-xl border shadow-sm transition" id="chart-panel-1"
             style="background-color: #FFFFFF; border-color: #E2E8F0;">
             <div class="flex items-center justify-between mb-4">
               <div>
@@ -376,9 +378,9 @@
               </div>
               <div class="flex items-center gap-2 text-xs font-medium">
                 <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full" id="legend-dot-1"
-                    style="background-color: #F4D03F;"></span> Ingresos</span>
+                    style="background-color: #BAA063;"></span> Ingresos</span>
                 <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full" id="legend-dot-2"
-                    style="background-color: #BAA063;"></span> Costos</span>
+                    style="background-color: #4A525D;"></span> Costos</span>
               </div>
             </div>
             <div class="h-64 relative">
@@ -386,21 +388,24 @@
             </div>
           </div>
 
-          <!-- Gráfico de Dona -->
+          <!-- Gráfico de Barras (Contraste de los 8 Colores de Datos) -->
           <div class="p-5 rounded-xl border shadow-sm flex flex-col justify-between transition" id="chart-panel-2"
             style="background-color: #FFFFFF; border-color: #E2E8F0;">
             <div>
               <div class="flex items-center justify-between mb-2">
-                <h5 class="text-sm font-bold tracking-tight" id="chart-title-2">Distribución de Activos / Clases</h5>
-                <i class="ph-bold ph-chart-pie text-base opacity-60"></i>
+                <h5 class="text-sm font-bold tracking-tight" id="chart-title-2">Contraste en Gráfico de Barras (8 Series
+                  de la Paleta)</h5>
+                <i class="ph-bold ph-chart-bar text-base opacity-60"></i>
               </div>
-              <p class="text-xs opacity-70 mb-3">Asignación porcentual del capital</p>
+              <p class="text-xs opacity-70 mb-3">Comparativa de rendimiento por unidad usando los 8 colores de
+                <code>chartColors</code>
+              </p>
             </div>
             <div class="h-52 relative flex items-center justify-center">
               <canvas id="portfolioChart"></canvas>
             </div>
-            <div class="grid grid-cols-2 gap-2 mt-3 pt-3 border-t text-[11px]" id="portfolio-legend-grid">
-              <!-- Leyenda dinámica -->
+            <div class="grid grid-cols-4 gap-2 mt-3 pt-3 border-t text-[11px]" id="portfolio-legend-grid">
+              <!-- Leyenda dinámica con los 8 colores -->
             </div>
           </div>
 
@@ -414,9 +419,23 @@
             <div>
               <h5 class="text-sm font-bold tracking-tight" id="matrix-title">Matriz de Rendimiento Trimestral por Centro
                 de Negocio</h5>
-              <p class="text-xs opacity-75">Resumen de margen neto, volatilidad y aportación al EBIT</p>
+              <p class="text-xs opacity-75">Resumen jerárquico sin iconografía decorativa • Controles de nivel activos
+                solo cuando existen subniveles</p>
             </div>
-            <div class="flex items-center gap-2">
+            <div class="flex items-center flex-wrap gap-2">
+              <!-- Controles de jerarquía: visibles SI Y SOLO SI la matriz tiene más de 1 nivel en las filas -->
+              <div id="matrix-hierarchy-controls" class="hidden items-center gap-1.5">
+                <button type="button" onclick="expandAllMatrixRows()" id="btn-matrix-expand-all"
+                  class="text-[11px] font-sans font-semibold px-2.5 py-1 rounded border transition hover:opacity-80"
+                  title="Expandir todos los niveles">
+                  ▾ Expandir todo
+                </button>
+                <button type="button" onclick="collapseAllMatrixRows()" id="btn-matrix-collapse-all"
+                  class="text-[11px] font-sans font-semibold px-2.5 py-1 rounded border transition hover:opacity-80"
+                  title="Contraer al nivel principal">
+                  ▸ Contraer todo
+                </button>
+              </div>
               <span class="text-[11px] font-mono px-2 py-0.5 rounded border" id="matrix-accent-badge"
                 style="background-color: rgba(244, 208, 63, 0.15); border-color: rgba(244, 208, 63, 0.4); color: #8D7400;">
                 Acento: <span id="table-accent-code">#F4D03F</span>
@@ -510,7 +529,9 @@
   <script>
     const PALETTES = [
       // ==========================================
-      // --- 7 PALETAS CON FONDO CLARO (LIGHT) ---
+      // --- 8 PALETAS CON FONDO CLARO (LIGHT) ---
+      // REGLA GENERAL CABECERA: Siempre fondo oscuro de la paleta (headerBg / headerGradient)
+      // y textos en blanco (#FFFFFF) o tono claro armónico de la paleta (headerSubtext).
       // ==========================================
       {
         id: "finanza-industrial",
@@ -519,18 +540,21 @@
         filename: "PaletaFinanza_Industrial.json",
         name: "Pantone Industrial Palette",
         category: "Finanzas Clásica",
-        tagline: "Oro Industrial, Carbón y Grises Técnicos",
-        description: "Paleta oficial de PaletaFinanzas.json. Fondo claro equilibrado con tarjetas blancas y cabecera en carbón oscuro.",
+        tagline: "Bronce Mate, Piedra Taupe y Pizarra Suave",
+        description: "Paleta oficial de PaletaFinanzas.json. Tonos medios suaves y armónicos (bronce mate, pizarra templado, taupe y greige) sin contrastes bruscos.",
         isOriginal: true,
-        headingColor: "#2E2A2F",
-        textColor: "#2E2A2F",
-        textMuted: "#605C5E",
-        dataColors: ["#F4D03F", "#BAA063", "#2E2A2F", "#605C5E", "#878994", "#CDCAC0", "#252C37", "#F8CC5A"],
+        headingColor: "#38353B",
+        textColor: "#4A474C",
+        textMuted: "#787479",
+        dataColors: ["#BAA063", "#7A828E", "#948E88", "#A89F91", "#878994", "#C4B282", "#B5B2AA", "#6B727D"],
         background: "#F2F4F8",
         cardBg: "#FFFFFF",
         cardBorder: "#E2E8F0",
-        headerGradient: "linear-gradient(135deg, #2E2A2F 0%, #252C37 100%)",
-        tableAccent: "#F4D03F",
+        headerBg: "#38353B",
+        headerGradient: "linear-gradient(135deg, #38353B 0%, #434B57 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#E2D5B5",
+        tableAccent: "#BAA063",
         isDark: false
       },
       {
@@ -550,7 +574,10 @@
         background: "#E9EFF6",
         cardBg: "#FFFFFF",
         cardBorder: "#D2E0EE",
+        headerBg: "#0F2238",
         headerGradient: "linear-gradient(135deg, #0F2238 0%, #1D4A74 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#B9D2E8",
         tableAccent: "#1D4A74",
         isDark: false
       },
@@ -571,7 +598,10 @@
         background: "#F0FDF4",
         cardBg: "#FFFFFF",
         cardBorder: "#DCFCE7",
+        headerBg: "#064E3B",
         headerGradient: "linear-gradient(135deg, #064E3B 0%, #047857 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#6EE7B7",
         tableAccent: "#10B981",
         isDark: false
       },
@@ -592,7 +622,10 @@
         background: "#F8FAFC",
         cardBg: "#FFFFFF",
         cardBorder: "#E2E8F0",
-        headerGradient: "linear-gradient(135deg, #1E3A8A 0%, #0F172A 100%)",
+        headerBg: "#0F172A",
+        headerGradient: "linear-gradient(135deg, #0F172A 0%, #1E3A8A 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#93C5FD",
         tableAccent: "#1D4ED8",
         isDark: false
       },
@@ -613,7 +646,10 @@
         background: "#FFFBEB",
         cardBg: "#FFFFFF",
         cardBorder: "#FEF3C7",
-        headerGradient: "linear-gradient(135deg, #78350F 0%, #451A03 100%)",
+        headerBg: "#451A03",
+        headerGradient: "linear-gradient(135deg, #451A03 0%, #78350F 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#FDE68A",
         tableAccent: "#D97706",
         isDark: false
       },
@@ -634,7 +670,10 @@
         background: "#F4F8FC",
         cardBg: "#FFFFFF",
         cardBorder: "#E2E8F0",
+        headerBg: "#0F2744",
         headerGradient: "linear-gradient(135deg, #0F2744 0%, #1A365D 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#BEE3F8",
         tableAccent: "#2B6CB0",
         isDark: false
       },
@@ -655,7 +694,10 @@
         background: "#F0FDFA",
         cardBg: "#FFFFFF",
         cardBorder: "#CCFBF1",
+        headerBg: "#082F3B",
         headerGradient: "linear-gradient(135deg, #082F3B 0%, #164E63 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#67E8F9",
         tableAccent: "#0E7490",
         isDark: false
       },
@@ -676,8 +718,107 @@
         background: "#FFFFFF",
         cardBg: "#F8FAFC",
         cardBorder: "#E2E8F0",
-        headerGradient: "linear-gradient(135deg, #1E293B 0%, #334155 100%)",
+        headerBg: "#0F172A",
+        headerGradient: "linear-gradient(135deg, #0F172A 0%, #1E293B 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#CBD5E1",
         tableAccent: "#475569",
+        isDark: false
+      },
+      {
+        id: "comite-negocios",
+        family: "corporativo",
+        themeMode: "light",
+        filename: "PaletaComite_Negocios.json",
+        name: "Comité de Negocios (Pantone Blue & Grey)",
+        category: "Comité & Directorio",
+        tagline: "Azul Pantone Suave, Gris Perla y Pizarra",
+        description: "Inspirada en ComiteNegocios.json. Armoniza el azul Pantone (#5A77A8) y bruma (#C6D2E0) con grises arquitectónicos de gama media sin saltos bruscos.",
+        isOriginal: true,
+        headingColor: "#353A4C",
+        textColor: "#3C3F4A",
+        textMuted: "#656466",
+        dataColors: ["#5A77A8", "#748CAB", "#8C95A2", "#91A6C4", "#7E7D7E", "#A3B4CC", "#AEB2B5", "#C6D2E0"],
+        background: "#F4F6F9",
+        cardBg: "#FFFFFF",
+        cardBorder: "#E2E8F0",
+        headerBg: "#353A4C",
+        headerGradient: "linear-gradient(135deg, #353A4C 0%, #3C3F4A 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#C6D2E0",
+        tableAccent: "#5A77A8",
+        isDark: false
+      },
+      {
+        id: "rico-alimentos",
+        family: "corporativo",
+        themeMode: "light",
+        filename: "PaletaRico_Alimentos.json",
+        name: "Rico Alimentos Corporativo",
+        category: "Corporación Rico SAC",
+        tagline: "Azul Acero, Ámbar Trigo Suave y Pizarra",
+        description: "Inspirada en Tema_RicoAlimentos_DMendoza.json. Suaviza el dorado/ámbar y el azul marino en tonos medios templados que armonizan entre sí.",
+        isOriginal: true,
+        headingColor: "#273147",
+        textColor: "#313544",
+        textMuted: "#687082",
+        dataColors: ["#527394", "#D4A84F", "#6B86A2", "#D99B52", "#868E9E", "#E0BE72", "#A1A5B4", "#B8C2CE"],
+        background: "#F6F7F9",
+        cardBg: "#FFFFFF",
+        cardBorder: "#E2E6EC",
+        headerBg: "#273147",
+        headerGradient: "linear-gradient(135deg, #273147 0%, #313544 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#EAD084",
+        tableAccent: "#527394",
+        isDark: false
+      },
+      {
+        id: "rico-trigo-pizarra",
+        family: "corporativo",
+        themeMode: "light",
+        filename: "PaletaRico_TrigoPizarra.json",
+        name: "Rico Agroindustrial (Trigo & Pizarra)",
+        category: "Corporación Rico SAC",
+        tagline: "Ocre Trigo Mate, Azul Pizarra y Piedra",
+        description: "Variante cálida derivada de Rico Alimentos. Combina tonos trigo mate (#C89D54) con azul acero suave (#647C96) y grises pizarra armónicos.",
+        isOriginal: false,
+        headingColor: "#2B3548",
+        textColor: "#343B4C",
+        textMuted: "#6E7687",
+        dataColors: ["#C89D54", "#647C96", "#D6B26D", "#7E889B", "#8F8578", "#9BA3B2", "#E0C68C", "#B5BCC8"],
+        background: "#F8F7F4",
+        cardBg: "#FFFFFF",
+        cardBorder: "#E6E4DD",
+        headerBg: "#2B3548",
+        headerGradient: "linear-gradient(135deg, #2B3548 0%, #37435A 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#E8D192",
+        tableAccent: "#647C96",
+        isDark: false
+      },
+      {
+        id: "comite-directorio-arena",
+        family: "corporativo",
+        themeMode: "light",
+        filename: "PaletaComite_Directorio.json",
+        name: "Comité Ejecutivo (Azul & Arena)",
+        category: "Comité & Directorio",
+        tagline: "Azul Pantone, Arena Mate y Gris Cálido",
+        description: "Fusión armónica entre Comité de Negocios y tonos arena ejecutivos. Ideal para reportes gerenciales con contraste suave y elegante.",
+        isOriginal: false,
+        headingColor: "#353A4C",
+        textColor: "#3C3F4A",
+        textMuted: "#656466",
+        dataColors: ["#5A77A8", "#B8A27A", "#778CA8", "#8D8B88", "#95ABC4", "#C9B896", "#AEB2B5", "#C6D2E0"],
+        background: "#F5F6F8",
+        cardBg: "#FFFFFF",
+        cardBorder: "#E2E6EE",
+        headerBg: "#353A4C",
+        headerGradient: "linear-gradient(135deg, #353A4C 0%, #464E63 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#D2DCE8",
+        tableAccent: "#5A77A8",
         isDark: false
       },
 
@@ -701,7 +842,10 @@
         background: "#0B0F19",
         cardBg: "#141C2E",
         cardBorder: "rgba(148, 163, 184, 0.22)",
+        headerBg: "#141C2E",
         headerGradient: "linear-gradient(135deg, #141C2E 0%, #0B0F19 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#FBBF24",
         tableAccent: "#FBBF24",
         isDark: true
       },
@@ -722,7 +866,10 @@
         background: "#120D29",
         cardBg: "#1D163F",
         cardBorder: "rgba(139, 92, 246, 0.25)",
+        headerBg: "#1D163F",
         headerGradient: "linear-gradient(135deg, #1D163F 0%, #120D29 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#C7D2FE",
         tableAccent: "#8B5CF6",
         isDark: true
       },
@@ -743,7 +890,10 @@
         background: "#1E020A",
         cardBg: "#2E0511",
         cardBorder: "rgba(225, 29, 72, 0.25)",
+        headerBg: "#2E0511",
         headerGradient: "linear-gradient(135deg, #2E0511 0%, #1E020A 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#FECDD3",
         tableAccent: "#E11D48",
         isDark: true
       },
@@ -764,7 +914,10 @@
         background: "#030E1F",
         cardBg: "#081A36",
         cardBorder: "rgba(30, 111, 217, 0.28)",
+        headerBg: "#081A36",
         headerGradient: "linear-gradient(135deg, #081A36 0%, #030E1F 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#B3D6FF",
         tableAccent: "#1E6FD9",
         isDark: true
       },
@@ -785,7 +938,10 @@
         background: "#040F24",
         cardBg: "#091A3D",
         cardBorder: "rgba(37, 99, 235, 0.3)",
+        headerBg: "#091A3D",
         headerGradient: "linear-gradient(135deg, #091A3D 0%, #040F24 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#93C5FD",
         tableAccent: "#2563EB",
         isDark: true
       },
@@ -806,7 +962,10 @@
         background: "#0A0F19",
         cardBg: "#131C2D",
         cardBorder: "rgba(148, 163, 184, 0.25)",
+        headerBg: "#131C2D",
         headerGradient: "linear-gradient(135deg, #131C2D 0%, #0A0F19 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#CBD5E1",
         tableAccent: "#475569",
         isDark: true
       },
@@ -827,9 +986,258 @@
         background: "#010E14",
         cardBg: "#031A26",
         cardBorder: "rgba(56, 189, 248, 0.28)",
+        headerBg: "#031A26",
         headerGradient: "linear-gradient(135deg, #031A26 0%, #010E14 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#7DD3FC",
         tableAccent: "#0284C7",
         isDark: true
+      },
+      {
+        id: "comite-negocios-dark",
+        family: "corporativo",
+        themeMode: "dark",
+        filename: "PaletaComite_Negocios_Dark.json",
+        name: "Comité de Negocios Dark",
+        category: "Comité & Directorio",
+        tagline: "Pizarra Noche, Azul Pantone y Gris Perla",
+        description: "Versión nocturna de ComiteNegocios.json. Superficie en pizarra carbón (#262B3A) con barras en tonos suaves de azul bruma y plata.",
+        isOriginal: false,
+        headingColor: "#C6D2E0",
+        textColor: "#E8ECF2",
+        textMuted: "#AEB2B5",
+        dataColors: ["#6B89BA", "#89A0C2", "#9497A0", "#ABC0DC", "#7C8A9E", "#AEB2B5", "#B8C7DC", "#D5D5D8"],
+        background: "#1C202B",
+        cardBg: "#262B3A",
+        cardBorder: "rgba(198, 210, 224, 0.2)",
+        headerBg: "#262B3A",
+        headerGradient: "linear-gradient(135deg, #262B3A 0%, #1C202B 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#C6D2E0",
+        tableAccent: "#6B89BA",
+        isDark: true
+      },
+      {
+        id: "rico-alimentos-dark",
+        family: "corporativo",
+        themeMode: "dark",
+        filename: "PaletaRico_Alimentos_Dark.json",
+        name: "Rico Alimentos Dark",
+        category: "Corporación Rico SAC",
+        tagline: "Azul Marino Rico, Ámbar Trigo y Acero",
+        description: "Versión nocturna de Tema_RicoAlimentos_DMendoza.json. Basada en el azul institucional (#273147) con series en ámbar trigo suave y acero.",
+        isOriginal: false,
+        headingColor: "#EAD084",
+        textColor: "#F1F3F6",
+        textMuted: "#A1A5B4",
+        dataColors: ["#DCB258", "#6286A8", "#DE9F56", "#819FB9", "#98A0B0", "#E8C87A", "#A1A5B4", "#C4CBD6"],
+        background: "#1A2232",
+        cardBg: "#273147",
+        cardBorder: "rgba(161, 165, 180, 0.22)",
+        headerBg: "#273147",
+        headerGradient: "linear-gradient(135deg, #273147 0%, #1A2232 100%)",
+        headerText: "#FFFFFF",
+        headerSubtext: "#EAD084",
+        tableAccent: "#DCB258",
+        isDark: true
+      },
+      {
+        "id": "dmendoza-maquila",
+        "family": "corporativo",
+        "themeMode": "light",
+        "filename": "PaletaDMendoza_Maquila.json",
+        "name": "DMendoza Maquila Acero & Cian",
+        "category": "Operaciones & Maquila",
+        "tagline": "Azul Acero, Verde Azulado y Bruma Glaciar",
+        "description": "Inspirada en Tema_Maquila_DMendoza.json. Escala armónica de azules petróleo y cianes templados, optimizados para análisis continuo en planta y operaciones.",
+        "isOriginal": true,
+        "headingColor": "#244358",
+        "textColor": "#334E60",
+        "textMuted": "#6B8594",
+        "dataColors": [
+          "#3D6B88",
+          "#4A7C93",
+          "#5C8F9E",
+          "#729FA8",
+          "#88B1BF",
+          "#A2C3D2",
+          "#B8D4E1",
+          "#CEE3ED"
+        ],
+        "background": "#F3F7FA",
+        "cardBg": "#FFFFFF",
+        "cardBorder": "#DCE6EC",
+        "headerBg": "#244358",
+        "headerGradient": "linear-gradient(135deg, #244358 0%, #1A3445 100%)",
+        "headerText": "#FFFFFF",
+        "headerSubtext": "#B8D4E1",
+        "tableAccent": "#3D6B88",
+        "isDark": false
+      },
+      {
+        "id": "dmendoza-rendimientos",
+        "family": "corporativo",
+        "themeMode": "light",
+        "filename": "PaletaDMendoza_Rendimientos.json",
+        "name": "DMendoza Rendimientos & Eficiencia",
+        "category": "Rendimientos & KPIs",
+        "tagline": "Azul Pizarra, Cian Suave y Menta Glaciar",
+        "description": "Inspirada en Tema_Rendimientos_DMendoza.json. Suaviza los contrastes fluorescentes en tonos cian satinado (#4CA3C7), pizarra medio y aguamarina equilibrada.",
+        "isOriginal": true,
+        "headingColor": "#273240",
+        "textColor": "#354050",
+        "textMuted": "#6A7788",
+        "dataColors": [
+          "#4CA3C7",
+          "#5B748C",
+          "#4893B3",
+          "#6F9EB4",
+          "#7E96A6",
+          "#8CB9B0",
+          "#A8CCC4",
+          "#C6DED7"
+        ],
+        "background": "#F4F7F8",
+        "cardBg": "#FFFFFF",
+        "cardBorder": "#DFE7EB",
+        "headerBg": "#273240",
+        "headerGradient": "linear-gradient(135deg, #273240 0%, #1B2430 100%)",
+        "headerText": "#FFFFFF",
+        "headerSubtext": "#A8CCC4",
+        "tableAccent": "#4CA3C7",
+        "isDark": false
+      },
+      {
+        "id": "dmendoza-verde-corporativo",
+        "family": "corporativo",
+        "themeMode": "light",
+        "filename": "PaletaDMendoza_VerdeCorporativo.json",
+        "name": "DMendoza Verde Corporativo",
+        "category": "Sostenibilidad & Campo",
+        "tagline": "Verde Azulado, Teal Suave y Esmeralda Templado",
+        "description": "Inspirada en Tema_Verde_Dmendoza.json. Modera saturaciones en una progresión de verdes azulados (#2A7C85), bosque suave y menta mineral armónicos.",
+        "isOriginal": true,
+        "headingColor": "#173B3D",
+        "textColor": "#2B484A",
+        "textMuted": "#607C7D",
+        "dataColors": [
+          "#2A7C85",
+          "#3A8574",
+          "#48788E",
+          "#509686",
+          "#649CA4",
+          "#78ABA0",
+          "#90BEB7",
+          "#ABCDC6"
+        ],
+        "background": "#F3F8F7",
+        "cardBg": "#FFFFFF",
+        "cardBorder": "#DCEAE7",
+        "headerBg": "#173B3D",
+        "headerGradient": "linear-gradient(135deg, #173B3D 0%, #112B2C 100%)",
+        "headerText": "#FFFFFF",
+        "headerSubtext": "#ABCDC6",
+        "tableAccent": "#2A7C85",
+        "isDark": false
+      },
+      {
+        "id": "dmendoza-verdes-profundos",
+        "family": "corporativo",
+        "themeMode": "light",
+        "filename": "PaletaDMendoza_VerdesProfundos.json",
+        "name": "DMendoza Verdes Profundos",
+        "category": "Agroindustria & Calidad",
+        "tagline": "Verde Abeto, Jade Suave y Salvia Grisácea",
+        "description": "Inspirada en Tema_Verdes_ProfundosDMendoza.json. Gama botánica y ambiental con cabecera verde abeto (#183333) y series en jade y salvia mate.",
+        "isOriginal": true,
+        "headingColor": "#183333",
+        "textColor": "#273F3F",
+        "textMuted": "#5F7878",
+        "dataColors": [
+          "#3A8280",
+          "#457774",
+          "#4D938B",
+          "#5C7F8C",
+          "#6E9C97",
+          "#7FAFAA",
+          "#98C6BF",
+          "#B8DDD7"
+        ],
+        "background": "#F4F8F7",
+        "cardBg": "#FFFFFF",
+        "cardBorder": "#DEEBE8",
+        "headerBg": "#183333",
+        "headerGradient": "linear-gradient(135deg, #183333 0%, #102424 100%)",
+        "headerText": "#FFFFFF",
+        "headerSubtext": "#B8DDD7",
+        "tableAccent": "#3A8280",
+        "isDark": false
+      },
+      {
+        "id": "dmendoza-azules",
+        "family": "azules",
+        "themeMode": "light",
+        "filename": "PaletaDMendoza_Azules.json",
+        "name": "DMendoza Azules de Gestión",
+        "category": "Gestión Institucional",
+        "tagline": "Zafiro Corporativo, Azul Acero y Celeste Pizarra",
+        "description": "Inspirada en TemaAzulesDMendoza.json. Secuencia azul monocromática perfectamente calibrada en luminancias intermedias para gráficos de alta densidad.",
+        "isOriginal": true,
+        "headingColor": "#13273D",
+        "textColor": "#233B53",
+        "textMuted": "#5C7591",
+        "dataColors": [
+          "#2B6999",
+          "#3E5C7D",
+          "#487CA8",
+          "#597593",
+          "#6292BC",
+          "#7D9BB7",
+          "#8FAFCB",
+          "#ADC7DC"
+        ],
+        "background": "#F3F7FB",
+        "cardBg": "#FFFFFF",
+        "cardBorder": "#DCE6F0",
+        "headerBg": "#13273D",
+        "headerGradient": "linear-gradient(135deg, #13273D 0%, #0C1A2B 100%)",
+        "headerText": "#FFFFFF",
+        "headerSubtext": "#ADC7DC",
+        "tableAccent": "#2B6999",
+        "isDark": false
+      },
+      {
+        "id": "dmendoza-vino-reserva",
+        "family": "corporativo",
+        "themeMode": "light",
+        "filename": "PaletaDMendoza_VinoReserva.json",
+        "name": "DMendoza Vino & Ciruela Noble",
+        "category": "Auditoría & Finanzas",
+        "tagline": "Borgoña Terciopelo, Ciruela Mate y Rosa Cenizo",
+        "description": "Inspirada en TemaVinoDMendoza.json (#821122). Equilibrada en una paleta refinada color vino noble, frutos del bosque y taupe rosado para directores.",
+        "isOriginal": true,
+        "headingColor": "#3F1823",
+        "textColor": "#4D2833",
+        "textMuted": "#7E5B66",
+        "dataColors": [
+          "#8E3B4F",
+          "#784755",
+          "#A65469",
+          "#8E606D",
+          "#BA7184",
+          "#A27683",
+          "#CFA2AF",
+          "#DFC2CB"
+        ],
+        "background": "#FAF5F6",
+        "cardBg": "#FFFFFF",
+        "cardBorder": "#EFE1E4",
+        "headerBg": "#3F1823",
+        "headerGradient": "linear-gradient(135deg, #3F1823 0%, #2A0E16 100%)",
+        "headerText": "#FFFFFF",
+        "headerSubtext": "#DFC2CB",
+        "tableAccent": "#8E3B4F",
+        "isDark": false
       }
     ];
 
@@ -849,7 +1257,7 @@
 
     function filterCategory(filterKey) {
       currentFilter = filterKey;
-      const buttons = ["all", "claras", "oscuras", "finanzas", "azules"];
+      const buttons = ["all", "corporativo", "claras", "oscuras", "finanzas", "azules"];
 
       buttons.forEach(k => {
         const btn = document.getElementById(`filter-btn-${k}`);
@@ -871,6 +1279,7 @@
 
       const filtered = PALETTES.filter(p => {
         if (currentFilter === "all") return true;
+        if (currentFilter === "corporativo") return p.family === "corporativo";
         if (currentFilter === "claras") return p.themeMode === "light";
         if (currentFilter === "oscuras") return p.themeMode === "dark";
         if (currentFilter === "finanzas") return p.family === "finanzas";
@@ -980,6 +1389,7 @@
       }
 
       // 2. Swatches en ficha activa
+      const headerTheme = resolveHeaderTheme(palette);
       const swatchesContainer = document.getElementById("swatches-container");
       if (swatchesContainer) {
         swatchesContainer.innerHTML = "";
@@ -987,9 +1397,9 @@
         const allSwatches = [
           { label: "Fondo Base", hex: palette.background, isBg: true },
           { label: "Superficie Card", hex: palette.cardBg },
-          { label: "Color Título", hex: palette.headingColor },
-          ...palette.dataColors.map((hex, idx) => ({ label: `Data ${idx + 1}`, hex })),
-          { label: "Tabla Acento", hex: palette.tableAccent }
+          { label: "Fondo Cabecera", hex: headerTheme.headerBg },
+          { label: "Texto Cabecera", hex: headerTheme.headerSubtext },
+          ...palette.dataColors.map((hex, idx) => ({ label: `Data ${idx + 1}`, hex }))
         ];
 
         allSwatches.forEach(sw => {
@@ -1019,29 +1429,52 @@
         mockup.style.borderColor = palette.cardBorder;
       }
 
-      // Banner superior del mockup (Siempre con cabecera oscura corporativa como Docu_Paginas)
+      // 4. REGLA GENERAL PARA LA CABECERA / TÍTULO DEL DASHBOARD:
+      // Siempre tiene como fondo el tema oscuro de la paleta aplicada y texto blanco o color claro armónico.
       const headerBanner = document.getElementById("mockup-header-banner");
       if (headerBanner) {
-        headerBanner.style.background = palette.headerGradient || "linear-gradient(135deg, #2E2A2F 0%, #252C37 100%)";
+        headerBanner.style.background = headerTheme.headerGradient;
+        headerBanner.style.backgroundColor = headerTheme.headerBg;
+        headerBanner.style.color = headerTheme.headerText;
+        headerBanner.style.borderColor = hexToRgba(headerTheme.headerSubtext, 0.22);
       }
 
       const accentBar = document.getElementById("mockup-accent-bar");
       if (accentBar) {
-        accentBar.style.background = `linear-gradient(90deg, ${palette.tableAccent} 0%, ${palette.dataColors[1] || palette.tableAccent} 100%)`;
+        accentBar.style.background = headerTheme.accentBarGradient;
+      }
+
+      const mockupTitle = document.getElementById("mockup-title");
+      if (mockupTitle) {
+        mockupTitle.style.color = headerTheme.headerText;
       }
 
       const crumbEl = document.getElementById("mockup-crumb");
-      if (crumbEl) crumbEl.style.color = palette.tableAccent;
+      if (crumbEl) crumbEl.style.color = headerTheme.headerSubtext;
 
       const crumbDot = document.getElementById("crumb-dot");
-      if (crumbDot) crumbDot.style.backgroundColor = palette.tableAccent;
+      if (crumbDot) crumbDot.style.backgroundColor = headerTheme.headerSubtext;
 
       const titleBadge = document.getElementById("title-color-badge");
       if (titleBadge) {
         titleBadge.innerText = isLight ? `Modo: Fondo Claro (${palette.background})` : `Modo: Fondo Oscuro (${palette.background})`;
-        titleBadge.style.color = palette.tableAccent;
-        titleBadge.style.borderColor = hexToRgba(palette.tableAccent, 0.4);
-        titleBadge.style.backgroundColor = hexToRgba(palette.tableAccent, 0.12);
+        titleBadge.style.color = headerTheme.headerSubtext;
+        titleBadge.style.borderColor = hexToRgba(headerTheme.headerSubtext, 0.45);
+        titleBadge.style.backgroundColor = hexToRgba(headerTheme.headerSubtext, 0.14);
+      }
+
+      const statusBadge = document.getElementById("mockup-status-badge");
+      if (statusBadge) {
+        statusBadge.style.backgroundColor = "rgba(255, 255, 255, 0.08)";
+        statusBadge.style.borderColor = hexToRgba(headerTheme.headerSubtext, 0.28);
+        statusBadge.style.color = headerTheme.headerText;
+      }
+
+      const dateBadge = document.getElementById("mockup-date-badge");
+      if (dateBadge) {
+        dateBadge.style.backgroundColor = "rgba(255, 255, 255, 0.04)";
+        dateBadge.style.borderColor = hexToRgba(headerTheme.headerSubtext, 0.25);
+        dateBadge.style.color = headerTheme.headerSubtext;
       }
 
       // Tarjetas KPI
@@ -1106,6 +1539,19 @@
       const tableAccentCode = document.getElementById("table-accent-code");
       if (tableAccentCode) tableAccentCode.innerText = palette.tableAccent;
 
+      const matrixHeadBar = document.getElementById("matrix-header-bar");
+      if (matrixHeadBar) matrixHeadBar.style.borderColor = cardBorder;
+
+      const expandBtn = document.getElementById("btn-matrix-expand-all");
+      const collapseBtn = document.getElementById("btn-matrix-collapse-all");
+      [expandBtn, collapseBtn].forEach(btn => {
+        if (btn) {
+          btn.style.borderColor = cardBorder;
+          btn.style.color = palette.textColor;
+          btn.style.backgroundColor = isLight ? "rgba(0,0,0,0.02)" : "rgba(255,255,255,0.04)";
+        }
+      });
+
       const matrixHeadRow = document.getElementById("matrix-thead-row");
       if (matrixHeadRow) {
         matrixHeadRow.style.borderColor = cardBorder;
@@ -1116,6 +1562,7 @@
       const matrixTbody = document.getElementById("matrix-tbody");
       if (matrixTbody) {
         matrixTbody.style.borderColor = cardBorder;
+        matrixTbody.querySelectorAll("tr").forEach(tr => tr.style.borderColor = cardBorder);
         matrixTbody.querySelectorAll("td").forEach(td => td.style.color = palette.textColor);
       }
 
@@ -1193,25 +1640,43 @@
         }
       });
 
-      // 2. Gráfico de Dona
+      // 2. Gráfico de Barras (Muestra los 8 colores de chartColors para evaluar contraste)
       const ctxPort = document.getElementById("portfolioChart").getContext("2d");
       portfolioChart = new Chart(ctxPort, {
-        type: "doughnut",
+        type: "bar",
         data: {
-          labels: ["División A (38%)", "División B (27%)", "División C (20%)", "División D (15%)"],
+          labels: ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8"],
           datasets: [{
-            data: [38, 27, 20, 15],
-            backgroundColor: currentPalette.dataColors.slice(0, 4),
-            borderWidth: 2,
-            borderColor: currentPalette.cardBg || "#FFFFFF"
+            label: " Aporte EBIT ($M)",
+            data: [38, 32, 28, 25, 22, 19, 16, 24],
+            backgroundColor: currentPalette.dataColors.slice(0, 8),
+            borderColor: currentPalette.dataColors.slice(0, 8),
+            borderWidth: 1,
+            borderRadius: 6,
+            barPercentage: 0.72,
+            categoryPercentage: 0.82
           }]
         },
         options: {
           responsive: true,
           maintainAspectRatio: false,
-          cutout: "68%",
           plugins: {
             legend: { display: false }
+          },
+          scales: {
+            x: {
+              grid: { display: false },
+              ticks: { color: "#64748B", font: { family: "JetBrains Mono", size: 10, weight: "bold" } }
+            },
+            y: {
+              beginAtZero: true,
+              grid: { color: "rgba(148, 163, 184, 0.12)" },
+              ticks: {
+                color: "#64748B",
+                font: { family: "JetBrains Mono", size: 10 },
+                callback: v => `$${v}M`
+              }
+            }
           }
         }
       });
@@ -1243,9 +1708,12 @@
 
       trendChart.update();
 
-      // Actualizar dona
-      portfolioChart.data.datasets[0].backgroundColor = palette.dataColors.slice(0, 4);
-      portfolioChart.data.datasets[0].borderColor = palette.cardBg;
+      // Actualizar gráfico de barras con los 8 colores de la paleta
+      portfolioChart.data.datasets[0].backgroundColor = palette.dataColors.slice(0, 8);
+      portfolioChart.data.datasets[0].borderColor = palette.dataColors.slice(0, 8);
+      portfolioChart.options.scales.x.ticks.color = tickColor;
+      portfolioChart.options.scales.y.grid.color = gridColor;
+      portfolioChart.options.scales.y.ticks.color = tickColor;
       portfolioChart.update();
 
       renderPortfolioLegend(palette);
@@ -1255,47 +1723,153 @@
       const grid = document.getElementById("portfolio-legend-grid");
       if (!grid) return;
       grid.innerHTML = "";
+      grid.style.borderColor = palette.cardBorder;
 
-      const labels = ["División A", "División B", "División C", "División D"];
-      const percents = ["38%", "27%", "20%", "15%"];
-
-      labels.forEach((lbl, i) => {
-        const color = palette.dataColors[i % palette.dataColors.length];
+      palette.dataColors.slice(0, 8).forEach((color, i) => {
         const item = document.createElement("div");
-        item.className = "flex items-center justify-between text-xs";
+        item.className = "flex items-center justify-between text-[10px] px-1.5 py-0.5 rounded cursor-pointer hover:bg-black/5 transition";
+        item.title = `Copiar ${color}`;
+        item.onclick = () => copyToClipboard(color, `Color Barra S${i + 1} (${color}) copiado`);
         item.innerHTML = `
           <span class="flex items-center gap-1.5 truncate">
-            <span class="w-2.5 h-2.5 rounded-full flex-shrink-0" style="background-color: ${color}"></span>
-            <span class="truncate opacity-85">${lbl}</span>
+            <span class="w-2.5 h-2.5 rounded-sm flex-shrink-0 border border-black/10" style="background-color: ${color}"></span>
+            <span class="font-bold opacity-80">S${i + 1}</span>
           </span>
-          <span class="font-mono font-bold">${percents[i]}</span>
+          <span class="font-mono opacity-90">${color}</span>
         `;
         grid.appendChild(item);
       });
     }
 
     const MATRIX_ROWS = [
-      { unit: "División Minería & Extracción", q1: "$1,850M", q2: "$2,100M", q3: "$2,350M", q4: "$2,200M", margin: "34.2%", vol: "Baja (3.1%)", ebit: "$8,500,000" },
-      { unit: "Energía & Servicios Industriales", q1: "$1,420M", q2: "$1,610M", q3: "$1,780M", q4: "$1,740M", margin: "28.6%", vol: "Media (5.4%)", ebit: "$6,550,000" },
-      { unit: "Manufactura Pesada & Maquinaria", q1: "$1,150M", q2: "$1,300M", q3: "$1,450M", q4: "$1,400M", margin: "25.1%", vol: "Baja (3.8%)", ebit: "$5,300,000" },
-      { unit: "Logística y Suministros Globales", q1: "$1,000M", q2: "$1,100M", q3: "$1,200M", q4: "$1,200M", margin: "24.5%", vol: "Alta (7.2%)", ebit: "$4,500,000" }
+      {
+        id: "div-mineria",
+        unit: "División Minería & Extracción",
+        q1: "$1,850M", q2: "$2,100M", q3: "$2,350M", q4: "$2,200M",
+        margin: "34.2%", vol: "Baja (3.1%)", ebit: "$8,500,000",
+        expanded: true,
+        children: [
+          { unit: "Operaciones Cobre & Oro Andino", q1: "$1,120M", q2: "$1,280M", q3: "$1,410M", q4: "$1,340M", margin: "36.0%", vol: "Baja (2.8%)", ebit: "$5,150,000" },
+          { unit: "Procesamiento de Minerales Industriales", q1: "$730M", q2: "$820M", q3: "$940M", q4: "$860M", margin: "31.4%", vol: "Baja (3.5%)", ebit: "$3,350,000" }
+        ]
+      },
+      {
+        id: "div-energia",
+        unit: "Energía & Servicios Industriales",
+        q1: "$1,420M", q2: "$1,610M", q3: "$1,780M", q4: "$1,740M",
+        margin: "28.6%", vol: "Media (5.4%)", ebit: "$6,550,000",
+        expanded: false,
+        children: [
+          { unit: "Generación Térmica & Renovable", q1: "$890M", q2: "$1,010M", q3: "$1,120M", q4: "$1,090M", margin: "29.8%", vol: "Media (4.9%)", ebit: "$4,110,000" },
+          { unit: "Transmisión y Redes de Alta Tensión", q1: "$530M", q2: "$600M", q3: "$660M", q4: "$650M", margin: "26.5%", vol: "Media (6.1%)", ebit: "$2,440,000" }
+        ]
+      },
+      {
+        id: "div-manufactura",
+        unit: "Manufactura Pesada & Maquinaria",
+        q1: "$1,150M", q2: "$1,300M", q3: "$1,450M", q4: "$1,400M",
+        margin: "25.1%", vol: "Baja (3.8%)", ebit: "$5,300,000",
+        expanded: false,
+        children: [
+          { unit: "Equipos de Perforación y Flota", q1: "$680M", q2: "$770M", q3: "$860M", q4: "$830M", margin: "25.9%", vol: "Baja (3.6%)", ebit: "$3,140,000" },
+          { unit: "Componentes Hidráulicos & Acero", q1: "$470M", q2: "$530M", q3: "$590M", q4: "$570M", margin: "23.9%", vol: "Baja (4.1%)", ebit: "$2,160,000" }
+        ]
+      },
+      {
+        id: "div-logistica",
+        unit: "Logística y Suministros Globales",
+        q1: "$1,000M", q2: "$1,100M", q3: "$1,200M", q4: "$1,200M",
+        margin: "24.5%", vol: "Alta (7.2%)", ebit: "$4,500,000",
+        expanded: false,
+        children: [
+          { unit: "Terminales Portuarias & Flete Marítimo", q1: "$610M", q2: "$670M", q3: "$730M", q4: "$730M", margin: "25.2%", vol: "Alta (7.5%)", ebit: "$2,740,000" },
+          { unit: "Corredores Ferroviarios y Almacenes", q1: "$390M", q2: "$430M", q3: "$470M", q4: "$470M", margin: "23.4%", vol: "Media (6.6%)", ebit: "$1,760,000" }
+        ]
+      }
     ];
+
+    // Regla condicional: verifica si la matriz tiene más de 1 nivel en las filas
+    function hasMatrixHierarchy(rows) {
+      return Array.isArray(rows) && rows.some(r => Array.isArray(r.children) && r.children.length > 0);
+    }
+
+    function toggleMatrixRow(rowId) {
+      const target = MATRIX_ROWS.find(r => r.id === rowId);
+      if (target && Array.isArray(target.children) && target.children.length > 0) {
+        target.expanded = !target.expanded;
+        renderMatrixRows();
+        applyTheme(currentPalette);
+      }
+    }
+
+    function expandAllMatrixRows() {
+      if (!hasMatrixHierarchy(MATRIX_ROWS)) return;
+      MATRIX_ROWS.forEach(r => {
+        if (Array.isArray(r.children) && r.children.length > 0) r.expanded = true;
+      });
+      renderMatrixRows();
+      applyTheme(currentPalette);
+    }
+
+    function collapseAllMatrixRows() {
+      if (!hasMatrixHierarchy(MATRIX_ROWS)) return;
+      MATRIX_ROWS.forEach(r => {
+        if (Array.isArray(r.children) && r.children.length > 0) r.expanded = false;
+      });
+      renderMatrixRows();
+      applyTheme(currentPalette);
+    }
 
     function renderMatrixRows() {
       const tbody = document.getElementById("matrix-tbody");
       if (!tbody) return;
-      tbody.innerHTML = MATRIX_ROWS.map(r => `
-        <tr class="hover:bg-black/5 transition">
-          <td class="py-3 px-4 font-sans font-semibold">${r.unit}</td>
-          <td class="py-3 px-4">${r.q1}</td>
-          <td class="py-3 px-4">${r.q2}</td>
-          <td class="py-3 px-4">${r.q3}</td>
-          <td class="py-3 px-4">${r.q4}</td>
-          <td class="py-3 px-4 font-bold">${r.margin}</td>
-          <td class="py-3 px-4"><span class="px-1.5 py-0.5 rounded text-[11px] font-sans font-semibold text-emerald-600 bg-emerald-500/15">${r.vol}</span></td>
-          <td class="py-3 px-4 text-right font-bold">${r.ebit}</td>
-        </tr>
-      `).join("");
+
+      // Mostrar botones Expandir/Contraer SI Y SOLO SI existen subniveles en las filas
+      const hierarchyControls = document.getElementById("matrix-hierarchy-controls");
+      const isMultiLevel = hasMatrixHierarchy(MATRIX_ROWS);
+      if (hierarchyControls) {
+        hierarchyControls.className = isMultiLevel ? "flex items-center gap-1.5" : "hidden";
+      }
+
+      const htmlRows = [];
+      MATRIX_ROWS.forEach(r => {
+        const hasChildren = Array.isArray(r.children) && r.children.length > 0;
+        const chevron = hasChildren
+          ? `<span class="inline-block w-3.5 text-[11px] font-mono opacity-75 select-none">${r.expanded ? "▾" : "▸"}</span>`
+          : "";
+
+        htmlRows.push(`
+          <tr class="hover:bg-black/5 transition ${hasChildren ? 'cursor-pointer' : ''}" ${hasChildren ? `onclick="toggleMatrixRow('${r.id}')"` : ''}>
+            <td class="py-3 px-4 font-sans font-semibold">${chevron}${r.unit}</td>
+            <td class="py-3 px-4">${r.q1}</td>
+            <td class="py-3 px-4">${r.q2}</td>
+            <td class="py-3 px-4">${r.q3}</td>
+            <td class="py-3 px-4">${r.q4}</td>
+            <td class="py-3 px-4 font-bold">${r.margin}</td>
+            <td class="py-3 px-4"><span class="px-1.5 py-0.5 rounded text-[11px] font-sans font-semibold text-emerald-600 bg-emerald-500/15">${r.vol}</span></td>
+            <td class="py-3 px-4 text-right font-bold">${r.ebit}</td>
+          </tr>
+        `);
+
+        if (hasChildren && r.expanded) {
+          r.children.forEach(child => {
+            htmlRows.push(`
+              <tr class="hover:bg-black/5 transition opacity-85">
+                <td class="py-2.5 pl-9 pr-4 font-sans font-normal">${child.unit}</td>
+                <td class="py-2.5 px-4">${child.q1}</td>
+                <td class="py-2.5 px-4">${child.q2}</td>
+                <td class="py-2.5 px-4">${child.q3}</td>
+                <td class="py-2.5 px-4">${child.q4}</td>
+                <td class="py-2.5 px-4">${child.margin}</td>
+                <td class="py-2.5 px-4"><span class="px-1.5 py-0.5 rounded text-[11px] font-sans font-medium text-emerald-600 bg-emerald-500/10">${child.vol}</span></td>
+                <td class="py-2.5 px-4 text-right">${child.ebit}</td>
+              </tr>
+            `);
+          });
+        }
+      });
+
+      tbody.innerHTML = htmlRows.join("");
     }
 
     function setCodeView(mode) {
@@ -1324,16 +1898,87 @@
       }
     }
 
+    // Regla general: calcula siempre el tema oscuro de la paleta para el fondo de la cabecera
+    // y el texto en blanco (#FFFFFF) o color claro armónico de la propia paleta.
+    function resolveHeaderTheme(palette) {
+      if (!palette) {
+        return {
+          headerBg: "#2E2A2F",
+          headerGradient: "linear-gradient(135deg, #2E2A2F 0%, #252C37 100%)",
+          headerText: "#FFFFFF",
+          headerSubtext: "#D6C7A1",
+          accentBarGradient: "linear-gradient(90deg, #D6C7A1 0%, #BAA063 100%)"
+        };
+      }
+
+      // Recolectar candidatos de color hexadecimal de la paleta para hallar sus tonos más oscuros y más claros
+      const hexCandidates = [
+        palette.headerBg,
+        palette.headingColor,
+        palette.background,
+        palette.cardBg,
+        ...(palette.dataColors || [])
+      ].filter(c => typeof c === "string" && c.startsWith("#"));
+
+      const sortedDarkest = [...new Set(hexCandidates)].sort((a, b) => getColorYiq(a) - getColorYiq(b));
+      const sortedLightestData = [...new Set((palette.dataColors || []).filter(c => typeof c === "string" && c.startsWith("#")))]
+        .sort((a, b) => getColorYiq(b) - getColorYiq(a));
+
+      // 1. Fondo siempre en el tono oscuro de la paleta aplicada
+      const darkPrimary = (palette.headerBg && getColorYiq(palette.headerBg) < 110)
+        ? palette.headerBg
+        : (sortedDarkest[0] || "#1E293B");
+      const darkSecondary = sortedDarkest.find(c => c.toUpperCase() !== darkPrimary.toUpperCase() && getColorYiq(c) < 125)
+        || darkPrimary;
+
+      const headerGradient = palette.headerGradient || `linear-gradient(135deg, ${darkPrimary} 0%, ${darkSecondary} 100%)`;
+
+      // 2. Texto principal siempre blanco o claro de alto contraste
+      const headerText = (palette.headerText && getColorYiq(palette.headerText) >= 200)
+        ? palette.headerText
+        : "#FFFFFF";
+
+      // 3. Subtítulo / acento secundario siempre en color claro armónico de la paleta
+      const lightestFromPalette = sortedLightestData[0] && getColorYiq(sortedLightestData[0]) >= 150
+        ? sortedLightestData[0]
+        : "#F8FAFC";
+      const headerSubtext = (palette.headerSubtext && getColorYiq(palette.headerSubtext) >= 150)
+        ? palette.headerSubtext
+        : lightestFromPalette;
+
+      const accentBarGradient = `linear-gradient(90deg, ${headerSubtext} 0%, ${palette.tableAccent || palette.dataColors[0] || headerSubtext} 100%)`;
+
+      return {
+        headerBg: darkPrimary,
+        headerGradient,
+        headerText,
+        headerSubtext,
+        accentBarGradient
+      };
+    }
+
     function generateHTMLJsonObject(palette) {
+      const headerTheme = resolveHeaderTheme(palette);
       return {
         name: palette.name,
+        category: palette.category,
+        tagline: palette.tagline,
         target: "html",
         themeMode: palette.themeMode,
         isDark: palette.isDark,
+        headerBanner: {
+          rule: "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+          background: headerTheme.headerBg,
+          gradient: headerTheme.headerGradient,
+          textColor: headerTheme.headerText,
+          subtextColor: headerTheme.headerSubtext
+        },
         typography: {
           headingColor: palette.headingColor,
           textColor: palette.textColor,
-          textMuted: palette.textMuted
+          textMuted: palette.textMuted,
+          headerText: headerTheme.headerText,
+          headerSubtext: headerTheme.headerSubtext
         },
         colors: {
           primary: palette.dataColors[0],
@@ -1341,10 +1986,16 @@
           accent: palette.tableAccent,
           background: palette.background,
           surface: palette.cardBg,
-          border: palette.cardBorder
+          border: palette.cardBorder,
+          headerBg: headerTheme.headerBg,
+          headerGradient: headerTheme.headerGradient
         },
         chartColors: palette.dataColors,
         cssVariables: {
+          "--color-header-bg": headerTheme.headerBg,
+          "--color-header-gradient": headerTheme.headerGradient,
+          "--color-header-text": headerTheme.headerText,
+          "--color-header-subtext": headerTheme.headerSubtext,
           "--color-heading": palette.headingColor,
           "--color-text": palette.textColor,
           "--color-text-muted": palette.textMuted,
@@ -1359,11 +2010,18 @@
     }
 
     function generateCssVariablesString(palette) {
+      const headerTheme = resolveHeaderTheme(palette);
       return `:root {
   /* Modo: ${palette.themeMode === 'light' ? 'Fondo Claro' : 'Fondo Oscuro'} */
   --color-bg: ${palette.background};
   --color-surface: ${palette.cardBg};
   --color-border: ${palette.cardBorder};
+
+  /* Regla General Cabecera Dashboard: Siempre Fondo Oscuro de la Paleta + Texto Blanco/Claro */
+  --color-header-bg: ${headerTheme.headerBg};
+  --color-header-gradient: ${headerTheme.headerGradient};
+  --color-header-text: ${headerTheme.headerText};
+  --color-header-subtext: ${headerTheme.headerSubtext};
 
   /* Tipografía */
   --color-heading: ${palette.headingColor};
@@ -1452,15 +2110,19 @@ ${palette.dataColors.map((c, i) => `  --chart-color-${i + 1}: ${c};`).join("\n")
       return `rgba(${r}, ${g}, ${b}, ${alpha})`;
     }
 
-    function getContrastColor(hex) {
-      if (!hex || hex[0] !== "#") return "#FFFFFF";
+    function getColorYiq(hex) {
+      if (!hex || hex[0] !== "#") return 128;
       let c = hex.slice(1);
       if (c.length === 3) c = c.split("").map(x => x + x).join("");
       const r = parseInt(c.substring(0, 2), 16) || 0;
       const g = parseInt(c.substring(2, 4), 16) || 0;
       const b = parseInt(c.substring(4, 6), 16) || 0;
-      const yiq = ((r * 299) + (g * 587) + (b * 114)) / 1000;
-      return (yiq >= 150) ? "#18181B" : "#FFFFFF";
+      return ((r * 299) + (g * 587) + (b * 114)) / 1000;
+    }
+
+    function getContrastColor(hex) {
+      if (!hex || hex[0] !== "#") return "#FFFFFF";
+      return (getColorYiq(hex) >= 150) ? "#18181B" : "#FFFFFF";
     }
 
     function showToast(message, iconClass = "ph-check-circle text-emerald-400") {
