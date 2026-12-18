@@ -68,9 +68,9 @@ La cantidad de niveles en las filas depende de lo que el análisis requiera most
 
 ---
 
-## 4. Referencia Rápida de las 27 Paletas (Claras y Oscuras)
+## 4. Referencia Rápida de las 28 Paletas (Claras y Oscuras)
 
-### ☀️ 18 Paletas con Fondo Claro (`themeMode: "light"`)
+### ☀️ 19 Paletas con Fondo Claro (`themeMode: "light"`)
 
 | ID | Nombre | Fondo (`--color-bg`) | Card (`--color-surface`) | Cabecera Oscura (`--color-header-gradient`) | Texto Cabecera (`headerText` / `headerSubtext`) | Series Principales (`chartColors[0..3]`) |
 |---|---|:---:|:---:|:---:|:---:|:---|
@@ -85,6 +85,7 @@ La cantidad de niveles en las filas depende de lo que el análisis requiera most
 | `dmendoza-verdes-profundos` | **DMendoza Verdes Profundos** | `#F4F8F7` | `#FFFFFF` | `#183333` → `#102424` | `#FFFFFF` / `#B8DDD7` | `#3A8280`, `#457774`, `#4D938B`, `#5C7F8C` |
 | `dmendoza-azules` | **DMendoza Azules de Gestión** | `#F3F7FB` | `#FFFFFF` | `#13273D` → `#0C1A2B` | `#FFFFFF` / `#ADC7DC` | `#2B6999`, `#3E5C7D`, `#487CA8`, `#597593` |
 | `dmendoza-vino-reserva` | **DMendoza Vino & Ciruela Noble** | `#FAF5F6` | `#FFFFFF` | `#3F1823` → `#2A0E16` | `#FFFFFF` / `#DFC2CB` | `#8E3B4F`, `#784755`, `#A65469`, `#8E606D` |
+| `torre-control` | **Torre de Control (Navy & Gold)** | `#EDF3F8` | `#FFFFFF` | `#072544` → `#144A86` | `#FFFFFF` / `#D9E8F7` | `#154D90`, `#2B76C3`, `#1F9A6C`, `#D8A226` |
 | `crm-pipeline-blue` | **CRM Pipeline Blue** | `#E9EFF6` | `#FFFFFF` | `#0F2238` → `#1D4A74` | `#FFFFFF` / `#B9D2E8` | `#37638B`, `#1D4A74`, `#6E91B3`, `#A2BFDB` |
 | `fintech-emerald` | **Fintech Emerald** | `#F0FDF4` | `#FFFFFF` | `#064E3B` → `#047857` | `#FFFFFF` / `#6EE7B7` | `#10B981`, `#059669`, `#34D399`, `#047857` |
 | `wallstreet-navy` | **Wall Street Classic Navy** | `#F8FAFC` | `#FFFFFF` | `#0F172A` → `#1E3A8A` | `#FFFFFF` / `#93C5FD` | `#1D4ED8`, `#2563EB`, `#3B82F6`, `#1E3A8A` |

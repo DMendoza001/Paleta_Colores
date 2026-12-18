@@ -1,0 +1,57 @@
+{
+  "name": "Torre de Control (Navy & Gold)",
+  "category": "Dashboards & Operaciones",
+  "tagline": "Azul Marino Profundo, Azul Corporativo y Dorado",
+  "target": "html",
+  "themeMode": "light",
+  "isDark": false,
+  "headerBanner": {
+    "rule": "Siempre fondo oscuro de la paleta aplicada y texto blanco o color claro armónico",
+    "background": "#0B2F5B",
+    "gradient": "linear-gradient(90deg, #072544 0%, #0C3463 42%, #0D3D74 68%, #144A86 100%)",
+    "textColor": "#FFFFFF",
+    "subtextColor": "#D9E8F7"
+  },
+  "typography": {
+    "headingColor": "#0B2F5B",
+    "textColor": "#10253F",
+    "textMuted": "#61748B",
+    "headerText": "#FFFFFF",
+    "headerSubtext": "#D9E8F7"
+  },
+  "colors": {
+    "primary": "#154D90",
+    "secondary": "#1E63B0",
+    "accent": "#D8A226",
+    "background": "#EDF3F8",
+    "surface": "#FFFFFF",
+    "border": "#D6E0EC",
+    "headerBg": "#0B2F5B",
+    "headerGradient": "linear-gradient(90deg, #072544 0%, #0C3463 42%, #0D3D74 68%, #144A86 100%)"
+  },
+  "chartColors": [
+    "#154D90",
+    "#2B76C3",
+    "#1F9A6C",
+    "#D8A226",
+    "#7A59AC",
+    "#2F8390",
+    "#DE7F1E",
+    "#9A6A1F"
+  ],
+  "cssVariables": {
+    "--color-header-bg": "#0B2F5B",
+    "--color-header-gradient": "linear-gradient(90deg, #072544 0%, #0C3463 42%, #0D3D74 68%, #144A86 100%)",
+    "--color-header-text": "#FFFFFF",
+    "--color-header-subtext": "#D9E8F7",
+    "--color-heading": "#0B2F5B",
+    "--color-text": "#10253F",
+    "--color-text-muted": "#61748B",
+    "--color-primary": "#154D90",
+    "--color-secondary": "#1E63B0",
+    "--color-accent": "#D8A226",
+    "--color-bg": "#EDF3F8",
+    "--color-surface": "#FFFFFF",
+    "--color-border": "#D6E0EC"
+  }
+}

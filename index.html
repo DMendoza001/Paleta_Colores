@@ -86,7 +86,7 @@
               HTML & Web Ready
             </span>
           </div>
-          <p class="text-xs text-slate-400">27 Paletas completas • <strong class="text-amber-300 font-semibold">18
+          <p class="text-xs text-slate-400">28 Paletas completas • <strong class="text-amber-300 font-semibold">19
               Fondos Claros</strong> + <strong class="text-sky-300 font-semibold">9 Fondos Oscuros</strong></p>
         </div>
       </div>
@@ -96,7 +96,7 @@
         <button onclick="downloadAllPalettesZip()"
           class="flex items-center gap-2 px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-slate-200 transition">
           <i class="ph-bold ph-download-simple"></i>
-          <span>Descargar Todas (27 JSON)</span>
+          <span>Descargar Todas (28 JSON)</span>
         </button>
         <button onclick="scrollToExplorer()"
           class="flex items-center gap-2 px-3.5 py-2 rounded-lg bg-gradient-to-r from-amber-500 to-yellow-400 hover:from-amber-400 hover:to-yellow-300 text-slate-950 text-xs font-bold transition shadow-md shadow-amber-500/20">
@@ -127,7 +127,7 @@
           class="flex flex-wrap items-center gap-1.5 p-1 rounded-xl bg-slate-900 border border-slate-800 text-xs font-medium">
           <button onclick="filterCategory('all')" id="filter-btn-all"
             class="px-3 py-1.5 rounded-lg bg-amber-400 text-slate-950 font-bold transition">
-            Todas (27)
+            Todas (28)
           </button>
           <button onclick="filterCategory('corporativo')" id="filter-btn-corporativo"
             class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition">
@@ -135,7 +135,7 @@
           </button>
           <button onclick="filterCategory('claras')" id="filter-btn-claras"
             class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition">
-            ☀️ Fondos Claros (18)
+            ☀️ Fondos Claros (19)
           </button>
           <button onclick="filterCategory('oscuras')" id="filter-btn-oscuras"
             class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition">
@@ -1238,6 +1238,40 @@
         "headerSubtext": "#DFC2CB",
         "tableAccent": "#8E3B4F",
         "isDark": false
+      },
+      {
+        "id": "torre-control",
+        "family": "corporativo",
+        "themeMode": "light",
+        "filename": "PaletaTorre_Control.json",
+        "name": "Torre de Control (Navy & Gold)",
+        "category": "Dashboards & Operaciones",
+        "tagline": "Azul Marino Profundo, Azul Corporativo y Dorado",
+        "description": "Pensada para torres de control y seguimiento operativo. Cabecera azul marino (#0B2F5B), azules corporativos y acento dorado (#D8A226), con series de tonos bien diferenciados.",
+        "isOriginal": true,
+        "headingColor": "#0B2F5B",
+        "textColor": "#10253F",
+        "textMuted": "#61748B",
+        "dataColors": [
+          "#154D90",
+          "#2B76C3",
+          "#1F9A6C",
+          "#D8A226",
+          "#7A59AC",
+          "#2F8390",
+          "#DE7F1E",
+          "#9A6A1F"
+        ],
+        "secondary": "#1E63B0",
+        "background": "#EDF3F8",
+        "cardBg": "#FFFFFF",
+        "cardBorder": "#D6E0EC",
+        "headerBg": "#0B2F5B",
+        "headerGradient": "linear-gradient(90deg, #072544 0%, #0C3463 42%, #0D3D74 68%, #144A86 100%)",
+        "headerText": "#FFFFFF",
+        "headerSubtext": "#D9E8F7",
+        "tableAccent": "#D8A226",
+        "isDark": false
       }
     ];
 
@@ -1982,7 +2016,7 @@
         },
         colors: {
           primary: palette.dataColors[0],
-          secondary: palette.dataColors[1] || palette.tableAccent,
+          secondary: palette.secondary || palette.dataColors[1] || palette.tableAccent,
           accent: palette.tableAccent,
           background: palette.background,
           surface: palette.cardBg,
@@ -2000,7 +2034,7 @@
           "--color-text": palette.textColor,
           "--color-text-muted": palette.textMuted,
           "--color-primary": palette.dataColors[0],
-          "--color-secondary": palette.dataColors[1] || palette.tableAccent,
+          "--color-secondary": palette.secondary || palette.dataColors[1] || palette.tableAccent,
           "--color-accent": palette.tableAccent,
           "--color-bg": palette.background,
           "--color-surface": palette.cardBg,
@@ -2030,7 +2064,7 @@
 
   /* Colores de Acento y Datos */
   --color-primary: ${palette.dataColors[0]};
-  --color-secondary: ${palette.dataColors[1] || palette.tableAccent};
+  --color-secondary: ${palette.secondary || palette.dataColors[1] || palette.tableAccent};
   --color-accent: ${palette.tableAccent};
 
   /* Paleta para Gráficos / Dashboards */

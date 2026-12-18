@@ -1,6 +1,6 @@
 # Studio de Paletas de Colores para Interfaces Web & HTML
 
-Colección completa de **27 paletas profesionales** (18 con fondo claro + 9 con fondo oscuro) diseñadas para aplicaciones web, dashboards financieros, sistemas de ventas CRM y reportes analíticos, con **títulos en tonos oscuros armónicos** para garantizar legibilidad, elegancia y alto contraste.
+Colección completa de **28 paletas profesionales** (19 con fondo claro + 9 con fondo oscuro) diseñadas para aplicaciones web, dashboards financieros, sistemas de ventas CRM y reportes analíticos, con **títulos en tonos oscuros armónicos** para garantizar legibilidad, elegancia y alto contraste.
 
 ---
 
@@ -45,15 +45,15 @@ Colección completa de **27 paletas profesionales** (18 con fondo claro + 9 con 
 
 ## 🚀 Archivos Principales del Proyecto
 
-- **[`index.html`](file:///g:/Proyectos_GitHub/Paleta_Colores/index.html)**: Portal web unificado con diseño corporativo institucional. Contiene las **27 paletas completas** (18 de fondo claro + 9 de fondo oscuro), simulador de dashboard en tiempo real que aplica la regla general de cabecera oscura con texto claro, gráficos interactivos de barras (8 series) y líneas (Chart.js), tarjetas KPI, matrices de datos con subniveles jerárquicos y controles condicionales, selector con filtros de categoría y botones para descargar cada `.json` o copiar variables CSS `:root`.
-- **[`paletas_totales.json`](file:///g:/Proyectos_GitHub/Paleta_Colores/paletas_totales.json)**: Archivo JSON unificado con el catálogo completo de las 27 paletas listo para ser importado en aplicaciones React, Vue, Angular o HTML/JS.
+- **[`index.html`](file:///g:/Proyectos_GitHub/Paleta_Colores/index.html)**: Portal web unificado con diseño corporativo institucional. Contiene las **28 paletas completas** (19 de fondo claro + 9 de fondo oscuro), simulador de dashboard en tiempo real que aplica la regla general de cabecera oscura con texto claro, gráficos interactivos de barras (8 series) y líneas (Chart.js), tarjetas KPI, matrices de datos con subniveles jerárquicos y controles condicionales, selector con filtros de categoría y botones para descargar cada `.json` o copiar variables CSS `:root`.
+- **[`paletas_totales.json`](file:///g:/Proyectos_GitHub/Paleta_Colores/paletas_totales.json)**: Archivo JSON unificado con el catálogo completo de las 28 paletas listo para ser importado en aplicaciones React, Vue, Angular o HTML/JS.
 - **[`REGLAS_DISENO_DASHBOARD.md`](file:///g:/Proyectos_GitHub/Paleta_Colores/REGLAS_DISENO_DASHBOARD.md)**: Manual independiente de lineamientos de diseño visual para ser compartido o consumido en otros proyectos.
 
 ---
 
-## 🎨 Catálogo Completo de Paletas (27 Variantes)
+## 🎨 Catálogo Completo de Paletas (28 Variantes)
 
-### ☀️ Paletas con Fondo Claro (18 Opciones)
+### ☀️ Paletas con Fondo Claro (19 Opciones)
 
 | Archivo JSON | Nombre de la Paleta | Fondo (`background`) | Superficie (`cardBg`) | Fondo Cabecera (`headerBg`) | Texto Cabecera (`headerText` / `headerSubtext`) |
 |---|---|:---:|:---:|:---:|:---:|
@@ -68,6 +68,7 @@ Colección completa de **27 paletas profesionales** (18 con fondo claro + 9 con 
 | [`PaletaDMendoza_VerdesProfundos.json`](file:///g:/Proyectos_GitHub/Paleta_Colores/PaletaDMendoza_VerdesProfundos.json) | **DMendoza Verdes Profundos** | `#F4F8F7` | `#FFFFFF` | `#183333` → `#102424` | `#FFFFFF` / `#B8DDD7` |
 | [`PaletaDMendoza_Azules.json`](file:///g:/Proyectos_GitHub/Paleta_Colores/PaletaDMendoza_Azules.json) | **DMendoza Azules de Gestión** | `#F3F7FB` | `#FFFFFF` | `#13273D` → `#0C1A2B` | `#FFFFFF` / `#ADC7DC` |
 | [`PaletaDMendoza_VinoReserva.json`](file:///g:/Proyectos_GitHub/Paleta_Colores/PaletaDMendoza_VinoReserva.json) | **DMendoza Vino & Ciruela Noble** | `#FAF5F6` | `#FFFFFF` | `#3F1823` → `#2A0E16` | `#FFFFFF` / `#DFC2CB` |
+| [`PaletaTorre_Control.json`](file:///g:/Proyectos_GitHub/Paleta_Colores/PaletaTorre_Control.json) | **Torre de Control (Navy & Gold)** | `#EDF3F8` | `#FFFFFF` | `#072544` → `#144A86` | `#FFFFFF` / `#D9E8F7` |
 | [`PaletaAzules_CRMPipeline.json`](file:///g:/Proyectos_GitHub/Paleta_Colores/PaletaAzules_CRMPipeline.json) | **CRM Pipeline Blue** | `#E9EFF6` | `#FFFFFF` | `#0F2238` → `#1D4A74` | `#FFFFFF` / `#B9D2E8` |
 | [`PaletaFinanza_FintechEmerald.json`](file:///g:/Proyectos_GitHub/Paleta_Colores/PaletaFinanza_FintechEmerald.json) | **Fintech Emerald** | `#F0FDF4` | `#FFFFFF` | `#064E3B` → `#047857` | `#FFFFFF` / `#6EE7B7` |
 | [`PaletaFinanza_WallStreetNavy.json`](file:///g:/Proyectos_GitHub/Paleta_Colores/PaletaFinanza_WallStreetNavy.json) | **Wall Street Classic Navy** | `#F8FAFC` | `#FFFFFF` | `#0F172A` → `#1E3A8A` | `#FFFFFF` / `#93C5FD` |
